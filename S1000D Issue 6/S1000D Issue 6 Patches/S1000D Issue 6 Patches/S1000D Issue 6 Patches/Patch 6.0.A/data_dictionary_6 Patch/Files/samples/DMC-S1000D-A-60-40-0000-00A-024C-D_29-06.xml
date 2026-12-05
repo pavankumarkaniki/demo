@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assocWarningMalfunctionAlts>
+   <assocWarningMalfunction id="assocWarn1">
+      <fault faultCode="100FC01"/>
+   </assocWarningMalfunction>
+   <assocWarningMalfunction id="assocWarn2">
+      <fault faultCode="100FC02"/>
+   </assocWarningMalfunction>
+</assocWarningMalfunctionAlts>

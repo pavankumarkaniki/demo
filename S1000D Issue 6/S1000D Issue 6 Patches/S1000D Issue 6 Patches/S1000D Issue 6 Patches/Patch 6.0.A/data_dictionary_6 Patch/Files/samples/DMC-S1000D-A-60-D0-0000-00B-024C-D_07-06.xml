@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmNode>
+   <proceduralStepAlts>
+      <proceduralStep applicRefId="applic1">
+...
+</proceduralStep>
+      <proceduralStep applicRefId="applic2">
+...
+</proceduralStep>
+   </proceduralStepAlts>
+</dmNode>

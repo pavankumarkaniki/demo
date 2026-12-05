@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<condType id="SB">
+   <name>Service bulletin</name>
+   <descr>Generic Service bulletin type</descr>
+   <enumeration applicPropertyValues="Pre|Post"/>
+</condType>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+   <update>
+      <deleteObjectGroup>
+         <deleteObject>
+            <multimediaIdent id="mul-0010"/>
+         </deleteObject>
+...
+</deleteObjectGroup>
+   </update>
+</content>

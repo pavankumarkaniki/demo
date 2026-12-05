@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <wireGroup>
+      <wire wireState="active" applicRefId="app-0001">
+         <wireIdent>
+            <wireNumber>BT2AA</wireNumber>
+         </wireIdent>
+         <wireConnection>
+            <fromEquip>
+               <functionalItemRef functionalItemNumber="3000VN"/>
+            </fromEquip>
+         </wireConnection>
+      </wire>
+   </wireGroup>
+</wiringData>

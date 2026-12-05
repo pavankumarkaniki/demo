@@ -1,0 +1,1909 @@
+/* ==========================================
+   ASPIRELLA FLOATING ASSISTANT
+========================================== */
+
+.aspirella-widget {
+  --asp-purple: #9333ea;
+  --asp-purple-light: #a855f7;
+  --asp-cyan: #06b6d4;
+  --asp-green: #10b981;
+
+  position: fixed;
+  bottom: 24px;
+  z-index: 9999;
+
+  width: min(390px, calc(100vw - 32px));
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  font-family: inherit;
+  pointer-events: none;
+}
+
+.aspirella-widget * {
+  box-sizing: border-box;
+}
+
+.aspirella-position-right {
+  right: 24px;
+  left: auto;
+}
+
+.aspirella-position-left {
+  left: 24px;
+  right: auto;
+  align-items: flex-start;
+}
+
+/* ==========================================
+   THEME VARIABLES
+========================================== */
+
+.aspirella-cad {
+  --asp-bg: #ffffff;
+  --asp-panel: #ffffff;
+  --asp-surface: #f8f7fc;
+  --asp-text: #25213a;
+  --asp-muted: #77738b;
+  --asp-border: rgba(147, 51, 234, 0.15);
+  --asp-shadow: 0 18px 60px rgba(48, 25, 75, 0.18);
+  --asp-user-message: #9333ea;
+  --asp-assistant-message: #f2edfa;
+  --asp-input-bg: #f8f7fc;
+}
+
+.aspirella-dark {
+  --asp-bg: #171625;
+  --asp-panel: #1e1c30;
+  --asp-surface: #28253c;
+  --asp-text: #f5f3ff;
+  --asp-muted: #aaa5c1;
+  --asp-border: rgba(192, 132, 252, 0.18);
+  --asp-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  --asp-user-message: #9333ea;
+  --asp-assistant-message: #302b46;
+  --asp-input-bg: #29263c;
+}
+
+/* ==========================================
+   FLOATING LAUNCHER
+========================================== */
+
+.aspirella-launcher {
+  pointer-events: auto;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  min-height: 66px;
+  padding: 8px 13px 8px 9px;
+
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  border-radius: 50px;
+
+  background: var(--asp-panel);
+  color: var(--asp-text);
+
+  box-shadow:
+    0 8px 30px rgba(91, 33, 182, 0.18),
+    0 0 0 4px rgba(147, 51, 234, 0.06);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+
+  animation: aspirella-launcher-enter 0.6s ease both,
+    aspirella-launcher-float 4s ease-in-out 0.6s infinite;
+}
+
+.aspirella-launcher:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--asp-purple-light);
+
+  box-shadow:
+    0 14px 36px rgba(147, 51, 234, 0.25),
+    0 0 0 5px rgba(147, 51, 234, 0.08);
+}
+
+.aspirella-launcher:focus-visible {
+  outline: 3px solid var(--asp-cyan);
+  outline-offset: 4px;
+}
+
+.aspirella-launcher-avatar {
+  position: relative;
+
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 25%,
+      #f5d0fe,
+      #c084fc 55%,
+      #7e22ce
+    );
+
+  border: 2px solid rgba(255, 255, 255, 0.9);
+
+  box-shadow:
+    0 0 0 3px rgba(168, 85, 247, 0.16),
+    0 5px 15px rgba(147, 51, 234, 0.25);
+
+  overflow: visible;
+}
+
+.aspirella-launcher-avatar > span {
+  font-size: 27px;
+  line-height: 1;
+
+  animation: aspirella-avatar-wave 3s ease-in-out infinite;
+}
+
+.aspirella-launcher-avatar i {
+  position: absolute;
+  right: 0;
+  bottom: 1px;
+
+  width: 12px;
+  height: 12px;
+
+  border: 2px solid var(--asp-panel);
+  border-radius: 50%;
+
+  background: #10b981;
+}
+
+.aspirella-launcher-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+
+  white-space: nowrap;
+}
+
+.aspirella-launcher-label strong {
+  color: var(--asp-text);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+
+.aspirella-launcher-label small {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  color: var(--asp-muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.aspirella-launcher-label small svg {
+  color: var(--asp-purple-light);
+}
+
+.aspirella-launcher-arrow {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(147, 51, 234, 0.1);
+  color: var(--asp-purple-light);
+
+  transition: transform 0.25s ease;
+}
+
+.aspirella-launcher:hover .aspirella-launcher-arrow {
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   COMMON POPUP PANEL
+========================================== */
+
+.aspirella-panel {
+  pointer-events: auto;
+
+  width: 100%;
+  max-width: 390px;
+
+  position: relative;
+
+  margin-bottom: 14px;
+
+  border: 1px solid var(--asp-border);
+  border-radius: 23px;
+
+  background: var(--asp-panel);
+  color: var(--asp-text);
+
+  box-shadow: var(--asp-shadow);
+
+  overflow: hidden;
+
+  transform-origin: bottom right;
+
+  animation: aspirella-panel-enter 0.3s ease both;
+}
+
+.aspirella-position-left .aspirella-panel {
+  transform-origin: bottom left;
+}
+
+/* ==========================================
+   PANEL TOP BAR
+========================================== */
+
+.aspirella-panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 17px 0;
+}
+
+.aspirella-online {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--asp-muted);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.aspirella-online > span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: #10b981;
+
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+}
+
+/* ==========================================
+   ICON BUTTONS
+========================================== */
+
+.aspirella-icon-button {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border: none;
+  border-radius: 10px;
+
+  background: var(--asp-surface);
+  color: var(--asp-muted);
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.aspirella-icon-button:hover {
+  background: rgba(147, 51, 234, 0.13);
+  color: var(--asp-purple-light);
+  transform: scale(1.05);
+}
+
+/* ==========================================
+   WELCOME POPUP
+========================================== */
+
+.aspirella-welcome {
+  padding-bottom: 21px;
+  text-align: center;
+}
+
+.aspirella-welcome-avatar {
+  position: relative;
+
+  width: 112px;
+  height: 112px;
+
+  margin: 17px auto 13px;
+
+  display: grid;
+  place-items: center;
+}
+
+.aspirella-avatar-orbit {
+  position: absolute;
+  inset: 0;
+
+  border: 1.5px dashed rgba(168, 85, 247, 0.6);
+  border-radius: 50%;
+
+  animation: aspirella-orbit 12s linear infinite;
+}
+
+.aspirella-avatar-orbit::before,
+.aspirella-avatar-orbit::after {
+  content: '';
+
+  position: absolute;
+
+  width: 10px;
+  height: 10px;
+
+  border-radius: 50%;
+  background: var(--asp-cyan);
+}
+
+.aspirella-avatar-orbit::before {
+  top: 12px;
+  right: 13px;
+}
+
+.aspirella-avatar-orbit::after {
+  bottom: 12px;
+  left: 13px;
+
+  background: var(--asp-purple-light);
+}
+
+.aspirella-avatar-face {
+  position: relative;
+
+  width: 88px;
+  height: 88px;
+
+  display: grid;
+  place-items: center;
+
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #f5d0fe,
+      #c084fc 60%,
+      #7e22ce
+    );
+
+  box-shadow:
+    0 0 0 5px rgba(147, 51, 234, 0.12),
+    0 10px 30px rgba(147, 51, 234, 0.2);
+
+  animation: aspirella-avatar-float 3s ease-in-out infinite;
+}
+
+.aspirella-avatar-face > span {
+  font-size: 48px;
+  line-height: 1;
+}
+
+.aspirella-avatar-sparkle {
+  position: absolute;
+  top: 3px;
+  right: -12px;
+
+  color: #f59e0b;
+
+  animation: aspirella-sparkle 2s ease-in-out infinite;
+}
+
+.aspirella-welcome-kicker {
+  display: block;
+
+  margin-top: 5px;
+
+  color: var(--asp-purple-light);
+
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.4px;
+}
+
+.aspirella-welcome h2 {
+  margin: 9px 12px 8px;
+
+  color: var(--asp-text);
+
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.aspirella-welcome h2 span {
+  background: linear-gradient(
+    100deg,
+    #9333ea,
+    #06b6d4
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.aspirella-welcome > p {
+  max-width: 310px;
+
+  margin: 0 auto;
+
+  padding: 0 17px;
+
+  color: var(--asp-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   PRIMARY BUTTON
+========================================== */
+
+.aspirella-primary-button {
+  width: calc(100% - 36px);
+  min-height: 47px;
+
+  margin: 19px 18px 0;
+  padding: 0 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  border: none;
+  border-radius: 13px;
+
+  background: linear-gradient(
+    110deg,
+    #9333ea,
+    #7c3aed,
+    #0891b2
+  );
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow: 0 7px 20px rgba(147, 51, 234, 0.22);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.aspirella-primary-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 26px rgba(147, 51, 234, 0.3);
+}
+
+.aspirella-button-arrow {
+  margin-left: auto;
+}
+
+.aspirella-welcome-note {
+  display: block;
+
+  margin-top: 13px;
+  padding: 0 10px;
+
+  color: var(--asp-muted);
+
+  font-size: 10px;
+}
+
+/* ==========================================
+   CHAT PANEL
+========================================== */
+
+.aspirella-chat {
+  height: min(570px, calc(100dvh - 115px));
+  min-height: 390px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* CHAT HEADER */
+
+.aspirella-chat-header {
+  min-height: 66px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 13px;
+
+  border-bottom: 1px solid var(--asp-border);
+
+  background: var(--asp-panel);
+}
+
+.aspirella-chat-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aspirella-mini-avatar {
+  position: relative;
+
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #e9d5ff,
+    #a855f7,
+    #7e22ce
+  );
+}
+
+.aspirella-mini-avatar > span {
+  font-size: 23px;
+}
+
+.aspirella-mini-avatar i {
+  position: absolute;
+  right: -1px;
+  bottom: 0;
+
+  width: 10px;
+  height: 10px;
+
+  border: 2px solid var(--asp-panel);
+  border-radius: 50%;
+
+  background: #10b981;
+}
+
+.aspirella-chat-identity > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.aspirella-chat-identity strong {
+  color: var(--asp-text);
+
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.aspirella-chat-identity > div:last-child > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  color: var(--asp-muted);
+
+  font-size: 9px;
+}
+
+.aspirella-chat-identity > div:last-child > span i {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.aspirella-chat-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* CHAT INTRO */
+
+.aspirella-chat-intro {
+  min-height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  background: rgba(147, 51, 234, 0.07);
+
+  color: var(--asp-purple-light);
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   MESSAGES AREA
+========================================== */
+
+.aspirella-messages {
+  flex: 1;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+
+  padding: 15px 13px;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.4) transparent;
+}
+
+.aspirella-messages::-webkit-scrollbar {
+  width: 5px;
+}
+
+.aspirella-messages::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: rgba(168, 85, 247, 0.4);
+}
+
+/* MESSAGE ROW */
+
+.aspirella-message {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+
+  max-width: 95%;
+
+  animation: aspirella-message-enter 0.25s ease both;
+}
+
+.aspirella-message-assistant {
+  align-self: flex-start;
+}
+
+.aspirella-message-user {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+
+/* MESSAGE AVATAR */
+
+.aspirella-message-avatar {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(147, 51, 234, 0.13);
+  color: var(--asp-purple-light);
+}
+
+/* MESSAGE BUBBLE */
+
+.aspirella-message-bubble {
+  padding: 10px 12px;
+
+  border-radius: 13px 13px 13px 4px;
+
+  background: var(--asp-assistant-message);
+  color: var(--asp-text);
+
+  font-size: 11px;
+  line-height: 1.65;
+
+  overflow-wrap: anywhere;
+}
+
+.aspirella-message-user .aspirella-message-bubble {
+  border-radius: 13px 13px 4px 13px;
+
+  background: var(--asp-user-message);
+  color: #ffffff;
+}
+
+/* ==========================================
+   SUGGESTED QUESTIONS
+========================================== */
+
+.aspirella-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  margin-left: 31px;
+}
+
+.aspirella-suggestions > span {
+  margin-bottom: 2px;
+
+  color: var(--asp-muted);
+
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.8px;
+}
+
+.aspirella-suggestions button {
+  min-height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  padding: 7px 10px;
+
+  border: 1px solid var(--asp-border);
+  border-radius: 9px;
+
+  background: var(--asp-panel);
+  color: var(--asp-text);
+
+  font-size: 10px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.aspirella-suggestions button:hover:not(:disabled) {
+  border-color: var(--asp-purple-light);
+  background: rgba(147, 51, 234, 0.08);
+
+  transform: translateX(3px);
+}
+
+.aspirella-suggestions button svg {
+  flex-shrink: 0;
+  color: var(--asp-purple-light);
+}
+
+.aspirella-suggestions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   TYPING ANIMATION
+========================================== */
+
+.aspirella-typing {
+  min-width: 60px;
+  min-height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  padding: 8px 12px;
+
+  border-radius: 12px 12px 12px 4px;
+
+  background: var(--asp-assistant-message);
+}
+
+.aspirella-typing i {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: var(--asp-purple-light);
+
+  animation: aspirella-typing 1s infinite ease-in-out;
+}
+
+.aspirella-typing i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.aspirella-typing i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* ==========================================
+   CHAT INPUT
+========================================== */
+
+.aspirella-chat-input {
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin: 0 12px;
+  padding: 5px 6px 5px 13px;
+
+  border: 1px solid var(--asp-border);
+  border-radius: 13px;
+
+  background: var(--asp-input-bg);
+
+  transition: border-color 0.2s ease;
+}
+
+.aspirella-chat-input:focus-within {
+  border-color: var(--asp-purple-light);
+}
+
+.aspirella-chat-input input {
+  width: 100%;
+  min-width: 0;
+  height: 38px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: var(--asp-text);
+
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.aspirella-chat-input input::placeholder {
+  color: var(--asp-muted);
+}
+
+.aspirella-chat-input input:disabled {
+  opacity: 0.6;
+}
+
+.aspirella-chat-input button {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #9333ea,
+    #7c3aed
+  );
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.aspirella-chat-input button:hover:not(:disabled) {
+  transform: scale(1.06);
+}
+
+.aspirella-chat-input button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   DISCLAIMER
+========================================== */
+
+.aspirella-chat-disclaimer {
+  padding: 9px 8px 11px;
+
+  color: var(--asp-muted);
+
+  font-size: 9px;
+  text-align: center;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes aspirella-launcher-enter {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aspirella-launcher-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes aspirella-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aspirella-avatar-wave {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-5deg);
+  }
+
+  75% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes aspirella-avatar-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes aspirella-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes aspirella-sparkle {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+
+  50% {
+    opacity: 0.55;
+    transform: scale(0.75) rotate(20deg);
+  }
+}
+
+@keyframes aspirella-typing {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes aspirella-message-enter {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 600px) {
+  .aspirella-widget {
+    bottom: 14px;
+    width: min(370px, calc(100vw - 24px));
+  }
+
+  .aspirella-position-right {
+    right: 12px;
+  }
+
+  .aspirella-position-left {
+    left: 12px;
+  }
+
+  .aspirella-panel {
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .aspirella-chat {
+    height: min(540px, calc(100dvh - 100px));
+    min-height: 350px;
+  }
+
+  .aspirella-launcher {
+    min-height: 60px;
+    gap: 9px;
+    padding: 7px 11px 7px 8px;
+  }
+
+  .aspirella-launcher-avatar {
+    width: 44px;
+    height: 44px;
+  }
+
+  .aspirella-launcher-avatar > span {
+    font-size: 25px;
+  }
+
+  .aspirella-launcher-label strong {
+    font-size: 12px;
+  }
+
+  .aspirella-launcher-label small {
+    font-size: 9px;
+  }
+
+  .aspirella-welcome h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 380px) {
+  .aspirella-launcher {
+    gap: 7px;
+  }
+
+  .aspirella-launcher-label strong {
+    font-size: 11px;
+  }
+
+  .aspirella-launcher-label small {
+    font-size: 8px;
+  }
+
+  .aspirella-launcher-arrow {
+    width: 22px;
+    height: 22px;
+  }
+
+  .aspirella-chat {
+    height: min(510px, calc(100dvh - 90px));
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .aspirella-widget *,
+  .aspirella-widget *::before,
+  .aspirella-widget *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ------------------------------------------
+   1. FLOATING LAUNCHER
+------------------------------------------ */
+
+.aspirella-launcher {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+
+  animation:
+    aspirella-launcher-arrive 1s cubic-bezier(.16, 1, .3, 1) both,
+    aspirella-launcher-breathe 3s ease-in-out 1s infinite;
+}
+
+.aspirella-launcher::before {
+  content: '';
+
+  position: absolute;
+  inset: -5px;
+
+  z-index: -1;
+
+  border: 2px solid rgba(168, 85, 247, 0.45);
+  border-radius: 50px;
+
+  opacity: 0;
+
+  animation: aspirella-launcher-ring 2.8s ease-out 1.2s infinite;
+}
+
+.aspirella-launcher::after {
+  content: '';
+
+  position: absolute;
+  inset: -9px;
+
+  z-index: -2;
+
+  border: 1px solid rgba(6, 182, 212, 0.35);
+  border-radius: 50px;
+
+  animation: aspirella-launcher-ring 2.8s ease-out 1.8s infinite;
+}
+
+.aspirella-launcher:hover {
+  animation-play-state: paused;
+  transform: translateY(-5px) scale(1.035);
+}
+
+/* Floating breathing */
+
+@keyframes aspirella-launcher-breathe {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-7px) scale(1.015);
+  }
+}
+
+/* Expanding glow rings */
+
+@keyframes aspirella-launcher-ring {
+  0% {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+
+  25% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+}
+
+/* Initial entrance */
+
+@keyframes aspirella-launcher-arrive {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.65) rotate(-8deg);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.06) rotate(2deg);
+  }
+
+  85% {
+    transform: translateY(4px) scale(0.98);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0);
+  }
+}
+
+/* ------------------------------------------
+   2. LAUNCHER AVATAR MOTION
+------------------------------------------ */
+
+.aspirella-launcher-avatar {
+  animation: aspirella-avatar-breathe 2.5s ease-in-out infinite;
+}
+
+.aspirella-launcher-avatar > span {
+  display: inline-block;
+
+  transform-origin: bottom center;
+
+  animation:
+    aspirella-character-wave 4s ease-in-out infinite;
+}
+
+.aspirella-launcher-avatar i {
+  animation: aspirella-online-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes aspirella-avatar-breathe {
+  0%, 100% {
+    box-shadow:
+      0 0 0 3px rgba(168, 85, 247, 0.16),
+      0 5px 15px rgba(147, 51, 234, 0.25);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 7px rgba(168, 85, 247, 0.09),
+      0 0 25px rgba(147, 51, 234, 0.4);
+  }
+}
+
+@keyframes aspirella-character-wave {
+  0%, 75%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+
+  80% {
+    transform: rotate(-12deg) translateY(-3px);
+  }
+
+  85% {
+    transform: rotate(12deg) translateY(-4px);
+  }
+
+  90% {
+    transform: rotate(-8deg) translateY(-2px);
+  }
+
+  95% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes aspirella-online-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5);
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+}
+
+/* ------------------------------------------
+   3. LAUNCHER TEXT ANIMATION
+------------------------------------------ */
+
+.aspirella-launcher-label {
+  animation: aspirella-label-enter 0.8s ease 0.3s both;
+}
+
+.aspirella-launcher-arrow {
+  animation: aspirella-arrow-bounce 2s ease-in-out infinite;
+}
+
+@keyframes aspirella-label-enter {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes aspirella-arrow-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+/* ------------------------------------------
+   4. POPUP ENTRANCE
+------------------------------------------ */
+
+.aspirella-panel {
+  animation:
+    aspirella-popup-spring 0.65s cubic-bezier(.16, 1, .3, 1) both;
+  transform-origin: bottom right;
+  will-change: transform, opacity;
+}
+
+.aspirella-position-left .aspirella-panel {
+  transform-origin: bottom left;
+}
+
+@keyframes aspirella-popup-spring {
+  0% {
+    opacity: 0;
+    transform: translateY(45px) scale(0.72);
+    filter: blur(8px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateY(-7px) scale(1.025);
+    filter: blur(0);
+  }
+
+  80% {
+    transform: translateY(3px) scale(0.99);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* ------------------------------------------
+   5. WELCOME AVATAR MOTION
+------------------------------------------ */
+
+.aspirella-welcome-avatar {
+  animation: aspirella-avatar-enter 0.9s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.aspirella-avatar-orbit {
+  animation: aspirella-orbit 8s linear infinite;
+}
+
+.aspirella-avatar-face {
+  animation:
+    aspirella-avatar-hover 3s ease-in-out infinite,
+    aspirella-avatar-glow 3s ease-in-out infinite;
+}
+
+.aspirella-avatar-face > span {
+  display: inline-block;
+
+  animation: aspirella-welcome-wave 4s ease-in-out infinite;
+}
+
+.aspirella-avatar-sparkle {
+  animation: aspirella-sparkle-motion 2s ease-in-out infinite;
+}
+
+@keyframes aspirella-avatar-enter {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(-35deg);
+  }
+
+  70% {
+    opacity: 1;
+    transform: scale(1.13) rotate(8deg);
+  }
+
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes aspirella-avatar-hover {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateY(-9px) rotate(2deg);
+  }
+}
+
+@keyframes aspirella-avatar-glow {
+  0%, 100% {
+    box-shadow:
+      0 0 0 5px rgba(147, 51, 234, 0.12),
+      0 10px 30px rgba(147, 51, 234, 0.2);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 10px rgba(147, 51, 234, 0.07),
+      0 0 35px rgba(6, 182, 212, 0.3);
+  }
+}
+
+@keyframes aspirella-welcome-wave {
+  0%, 70%, 100% {
+    transform: rotate(0);
+  }
+
+  76% {
+    transform: rotate(-10deg);
+  }
+
+  82% {
+    transform: rotate(10deg);
+  }
+
+  88% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes aspirella-sparkle-motion {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+
+  50% {
+    opacity: 0.4;
+    transform: scale(0.6) rotate(35deg);
+  }
+}
+
+/* ------------------------------------------
+   6. WELCOME CONTENT STAGGER
+------------------------------------------ */
+
+.aspirella-welcome-kicker {
+  animation: aspirella-content-rise 0.6s ease 0.25s both;
+}
+
+.aspirella-welcome h2 {
+  animation: aspirella-content-rise 0.7s ease 0.35s both;
+}
+
+.aspirella-welcome > p {
+  animation: aspirella-content-rise 0.7s ease 0.45s both;
+}
+
+.aspirella-primary-button {
+  animation: aspirella-button-enter 0.7s ease 0.55s both;
+}
+
+.aspirella-welcome-note {
+  animation: aspirella-content-rise 0.7s ease 0.7s both;
+}
+
+@keyframes aspirella-content-rise {
+  from {
+    opacity: 0;
+    transform: translateY(17px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aspirella-button-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.9);
+  }
+
+  75% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.025);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ------------------------------------------
+   7. PRIMARY BUTTON GLOW
+------------------------------------------ */
+
+.aspirella-primary-button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.aspirella-primary-button::before {
+  content: '';
+
+  position: absolute;
+  top: -50%;
+  left: -100%;
+
+  width: 55%;
+  height: 200%;
+
+  background: rgba(255, 255, 255, 0.2);
+
+  transform: rotate(25deg);
+
+  transition: left 0.7s ease;
+
+  z-index: -1;
+}
+
+.aspirella-primary-button:hover::before {
+  left: 150%;
+}
+
+.aspirella-primary-button:hover {
+  transform: translateY(-4px) scale(1.02);
+
+  box-shadow:
+    0 12px 30px rgba(147, 51, 234, 0.4),
+    0 0 18px rgba(6, 182, 212, 0.2);
+}
+
+/* ------------------------------------------
+   8. CHAT HEADER MOTION
+------------------------------------------ */
+
+.aspirella-chat-header {
+  animation: aspirella-header-enter 0.6s ease both;
+}
+
+.aspirella-mini-avatar {
+  animation: aspirella-mini-float 2.8s ease-in-out infinite;
+}
+
+.aspirella-mini-avatar > span {
+  display: inline-block;
+  animation: aspirella-character-wave 4s ease-in-out infinite;
+}
+
+.aspirella-mini-avatar i {
+  animation: aspirella-online-pulse 1.8s ease-in-out infinite;
+}
+
+.aspirella-chat-identity strong {
+  animation: aspirella-content-rise 0.5s ease 0.1s both;
+}
+
+@keyframes aspirella-header-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aspirella-mini-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* ------------------------------------------
+   9. CHAT INTRO SHIMMER
+------------------------------------------ */
+
+.aspirella-chat-intro {
+  position: relative;
+  overflow: hidden;
+}
+
+.aspirella-chat-intro::after {
+  content: '';
+
+  position: absolute;
+  top: 0;
+  left: -100%;
+
+  width: 60%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(168, 85, 247, 0.13),
+    transparent
+  );
+
+  animation: aspirella-intro-shimmer 4s ease-in-out infinite;
+}
+
+.aspirella-chat-intro svg {
+  animation: aspirella-sparkle-motion 2s ease-in-out infinite;
+}
+
+@keyframes aspirella-intro-shimmer {
+  0%, 45% {
+    left: -100%;
+  }
+
+  100% {
+    left: 150%;
+  }
+}
+
+/* ------------------------------------------
+   10. MESSAGE BUBBLE ENTRANCE
+------------------------------------------ */
+
+.aspirella-message {
+  animation: aspirella-message-pop 0.45s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.aspirella-message-user {
+  transform-origin: bottom right;
+}
+
+.aspirella-message-assistant {
+  transform-origin: bottom left;
+}
+
+@keyframes aspirella-message-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(15px) scale(0.88);
+  }
+
+  75% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.015);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ------------------------------------------
+   11. TYPING INDICATOR
+------------------------------------------ */
+
+.aspirella-typing {
+  animation: aspirella-typing-bubble 1.5s ease-in-out infinite;
+}
+
+.aspirella-typing i {
+  animation: aspirella-typing-wave 0.85s ease-in-out infinite;
+}
+
+.aspirella-typing i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.aspirella-typing i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes aspirella-typing-bubble {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes aspirella-typing-wave {
+  0%, 60%, 100% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0.4;
+  }
+
+  30% {
+    transform: translateY(-6px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+/* ------------------------------------------
+   12. SUGGESTION BUTTONS
+------------------------------------------ */
+
+.aspirella-suggestions button {
+  position: relative;
+  overflow: hidden;
+
+  animation: aspirella-suggestion-enter 0.5s ease both;
+}
+
+.aspirella-suggestions button:nth-of-type(1) {
+  animation-delay: 0.1s;
+}
+
+.aspirella-suggestions button:nth-of-type(2) {
+  animation-delay: 0.2s;
+}
+
+.aspirella-suggestions button:nth-of-type(3) {
+  animation-delay: 0.3s;
+}
+
+.aspirella-suggestions button:nth-of-type(4) {
+  animation-delay: 0.4s;
+}
+
+.aspirella-suggestions button:hover:not(:disabled) {
+  transform: translateX(5px) scale(1.015);
+  box-shadow: 0 4px 14px rgba(147, 51, 234, 0.1);
+}
+
+@keyframes aspirella-suggestion-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ------------------------------------------
+   13. SEND BUTTON
+------------------------------------------ */
+
+.aspirella-chat-input button {
+  position: relative;
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.aspirella-chat-input button:not(:disabled) {
+  animation: aspirella-send-pulse 2s ease-in-out infinite;
+}
+
+.aspirella-chat-input button:not(:disabled):hover {
+  transform: rotate(10deg) scale(1.12);
+
+  box-shadow:
+    0 0 15px rgba(147, 51, 234, 0.4),
+    0 0 25px rgba(6, 182, 212, 0.15);
+}
+
+.aspirella-chat-input button:active:not(:disabled) {
+  transform: scale(0.88);
+}
+
+@keyframes aspirella-send-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(147, 51, 234, 0);
+  }
+
+  50% {
+    box-shadow: 0 0 12px rgba(147, 51, 234, 0.3);
+  }
+}
+
+/* ------------------------------------------
+   14. CLOSE AND MINIMIZE BUTTONS
+------------------------------------------ */
+
+.aspirella-icon-button:hover {
+  transform: rotate(8deg) scale(1.1);
+}
+
+.aspirella-chat-actions .aspirella-icon-button:active {
+  transform: scale(0.85);
+}
+
+/* ------------------------------------------
+   15. CHAT INPUT FOCUS EFFECT
+------------------------------------------ */
+
+.aspirella-chat-input:focus-within {
+  animation: aspirella-input-glow 2s ease-in-out infinite;
+}
+
+@keyframes aspirella-input-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(147, 51, 234, 0);
+  }
+
+  50% {
+    box-shadow: 0 0 14px rgba(147, 51, 234, 0.13);
+  }
+}
+
+/* ------------------------------------------
+   16. PANEL BACKGROUND ATMOSPHERE
+------------------------------------------ */
+
+.aspirella-welcome {
+  background-image:
+    radial-gradient(
+      circle at 50% 25%,
+      rgba(147, 51, 234, 0.09),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      rgba(6, 182, 212, 0.06),
+      transparent 35%
+    );
+}
+
+.aspirella-dark.aspirella-widget-open .aspirella-panel {
+  background-color: var(--asp-panel);
+}
+
+/* ------------------------------------------
+   17. SMOOTH MESSAGE SCROLL
+------------------------------------------ */
+
+.aspirella-messages {
+  scroll-behavior: smooth;
+  scroll-padding-bottom: 15px;
+}
+
+/* ------------------------------------------
+   18. ACCESSIBILITY
+------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  .aspirella-widget *,
+  .aspirella-widget *::before,
+  .aspirella-widget *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

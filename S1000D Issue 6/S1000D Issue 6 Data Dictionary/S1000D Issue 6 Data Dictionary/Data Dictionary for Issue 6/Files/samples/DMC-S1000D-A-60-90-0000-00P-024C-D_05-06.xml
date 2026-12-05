@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<descrCircuitIdent>
+   <fieldName>Circuit Code</fieldName>
+   <descr>Aircraft electrical systems are identified by a primary alphabetic letter (eg, A = Armament). A circuit within a system is identified by the primary alphabetic letter (system identification) and a secondary letter (subsystem identification). Both letters together make the circuit code (eg, AG = Gun System).</descr>
+   <refs>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="1B"
+                    systemDiffCode="B"
+                    systemCode="91"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="12"
+                    disassyCode="03"
+                    disassyCodeVariant="A"
+                    infoCode="018"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"/>
+         </dmRefIdent>
+      </dmRef>
+   </refs>
+</descrCircuitIdent>

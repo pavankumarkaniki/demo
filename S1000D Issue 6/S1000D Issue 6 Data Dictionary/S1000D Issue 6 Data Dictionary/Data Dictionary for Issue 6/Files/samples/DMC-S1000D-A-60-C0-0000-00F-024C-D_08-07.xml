@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcFeedbackItemGroup>
+   <lcFeedbackItem attemptMatch="1" feedbackStatus="fbCorrect">
+      <description>
+         <para>Correct!</para>
+      </description>
+      <internalRef internalRefId="ao_003">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="2" feedbackStatus="fbCorrect">
+      <description>
+         <para>You got it right this time. Good work!</para>
+      </description>
+      <internalRef internalRefId="ao_003">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="1" feedbackStatus="fbIncorrect">
+      <description>
+         <para>The answer <emphasis>"headset/fork"</emphasis> is incorrect. Try again!</para>
+      </description>
+      <internalRef internalRefId="ao_001">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="1" feedbackStatus="fbIncorrect">
+      <description>
+         <para>
+The answer <emphasis>"fork/handlebar"</emphasis> is incorrect. Try again!
+</para>
+      </description>
+      <internalRef internalRefId="ao_002">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem>
+      <description>
+         <para>Correct!</para>
+      </description>
+      <internalRef internalRefId="ao_003">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="1" feedbackStatus="fbIncorrect">
+      <description>
+         <para>
+The answer <emphasis>"frame/handlebar"</emphasis> is incorrect. Try again!
+</para>
+      </description>
+      <internalRef internalRefId="ao_004">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="2" feedbackStatus="fbIncorrect">
+      <description>
+         <para>
+The answer <emphasis>"headset/fork"</emphasis> is incorrect. The correct answer is handlebar/headset.
+</para>
+      </description>
+      <internalRef internalRefId="ao_001">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="2" feedbackStatus="fbIncorrect">
+      <description>
+         <para>
+The answer <emphasis>"fork/handlebar"</emphasis> is incorrect. The correct answer is handlebar/headset.
+</para>
+      </description>
+      <internalRef internalRefId="ao_002">
+</internalRef>
+   </lcFeedbackItem>
+   <lcFeedbackItem attemptMatch="2" feedbackStatus="fbIncorrect">
+      <description>
+         <para>
+The answer <emphasis>"frame/handlebar"</emphasis> is incorrect. The correct answer is handlebar/headset.
+</para>
+      </description>
+      <internalRef internalRefId="ao_004">
+</internalRef>
+   </lcFeedbackItem>
+</lcFeedbackItemGroup>

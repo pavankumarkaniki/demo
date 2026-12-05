@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+    <commonRepository>
+        <terminologyRepository>
+            <terminologySpec id="trm-acr-0001" termType="tt01">
+                <terminologyIdent terminologyIdentNumber="trm-acr00a5001-1"/>
+                <terminologyTerm>EPWG</terminologyTerm>
+                <terminologyDefinition>
+                    <terminologyPara>Electronic Publication Working Group</terminologyPara>
+                </terminologyDefinition>
+            </terminologySpec>
+            <terminologySpec id="trm-abv-0001" termType="tt02">
+                <terminologyIdent terminologyIdentNumber="trm-abv00a7001-1"/>
+                <terminologyTerm>abv.</terminologyTerm>
+                <terminologyDefinition>
+                    <terminologyPara>abbreviation</terminologyPara>
+                </terminologyDefinition>
+            </terminologySpec>
+            <terminologySpec id="trm-sym-0001" termType="tt04">
+                <terminologyIdent terminologyIdentNumber="trm-sym00a9001-1"/>
+                <terminologyTerm>
+                    <symbol infoEntityIdent="ICN-UNECE-GHS07-001-01"
+                        reproductionHeight="0.5in" reproductionWidth=".5in"/>
+                </terminologyTerm>
+                <terminologyDefinition>
+                    <terminologyPara>Warning Icon</terminologyPara>
+                </terminologyDefinition>
+            </terminologySpec>
+        </terminologyRepository>
+    </commonRepository>
+</content>

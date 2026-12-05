@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<updateStatus>
+   <sourceDmIdent>
+      <dmCode modelIdentCode="S1000DLIGHTING"
+              systemDiffCode="AAA"
+              systemCode="D00"
+              subSystemCode="0"
+              subSubSystemCode="0"
+              assyCode="00"
+              disassyCode="00"
+              disassyCodeVariant="AA"
+              infoCode="00G"
+              infoCodeVariant="A"
+              itemLocationCode="D"/>
+      <language languageIsoCode="en" countryIsoCode="US"/>
+      <issueInfo issueNumber="001" inWork="00"/>
+   </sourceDmIdent>
+   <targetDmIssueInfo inWork="00" issueNumber="002"/>
+   <responsiblePartnerCompany enterpriseCode="U8025">
+      <enterpriseName>UK MoD</enterpriseName>
+   </responsiblePartnerCompany>
+   <originator enterpriseCode="U8025">
+      <enterpriseName>UK MoD</enterpriseName>
+   </originator>
+   <brexDmRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="022"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+            <issueInfo issueNumber="007" inWork="00"/>
+         </dmRefIdent>
+      </dmRef>
+   </brexDmRef>
+   <qualityAssurance>
+      <unverified/>
+   </qualityAssurance>
+</updateStatus>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbTimeInfo applicRefId="app-0003" sbAggregationLevelFlag="1">
+   <sbCondition>
+      <refs>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="D00"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="01"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="933"
+                       infoCodeVariant="A"
+                       itemLocationCode="A"/>
+            </dmRefIdent>
+         </dmRef>
+      </refs>
+   </sbCondition>
+   <sbDuration>
+      <quantity quantityType="qty04">
+         <quantityGroup>
+            <quantityValue quantityUnitOfMeasure="h">3,0</quantityValue>
+         </quantityGroup>
+      </quantity>
+   </sbDuration>
+   <sbEstimatedTime>
+      <quantity quantityType="qty04">
+         <quantityGroup>
+            <quantityValue quantityUnitOfMeasure="h">5,0</quantityValue>
+         </quantityGroup>
+      </quantity>
+   </sbEstimatedTime>
+</sbTimeInfo>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<copyright>
+   <copyrightPara>For Copyright information, refer to
+<dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="A"
+                    systemCode="00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="A"
+                    infoCode="021"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+         </dmRefIdent>
+      </dmRef> and 
+<dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000D"
+                    systemDiffCode="A"
+                    systemCode="00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="01"
+                    disassyCodeVariant="A"
+                    infoCode="021"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+         </dmRefIdent>
+      </dmRef>
+   </copyrightPara>
+</copyright>

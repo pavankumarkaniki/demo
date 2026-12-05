@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbImpactList>
+   <sbImpact applicRefId="app-0002" sbImpactType="sbit01">
+      <quantity quantityType="qty08">
+         <quantityGroup>
+            <quantityValue quantityUnitOfMeasure="kg">+0.5</quantityValue>
+            <quantityValue quantityUnitOfMeasure="lbm">+1.1</quantityValue>
+         </quantityGroup>
+      </quantity>
+   </sbImpact>
+   <sbImpact applicRefId="app-0003" sbImpactType="sbit01">
+      <quantity quantityType="qty08">
+         <quantityGroup>
+            <quantityValue quantityUnitOfMeasure="kg">+0.8</quantityValue>
+            <quantityValue quantityUnitOfMeasure="lbm">+1.7</quantityValue>
+         </quantityGroup>
+      </quantity>
+   </sbImpact>
+</sbImpactList>

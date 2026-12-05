@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isolationProcedureEndAlts id="ipec-0002">
+   <isolationProcedureEnd id="ipe-0002">
+      <action>Deflate the tire until the pressure is 2700 hPa</action>
+   </isolationProcedureEnd>
+   <isolationProcedureEnd id="ipe-0003">
+      <action>Inflate the tire as given in <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="DA0"
+                       subSystemCode="1"
+                       subSubSystemCode="0"
+                       assyCode="20"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="215"
+                       infoCodeVariant="A"
+                       itemLocationCode="A"/>
+            </dmRefIdent>
+         </dmRef>
+      </action>
+   </isolationProcedureEnd>
+</isolationProcedureEndAlts>

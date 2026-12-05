@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dialogAlts>
+   <dialog applicRefId="applic3">
+      <userEntry dataEntryFieldLength="3">
+         <prompt>
+            <paraBasic>Enter your age</paraBasic>
+         </prompt>
+         <variableRef variableName="age"/>
+      </userEntry>
+   </dialog>
+   <dialog applicRefId="applic4">
+      <userEntry dataEntryFieldLength="3">
+         <prompt>
+            <paraBasic>How old do you feel?</paraBasic>
+         </prompt>
+         <variableRef variableName="age"/>
+      </userEntry>
+   </dialog>
+</dialogAlts>

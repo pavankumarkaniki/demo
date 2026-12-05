@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transverseLink>
+   <electricalEquipConnection>
+      <contact contactIdent="1"/>
+      <contact contactIdent="2"/>
+      <contact contactIdent="3"/>
+      <contact contactIdent="4"/>
+   </electricalEquipConnection>
+   <electricalEquipConnection>
+      <contact contactIdent="5"/>
+      <contact contactIdent="6"/>
+   </electricalEquipConnection>
+</transverseLink>

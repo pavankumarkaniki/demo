@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqCondDm>
+   <reqCond>The tire is removed.</reqCond>
+   <dmRef>
+      <dmRefIdent>
+         <dmCode modelIdentCode="S1000DBIKE"
+                 systemDiffCode="AAA"
+                 systemCode="DA0"
+                 subSystemCode="1"
+                 subSubSystemCode="0"
+                 assyCode="20"
+                 disassyCode="00"
+                 disassyCodeVariant="AA"
+                 infoCode="215"
+                 infoCodeVariant="A"
+                 itemLocationCode="A">
+</dmCode>
+      </dmRefIdent>
+   </dmRef>
+</reqCondDm>

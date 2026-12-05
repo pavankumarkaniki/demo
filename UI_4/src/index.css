@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'Avenir Next LT Pro';
+  src: url('./fonts/Avenir Next LT Pro Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Avenir Next LT Pro", sans-serif;
+  --font-display: "Avenir Next LT Pro", sans-serif;
+  --font-mono: "Avenir Next LT Pro", monospace;
+
+  --color-eng-dark: #090a0f;
+  --color-eng-panel: #11131c;
+  --color-eng-border: #222638;
+  --color-eng-purple: #8b5cf6;
+  --color-eng-purple-dim: #2e1d4d;
+  --color-eng-cyan: #06b6d4;
+  --color-eng-green: #10b981;
+  --color-eng-amber: #f59e0b;
+  --color-eng-red: #ef4444;
+
+  --color-cad-paper: #FAF9F6;
+  --color-cad-border: #CBD5E1;
+  --color-cad-purple: #633394;
+  --color-cad-purple-hover: #4D2678;
+}
+
+/* Global typography */
+:root {
+  font-family: "Avenir Next LT Pro", sans-serif;
+  --font-sans: "Avenir Next LT Pro", sans-serif;
+  --font-display: "Avenir Next LT Pro", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: "Avenir Next LT Pro", sans-serif;
+}
+
+* {
+  font-family: 'Avenir Next LT Pro', sans-serif !important;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* CAD Blueprint Grid */
+.cad-grid-light {
+  background-color: #FAF9F6;
+  background-image:
+    radial-gradient(#CBD5E1 1px, transparent 1px),
+    linear-gradient(to right, rgba(226, 232, 240, 0.6) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 232, 240, 0.6) 1px, transparent 1px);
+  background-size: 30px 30px, 150px 150px, 150px 150px;
+}
+
+.engineering-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.engineering-grid-fine {
+  background-size: 10px 10px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+/* Scanline */
+.scanline {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0,0,0,0.2) 50%,
+    rgba(0,0,0,0.2)
+  );
+  background-size: 100% 4px;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f0f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 51, 148, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 51, 148, 0.48);
+}
+
+svg text {
+  stroke: none !important;
+  font-family: 'Avenir Next LT Pro', sans-serif !important;
+}

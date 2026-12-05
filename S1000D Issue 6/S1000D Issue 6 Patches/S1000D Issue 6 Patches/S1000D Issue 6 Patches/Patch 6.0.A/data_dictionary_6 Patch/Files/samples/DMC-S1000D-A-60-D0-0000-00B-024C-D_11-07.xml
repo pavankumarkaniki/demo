@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assertion>
+   <variableRef variableName="level"/>
+   <expression>
+      <stringValue>experienced</stringValue>
+   </expression>
+</assertion>

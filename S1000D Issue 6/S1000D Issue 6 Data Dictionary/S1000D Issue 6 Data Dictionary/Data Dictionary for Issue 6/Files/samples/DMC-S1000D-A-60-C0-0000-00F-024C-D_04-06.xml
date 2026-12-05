@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcAnswerOptionGroup>
+   <lcAnswerOption>
+      <lcAnswerOptionContent>
+         <description>
+            <para>Spokes</para>
+         </description>
+      </lcAnswerOptionContent>
+   </lcAnswerOption>
+   <lcAnswerOption>
+      <lcAnswerOptionContent>
+         <description>
+            <para>Control cables</para>
+         </description>
+      </lcAnswerOptionContent>
+      <lcCorrectResponse lcName="lcCorrectResponse"/>
+   </lcAnswerOption>
+   <lcAnswerOption>
+      <lcAnswerOptionContent>
+         <description>
+            <para>Chain</para>
+         </description>
+      </lcAnswerOptionContent>
+      <lcCorrectResponse lcName="lcCorrectResponse"/>
+   </lcAnswerOption>
+   <lcAnswerOption>
+      <lcAnswerOptionContent>
+         <description>
+            <para>Wheel rims</para>
+         </description>
+      </lcAnswerOptionContent>
+   </lcAnswerOption>
+</lcAnswerOptionGroup>

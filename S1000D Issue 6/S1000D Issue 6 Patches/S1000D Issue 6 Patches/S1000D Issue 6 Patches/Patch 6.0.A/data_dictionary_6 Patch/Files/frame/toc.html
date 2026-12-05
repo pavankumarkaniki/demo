@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>ASD S1000D - Data Dictionary</title>
+        <link rel="STYLESHEET" type="text/css" href="../css/styles.css" />
+        <script language="javascript" src="../js/functions.js"></script>
+    </head>
+    <body>
+        <div class="popup tochead"><span>S1000D </span><span id="popupTitle"></span></div>
+        <div class="popup issue">
+            <span>Issue</span> 
+            <span id="issue"></span>
+            <span id="dash"></span>
+            <span id="inwork"></span>
+        </div>
+        <!--<div class="popup date"><span id="date"></span></div>-->
+            <!--<xsl:text>Data Dictionary</xsl:text>-->
+            <!--<span id="tocTitle" ></span>-->
+        <p class="toctitle">Choose a category:</p>
+            <table border="0" width="100%">
+                <tr>
+                    <td>							
+                        <a href="javascript:launchDD('elem');">
+                            <b>Elements</b>
+                        </a>
+                    </td>
+                    <td>							
+                        <a href="javascript:launchDD('att');">
+                            <b>Attributes</b>
+                        </a>
+                    </td>
+                    <td>							
+                        <a href="javascript:launchDD('schema');">
+                            <b>XML Schema</b>
+                        </a>
+                    </td>
+                </tr>
+            </table>        
+        <script>
+    		console.log("starting toc");
+    		getSpecIssue();
+		</script>
+    </body>
+</html>

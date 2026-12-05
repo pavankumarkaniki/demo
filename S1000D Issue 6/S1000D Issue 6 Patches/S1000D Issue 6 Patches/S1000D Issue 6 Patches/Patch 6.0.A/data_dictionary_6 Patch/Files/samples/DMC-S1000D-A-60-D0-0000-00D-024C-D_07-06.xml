@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<externalApplication application="MMS">
+   <paraBasic>Receive Maintainer Name</paraBasic>
+   <receiveValue>
+      <variableRef variableName="Maintainer"/>
+   </receiveValue>
+</externalApplication>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<para>
+   <quantity quantityType="qty05">
+      <quantityGroup quantityGroupType="nominal">
+         <quantityValue quantityUnitOfMeasure="N.m">8</quantityValue>
+      </quantityGroup>
+   </quantity>
+</para>

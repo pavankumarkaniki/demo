@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcPerformerAnalysis>
+   <title>Performer analysis</title>
+   <description>
+      <para>This performer analysis examined the characteristics and attributes of the primary bike maintenance technician, the courier. The characteristics and attributes of a professional bike technician are addressed under another performer analysis.</para>
+   </description>
+   <lcJobTitle>
+      <description>
+         <para>Bike courier</para>
+      </description>
+   </lcJobTitle>
+   <lcJobCode>
+      <description>
+         <para>BT-1166</para>
+      </description>
+   </lcJobCode>
+   <lcEducationLevel>
+      <description>
+         <para>High school diploma, some college</para>
+      </description>
+   </lcEducationLevel>
+   <lcAge>
+      <description>
+         <para>18 to 21</para>
+      </description>
+   </lcAge>
+   <lcProfessionalBackground>
+      <description>
+         <para>The typical bike courier at Speedy Bike has limited or no professional experience in any career field. The majority are college students employed part-time by the bike courier company.</para>
+      </description>
+   </lcProfessionalBackground>
+   <lcKnowledge>
+      <description>
+         <para>Based on a survey of Speedy Bike couriers, it was concluded that the majority (90%) know the major common components and assemblies of a bike. This includes being able to describe the basic mechanical functions and relationships between those components and assemblies.</para>
+      </description>
+   </lcKnowledge>
+   <lcSkills>
+      <description>
+         <para>Prior to on-the-job experience, Speedy Bike couriers enter the job with little to no experience with bike maintenance. Chain tightening and wheel-tube replacement skills are possessed by approximately 40% of the couriers. For the majority, skills are mainly in bike operation.</para>
+      </description>
+   </lcSkills>
+   <lcAbilities>
+      <description>
+         <para>The bike couriers have the ablility to use basic hand tools required to perform routine bike maintenance tasks.</para>
+      </description>
+   </lcAbilities>
+   <lcAttitude>
+      <description>
+         <para>The majority of the bike couriers are motivated by the pay and tips received as part of the courier job. They are not concerned with or aware of how they impact the success of the business and local economy.</para>
+      </description>
+   </lcAttitude>
+</lcPerformerAnalysis>

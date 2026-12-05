@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<attentionSequentialList>
+   <attentionSequentialListItem>
+      <attentionListItemPara>First list item paragraph</attentionListItemPara>
+   </attentionSequentialListItem>
+   <attentionSequentialListItem>
+      <attentionListItemPara>Second list item paragraph.</attentionListItemPara>
+   </attentionSequentialListItem>
+</attentionSequentialList>

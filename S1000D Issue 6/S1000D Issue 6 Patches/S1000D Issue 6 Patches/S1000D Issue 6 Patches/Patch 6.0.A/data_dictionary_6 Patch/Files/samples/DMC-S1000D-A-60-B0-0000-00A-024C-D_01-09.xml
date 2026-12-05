@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbRevisionInfo>
+   <sbTopic sbTopicType="sbtt21">
+      <title>Additional Work</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt22">
+      <title>Reason</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt23">
+      <title>Revision history</title>
+      <sbTopicContent>
+         <para>This document is the first issue of the Service bulletin</para>
+      </sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt24">
+      <title>Revision sequence</title>
+      <sbTopicContent>
+         <para>Original issue date: April 14th,2010
+</para>
+      </sbTopicContent>
+   </sbTopic>
+</sbRevisionInfo>

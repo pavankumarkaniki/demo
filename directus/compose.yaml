@@ -1,0 +1,59 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: x2idoc-directus-postgres
+
+    environment:
+      POSTGRES_DB: "x2idoc_directus"
+      POSTGRES_USER: "x2idoc_directus"
+      POSTGRES_PASSWORD: "x2idoc_directus_dev"
+
+    volumes:
+      - directus_postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U x2idoc_directus -d x2idoc_directus"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+    restart: unless-stopped
+
+  directus:
+    image: directus/directus:12.1.1
+    container_name: x2idoc-directus
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    ports:
+      - "8055:8055"
+
+    environment:
+      KEY: "replace-with-a-long-random-key"
+      SECRET: "replace-with-a-long-random-secret"
+
+      ADMIN_EMAIL: "admin@x2idoc.com"
+      ADMIN_PASSWORD: "Admin@12345"
+      PUBLIC_URL: "http://localhost:8055"
+
+      DB_CLIENT: "pg"
+      DB_HOST: "postgres"
+      DB_PORT: "5432"
+      DB_DATABASE: "x2idoc_directus"
+      DB_USER: "x2idoc_directus"
+      DB_PASSWORD: "x2idoc_directus_dev"
+
+      CORS_ENABLED: "true"
+      CORS_ORIGIN: "true"
+
+    volumes:
+      - ./database:/directus/database
+      - ./uploads:/directus/uploads
+      - ./extensions:/directus/extensions
+
+    restart: unless-stopped
+
+volumes:
+  directus_postgres_data:

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scormContentPackageStatus>
+   <security securityClassification="01"/>
+   <responsiblePartnerCompany enterpriseCode="AH019"/>
+   <originator enterpriseCode="AH019"/>
+   <brexDmRef>
+...
+</brexDmRef>
+   <scormContentPackageMedia scormContentPackageMediaCode="DKS:1" scormContentPackageMediaType=""/>
+   <qualityAssurance>
+      <unverified/>
+   </qualityAssurance>
+   <personSkill skillLevelCode="sk01"/>
+</scormContentPackageStatus>

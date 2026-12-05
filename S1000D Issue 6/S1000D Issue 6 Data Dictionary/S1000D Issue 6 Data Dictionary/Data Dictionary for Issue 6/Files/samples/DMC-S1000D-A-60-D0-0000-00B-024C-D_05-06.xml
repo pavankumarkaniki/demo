@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmRef>
+   <dmRefIdent>
+      <dmCode assyCode="0000"
+              disassyCode="00"
+              disassyCodeVariant="000"
+              infoCode="000"
+              infoCodeVariant="0"
+              itemLocationCode="A"
+              modelIdentCode="AA"
+              subSubSystemCode="0"
+              subSystemCode="0"
+              systemCode="01"
+              systemDiffCode="AAA"/>
+   </dmRefIdent>
+   <behavior linkShow="replaceAndReturnToSource" linkActuate="onRequest"/>
+</dmRef>

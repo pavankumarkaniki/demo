@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbTimeCompliance sbTimeComplianceType="sbtct02">
+   <limit limitTypeValue="po">
+      <threshold thresholdUnitOfMeasure="th03">
+         <thresholdValue>3</thresholdValue>
+      </threshold>
+      <remarks>
+         <simplePara>After issuance of the Service bulletin</simplePara>
+      </remarks>
+   </limit>
+</sbTimeCompliance>

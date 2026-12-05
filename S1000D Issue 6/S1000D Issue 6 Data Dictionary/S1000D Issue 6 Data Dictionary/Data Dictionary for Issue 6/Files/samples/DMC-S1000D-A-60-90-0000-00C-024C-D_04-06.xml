@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fromEquip>
+   <functionalItemRef functionalItemNumber="Sensor"/>
+   <contactInfo>
+      <contact>
+         <contactInfo contactIdent="S"/>
+      </contact>
+   </contactInfo>
+   <screenGroup>
+      <screen>SCT1</screen>
+   </screenGroup>
+</fromEquip>

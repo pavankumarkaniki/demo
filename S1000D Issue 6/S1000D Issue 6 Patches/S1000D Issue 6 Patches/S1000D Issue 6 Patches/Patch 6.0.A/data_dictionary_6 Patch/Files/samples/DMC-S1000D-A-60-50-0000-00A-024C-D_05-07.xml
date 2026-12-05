@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<limit>
+   <threshold thresholdUnitOfMeasure="th02" thresholdType="threshold">
+      <thresholdValue>8000</thresholdValue>
+   </threshold>
+   <limitRange>
+      <limitRangeTo>
+         <threshold thresholdUnitOfMeasure="th01" thresholdType="interval">
+            <thresholdValue>48000</thresholdValue>
+         </threshold>
+      </limitRangeTo>
+   </limitRange>
+</limit>

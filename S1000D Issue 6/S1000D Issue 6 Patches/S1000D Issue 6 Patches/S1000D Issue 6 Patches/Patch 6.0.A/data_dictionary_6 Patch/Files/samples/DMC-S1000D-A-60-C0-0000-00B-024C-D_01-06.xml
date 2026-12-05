@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcProject>
+   <title>Basic bike awareness learning plan</title>
+   <description>
+      <para>This learning plan is sponsored by the National Bike Courier Association(NBCA). It contains the requirements for a training intervention intended to support men and women who perform the bike courier job.</para>
+   </description>
+   <lcClient>
+      <title>National Bike Courier Association</title>
+      <description>
+         <para>The NBCA is a national professional society for bike couriers.</para>
+      </description>
+   </lcClient>
+   <lcLearningPlan>
+      <title>Bike maintenance for couriers</title>
+      <description>
+         <para>This lesson plan describes the learning needs and instructional requirements for teaching the parts of a bike and bike maintenance procedures.</para>
+      </description>
+   </lcLearningPlan>
+   <lcCourseIdentNumber>
+      <title>Course identification number</title>
+      <description>
+         <para>N00174-05-D-0003</para>
+      </description>
+   </lcCourseIdentNumber>
+   <lcModificationDate>
+      <title>Modification date</title>
+      <description>
+         <para>N/A</para>
+      </description>
+   </lcModificationDate>
+   <lcDeliveryDate>
+      <title>Delivery date</title>
+      <description>
+         <para>20091228</para>
+      </description>
+   </lcDeliveryDate>
+   <lcPlanSubject>
+      <title>Learning plan subject matter</title>
+      <description>
+         <para>Major bike assembly, subassemblies and parts in the context of and general maintenance procedures.</para>
+      </description>
+   </lcPlanSubject>
+</lcProject>

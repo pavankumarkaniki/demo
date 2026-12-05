@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecisionPointExplanation>
+   <para>The &lt;commonInfo&gt; structure allows for multiple methods of authoring. In order for a publication to maintain consistent authoring (benefiting style sheets and user-legibility), authoring methods should be kept to a minimum.</para>
+</brDecisionPointExplanation>

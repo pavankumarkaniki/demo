@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<threshold thresholdUnitOfMeasure="th06">
+   <thresholdValue>5</thresholdValue>
+   <tolerance toleranceType="plus"
+              toleranceValue="3"
+              thresholdUnitOfMeasure="th06"/>
+   <tolerance toleranceType="minus"
+              toleranceValue="2"
+              thresholdUnitOfMeasure="th06"/>
+</threshold>

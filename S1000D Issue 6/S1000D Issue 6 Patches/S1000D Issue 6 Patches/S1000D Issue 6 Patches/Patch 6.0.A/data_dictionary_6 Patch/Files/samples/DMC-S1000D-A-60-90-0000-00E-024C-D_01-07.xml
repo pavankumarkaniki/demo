@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <electricalEquipGroup>
+      <electricalEquip equipState="active" applicRefId="app-0001">
+         <functionalItemRef functionalItemNumber="AC1650"/>
+         <partNumber>JN1022-GA45AX</partNumber>
+         <connectionListClass>15</connectionListClass>
+         <electricalLogic>
+            <electricalEquipState initialStateFlag="1">
+               <electricalEquipConnection>
+                  <contact contactIdent="C"/>
+                  <contact contactIdent="NC"/>
+               </electricalEquipConnection>
+               <electricalStateDescr>DEENERGIZED</electricalStateDescr>
+            </electricalEquipState>
+            <electricalEquipState>
+               <electricalEquipConnection>
+                  <contact contactIdent="C"/>
+                  <contact contactIdent="NO"/>
+               </electricalEquipConnection>
+               <electricalStateDescr>ENERGIZED</electricalStateDescr>
+            </electricalEquipState>
+         </electricalLogic>
+         <responsiblePartnerCompany enterpriseCode="K0378"/>
+         <equipName>BATTERY MASTER SWITCH</equipName>
+         <installationInfo>
+            <nextHigherAssy>
+               <functionalItemRef functionalItemNumber="AC1600"/>
+            </nextHigherAssy>
+            <positionOnNextHigherAssy mountPosition="5">
+</positionOnNextHigherAssy>
+         </installationInfo>
+      </electricalEquip>
+   </electricalEquipGroup>
+</wiringData>

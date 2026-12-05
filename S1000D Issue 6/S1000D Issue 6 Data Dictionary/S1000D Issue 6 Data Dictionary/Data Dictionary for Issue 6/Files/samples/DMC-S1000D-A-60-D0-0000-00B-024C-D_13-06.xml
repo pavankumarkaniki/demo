@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<variablePostSet>
+   <assertion>
+      <variableRef variableName="powerApplied"/>
+      <expression>
+         <booleanValue>
+            <trueValue/>
+         </booleanValue>
+      </expression>
+   </assertion>
+</variablePostSet>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<para>
+   <quantity quantityType="qty05">
+      <quantityGroup quantityGroupType="minimum">
+         <quantityValue quantityUnitOfMeasure="N.m">18.0</quantityValue>
+      </quantityGroup>
+      <quantityGroup quantityGroupType="maximum">
+         <quantityValue quantityUnitOfMeasure="N.m">22.0</quantityValue>
+      </quantityGroup>
+   </quantity>
+</para>

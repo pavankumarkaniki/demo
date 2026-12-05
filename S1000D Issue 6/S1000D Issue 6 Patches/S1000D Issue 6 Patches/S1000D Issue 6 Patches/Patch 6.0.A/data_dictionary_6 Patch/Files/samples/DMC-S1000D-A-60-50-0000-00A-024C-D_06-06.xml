@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taskItem taskSeqNumber="001" taskName="Nose landing gear inspection">
+   <task>
+      <taskTitle>
+General visual inspection of the landing gear
+</taskTitle>
+      <taskDescr>
+         <simplePara>
+This inspection of the landing gear covers all aspects including wiring... </simplePara>
+      </taskDescr>
+      <taskMarker markerType="location"/>
+   </task>
+</taskItem>

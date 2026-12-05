@@ -1,0 +1,624 @@
+
+/* ============================================================
+   X2-iDoc — LEARNING PATH
+   Complete CSS | Animations | Hover Effects | Responsive
+   Existing Purple / CAD / Dark Theme Preserved
+============================================================ */
+
+
+/* ============================================================
+   01. PAGE ENTRANCE
+============================================================ */
+
+.learning-path-page {
+  animation: learningPageEnter 0.65s ease-out both;
+}
+
+@keyframes learningPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================================================
+   02. BACK BUTTON
+============================================================ */
+
+.learning-path-back {
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.learning-path-back:hover {
+  transform: translateX(-5px);
+}
+
+.learning-path-back:active {
+  transform: translateX(-2px);
+}
+
+
+/* ============================================================
+   03. HERO SECTION
+============================================================ */
+
+.learning-path-hero {
+  isolation: isolate;
+
+  animation: heroReveal 0.8s 0.1s ease-out both;
+
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.35s ease;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.learning-path-hero:hover {
+  transform: translateY(-3px);
+}
+
+
+/* ============================================================
+   04. ANIMATED PURPLE GLOW
+============================================================ */
+
+.learning-path-glow {
+  animation: heroGlow 7s ease-in-out infinite alternate;
+
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+@keyframes heroGlow {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: translate(-12px, 10px) scale(1.05);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translate(-20px, 15px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+
+/* ============================================================
+   05. HERO CONTENT
+============================================================ */
+
+.learning-path-hero-content {
+  animation: heroContentReveal 0.85s 0.25s ease-out both;
+}
+
+@keyframes heroContentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================================================
+   06. FOUNDATION STAGE
+============================================================ */
+
+.learning-path-stage {
+  animation: stageReveal 0.8s 0.3s ease-out both;
+}
+
+@keyframes stageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================================================
+   07. MODULE CARD
+============================================================ */
+
+.learning-module-card {
+  position: relative;
+  overflow: hidden;
+
+  animation: moduleReveal 0.85s 0.45s ease-out both;
+
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+@keyframes moduleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.learning-module-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 14px 35px rgba(147, 51, 234, 0.12),
+    0 4px 12px rgba(147, 51, 234, 0.06);
+}
+
+
+/* ============================================================
+   08. MODULE CODE BADGE
+============================================================ */
+
+.learning-module-card > div:first-child > div:first-child span:first-child {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.learning-module-card:hover > div:first-child > div:first-child span:first-child {
+  transform: translateY(-2px);
+}
+
+
+/* ============================================================
+   09. OPEN MODULE BUTTON
+============================================================ */
+
+.learning-module-button {
+  position: relative;
+  overflow: hidden;
+
+  isolation: isolate;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+/* Moving shimmer */
+
+.learning-module-button::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  width: 45%;
+  height: 100%;
+
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+
+  transform: translateX(-150%) skewX(-20deg);
+
+  pointer-events: none;
+}
+
+.learning-module-button:hover::before {
+  animation: buttonShimmer 0.8s ease;
+}
+
+@keyframes buttonShimmer {
+  to {
+    transform: translateX(350%) skewX(-20deg);
+  }
+}
+
+.learning-module-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 9px 22px rgba(147, 51, 234, 0.28);
+}
+
+.learning-module-button:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.learning-button-arrow {
+  transition: transform 0.25s ease;
+}
+
+.learning-module-button:hover .learning-button-arrow {
+  transform: translateX(4px);
+}
+
+
+/* ============================================================
+   10. LOCKED LEARNING SECTION
+============================================================ */
+
+.learning-path-locked {
+  animation: lockedReveal 0.8s 0.6s ease-out both;
+
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+@keyframes lockedReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.learning-path-locked:hover {
+  border-color: rgba(147, 51, 234, 0.35);
+}
+
+
+/* ============================================================
+   11. LOCK ICON
+============================================================ */
+
+.learning-lock-icon {
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.learning-path-locked:hover .learning-lock-icon {
+  transform: scale(1.1);
+  color: #9333ea;
+}
+
+
+/* ============================================================
+   12. FOCUS ACCESSIBILITY
+============================================================ */
+
+.learning-module-button:focus-visible,
+.learning-path-back:focus-visible {
+  outline: 3px solid rgba(147, 51, 234, 0.55);
+  outline-offset: 4px;
+}
+
+
+/* ============================================================
+   13. RESPONSIVE DESIGN
+============================================================ */
+
+@media (max-width: 1024px) {
+  .learning-module-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 640px) {
+
+  .learning-path-page {
+    padding-bottom: 3rem;
+  }
+
+  .learning-path-hero {
+    padding: 1.5rem;
+  }
+
+  .learning-path-hero:hover {
+    transform: none;
+  }
+
+  .learning-module-card {
+    gap: 1.5rem;
+  }
+
+  .learning-module-card:hover {
+    transform: none;
+  }
+
+  .learning-module-button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .learning-module-button:hover {
+    transform: none;
+  }
+
+  .learning-path-locked {
+    align-items: flex-start;
+  }
+
+}
+
+
+/* ============================================================
+   14. REDUCED MOTION ACCESSIBILITY
+============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .learning-path-page,
+  .learning-path-hero,
+  .learning-path-hero-content,
+  .learning-path-stage,
+  .learning-module-card,
+  .learning-path-locked,
+  .learning-path-glow {
+    animation: none !important;
+  }
+
+  .learning-path-page *,
+  .learning-path-page *::before,
+  .learning-path-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+}
+
+/* ============================================================
+   15. ROTATING GRADIENT BORDER
+   Animated purple / violet / cyan border
+============================================================ */
+
+@property --card-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.learning-module-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Rotating colored border */
+
+.learning-module-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+
+  border-radius: inherit;
+
+  background: conic-gradient(
+    from var(--card-angle),
+    transparent 0deg,
+    transparent 245deg,
+    #9333ea 285deg,
+    #c084fc 315deg,
+    #22d3ee 340deg,
+    transparent 360deg
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  pointer-events: none;
+
+  animation: rotatingCardBorder 4s linear infinite;
+  z-index: 2;
+}
+
+@keyframes rotatingCardBorder {
+  from {
+    --card-angle: 0deg;
+  }
+
+  to {
+    --card-angle: 360deg;
+  }
+}
+
+/* Keep card content above border */
+
+.learning-module-card > * {
+  position: relative;
+  z-index: 3;
+}
+
+/* Subtle purple glow on hover */
+
+.learning-module-card:hover {
+  box-shadow:
+    0 0 12px rgba(147, 51, 234, 0.12),
+    0 12px 35px rgba(147, 51, 234, 0.16);
+}
+
+/* ============================================================
+   16. HERO FLOATING ANIMATION
+============================================================ */
+
+.learning-path-hero {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.learning-path-hero:hover {
+  box-shadow: 0 15px 40px rgba(147, 51, 234, 0.10);
+}
+
+/* Animated compass icon */
+
+.learning-path-hero-content > div:first-child svg {
+  animation: compassFloat 3s ease-in-out infinite;
+}
+
+@keyframes compassFloat {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(12deg) scale(1.12);
+  }
+}
+
+
+/* ============================================================
+   17. MODULE TITLE EFFECT
+============================================================ */
+
+.learning-module-card h3 {
+  transition: color 0.3s ease;
+}
+
+.learning-module-card:hover h3 {
+  color: #9333ea;
+}
+
+
+/* ============================================================
+   18. MODULE STATUS PULSE
+============================================================ */
+
+.learning-module-card > div:first-child > div:first-child span:last-child {
+  animation: availablePulse 2.5s ease-in-out infinite;
+}
+
+@keyframes availablePulse {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.55;
+  }
+}
+
+
+/* ============================================================
+   19. BUTTON GLOW
+============================================================ */
+
+.learning-module-button {
+  animation: buttonGlow 3s ease-in-out infinite;
+}
+
+@keyframes buttonGlow {
+  0%, 100% {
+    box-shadow: 0 5px 15px rgba(147, 51, 234, 0.15);
+  }
+
+  50% {
+    box-shadow: 0 7px 24px rgba(147, 51, 234, 0.35);
+  }
+}
+
+.learning-module-button:hover {
+  animation-play-state: paused;
+}
+
+
+/* ============================================================
+   20. LOCKED CARD EFFECT
+============================================================ */
+
+.learning-path-locked {
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.learning-path-locked:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 22px rgba(147, 51, 234, 0.07);
+}
+
+
+/* ============================================================
+   21. FLOATING BACKGROUND GLOW
+============================================================ */
+
+.learning-path-glow {
+  animation: floatingGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes floatingGlow {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+  }
+
+  50% {
+    transform: translate(-15px, 12px) scale(1.1);
+  }
+
+  100% {
+    transform: translate(10px, -12px) scale(1.2);
+  }
+}
+
+
+/* ============================================================
+   22. ACCESSIBILITY
+============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .learning-module-card::before {
+    animation: none !important;
+    background: #9333ea;
+  }
+
+  .learning-path-hero-content > div:first-child svg,
+  .learning-module-card > div:first-child > div:first-child span:last-child,
+  .learning-module-button,
+  .learning-path-glow {
+    animation: none !important;
+  }
+}

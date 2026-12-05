@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dialog submitCaption="ok01" cancelCaption="ca01">
+   <dialogGroup>
+      <title>Driving Condition</title>
+      <menu choiceType="select" choiceSelection="single">
+         <menuChoice>
+            <prompt>
+               <paraBasic>Day</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="condition"/>
+               <expression>
+                  <stringValue>day</stringValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+         <menuChoice>
+            <prompt>
+               <paraBasic>Night</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="condition"/>
+               <expression>
+                  <stringValue>night</stringValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+      </menu>
+   </dialogGroup>
+   <dialogGroup dialogSeparator="1">
+      <title>Bike Checklist</title>
+      <menu choiceType="select" choiceSelection="multiple">
+         <menuChoice>
+            <prompt>
+               <paraBasic>Wearing Helmet</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="helmet"/>
+               <expression>
+                  <booleanValue>
+                     <trueValue/>
+                  </booleanValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+         <menuChoice>
+            <enabledState>
+               <expression>
+                  <expression>
+                     <variableRef variableName="condition"/>
+                  </expression>
+                  <booleanOperator booleanOperation="equal"/>
+                  <expression>
+                     <stringValue>night</stringValue>
+                  </expression>
+               </expression>
+            </enabledState>
+            <prompt>
+               <paraBasic>Headlight On</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="headlight"/>
+               <expression>
+                  <booleanValue>
+                     <trueValue/>
+                  </booleanValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+         <menuChoice>
+            <prompt>
+               <paraBasic>Correct Air Pressure in Tire</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="air pressure"/>
+               <expression>
+                  <booleanValue>
+                     <trueValue/>
+                  </booleanValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+         <menuChoice>
+            <prompt>
+               <paraBasic>Mirror is Adjusted</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="mirror"/>
+               <expression>
+                  <booleanValue>
+                     <trueValue/>
+                  </booleanValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+      </menu>
+   </dialogGroup>
+</dialog>

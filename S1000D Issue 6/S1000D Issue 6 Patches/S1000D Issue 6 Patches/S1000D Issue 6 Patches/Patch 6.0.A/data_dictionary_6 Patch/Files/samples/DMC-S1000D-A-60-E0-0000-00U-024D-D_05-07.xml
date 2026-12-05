@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataUpdateFile>
+   <updateIdentAndStatusSection>
+      <updateAddress>
+         <updateIdent>
+            <updateCode objectIdentCode="UPF"
+                        modelIdentCode="S1000DLIGHTING"
+                        systemDiffCode="AAA"
+                        systemCode="D00"
+                        subSystemCode="0"
+                        subSubSystemCode="0"
+                        assyCode="00"
+                        disassyCode="00"
+                        disassyCodeVariant="AA"
+                        infoCode="00G"
+                        infoCodeVariant="A"
+                        itemLocationCode="D"/>
+            <language languageIsoCode="sx" countryIsoCode="US"/>
+            <issueInfo issueNumber="001" inWork="00"/>
+         </updateIdent>
+...
+</updateAddress>
+      <updateStatus>
+         <sourceDmIdent>
+            <dmCode modelIdentCode="S1000DLIGHTING"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="00G"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+            <language languageIsoCode="en" countryIsoCode="US"/>
+            <issueInfo issueNumber="001" inWork="00"/>
+         </sourceDmIdent>
+...
+</updateStatus>
+      <targetDmStatus>...</targetDmStatus>
+   </updateIdentAndStatusSection>
+   <content>
+      <update>
+         <replaceObjectGroup>
+            <replaceObject>
+               <partSpec id="part-0010" changeType="modify">...</partSpec>
+            </replaceObject>
+         </replaceObjectGroup>
+      </update>
+   </content>
+</dataUpdateFile>

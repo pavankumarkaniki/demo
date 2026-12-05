@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trigger releaseEvent="after">
+   <threshold thresholdUnitOfMeasure="th01">
+...
+</threshold>
+</trigger>

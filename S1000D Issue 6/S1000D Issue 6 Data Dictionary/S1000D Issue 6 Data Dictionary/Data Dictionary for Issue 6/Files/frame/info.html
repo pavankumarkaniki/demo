@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>S1000D Data Dictionary - Info</title>
+		<link rel="STYLESHEET" type="text/css" href="../css/styles.css">
+		<script language="javascript" src="../js/functions.js"></script>
+		
+	</head>
+	<body>
+		<div class="popup head"><span>S1000D </span><span id="popupTitle"></span></div>
+		<div class="popup issue">
+			<span>Issue</span> 
+			<span id="issue"></span>
+			<span id="dash"></span>
+			<span id="inwork"></span>
+		</div>
+		<div class="popup date"><span id="date"></span></div>
+		<div class="popup">
+			<img class="logo" SRC="../img/info.svg" alt="Info" />
+		</div>
+		<div class="popup about">
+			<div class="popuptitle">changes in this inwork</div>
+			<div>
+				<ul>
+					<li>parent brdoc and icnmetadata now detected</li>
+					<li>elements from 
+						<ul>
+							<li>dc.xsd</li>
+							<li>rfd.xsd</li>
+							<li>xlink.xsd</li>
+							<li>xml.xsd</li></ul>
+						not listet any more
+					</li>
+				</ul>
+			</div>
+			<div class="popuptitle">changes in previous inworks</div>
+			<div>
+				<ul>
+					<li>spelling corrected</li>
+					<li>brex rules and sample code switch</li>
+					<li>element terminologyRefs removed</li>
+					<li>attribute terminologyIdRef removed</li>
+					<li>definition for @termType and @terminology IdentNumber updated</li>
+					<li>small alignments on the header</li>
+					<li>navbar title positions are now frozen</li>
+					<li>Attribute groups are parsed, so the parents are listet now</li>
+					<li>Element type colorized display</li>
+					<li>xs:unique displayed (prototype)</li>
+					<li>info displayed (inwork only)</li>
+					<li>related CPFs displayed (inwork only)</li>
+				</ul>
+			</div>
+			<div class="popuptitle">observations</div>
+			<div>
+				<ul>
+					<li>what colors for data dictionary issue 7 ?</li>
+				</ul>
+			</div>
+		</div>
+		<script>
+    		console.log("starting info");
+    		getSpecIssue();
+		</script>
+	</body>
+</html>

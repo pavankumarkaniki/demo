@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<frequencyCharacteristics>
+   <impedance unitOfMeasure="ohm">50</impedance>
+   <frequencyAttenuation>
+      <frequency unitOfMeasure="MHz">20</frequency>
+      <attenuation unitOfMeasure="dB/100m">14</attenuation>
+   </frequencyAttenuation>
+   <frequencyAttenuation>
+      <frequency unitOfMeasure="MHz">100</frequency>
+      <attenuation unitOfMeasure="dB/100m">31</attenuation>
+   </frequencyAttenuation>
+</frequencyCharacteristics>

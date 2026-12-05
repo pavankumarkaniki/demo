@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<personnel numRequired="2">
+   <personCategory personCategoryCode="Electrician"/>
+   <personSkill skillLevelCode="sk01"/>
+   <trade>AF901</trade>
+   <estimatedTime unitOfMeasure="h">1,5</estimatedTime>
+</personnel>

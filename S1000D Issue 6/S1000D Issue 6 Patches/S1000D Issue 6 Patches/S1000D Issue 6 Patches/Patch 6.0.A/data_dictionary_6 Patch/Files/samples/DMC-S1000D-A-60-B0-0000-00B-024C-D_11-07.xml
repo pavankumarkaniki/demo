@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbDuration>
+   <quantity quantityType="qty04">
+      <quantityGroup>
+         <quantityValue quantityUnitOfMeasure="h">1,5</quantityValue>
+      </quantityGroup>
+   </quantity>
+</sbDuration>

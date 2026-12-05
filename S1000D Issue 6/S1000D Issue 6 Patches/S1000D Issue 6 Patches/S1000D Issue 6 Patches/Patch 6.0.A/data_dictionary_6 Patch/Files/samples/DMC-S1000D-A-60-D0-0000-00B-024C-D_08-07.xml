@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
+   <prompt>
+      <paraBasic>Age must be within 4 to 100</paraBasic>
+   </prompt>
+   <prompt>
+      <paraBasic>All fields are mandatory</paraBasic>
+   </prompt>
+</message>

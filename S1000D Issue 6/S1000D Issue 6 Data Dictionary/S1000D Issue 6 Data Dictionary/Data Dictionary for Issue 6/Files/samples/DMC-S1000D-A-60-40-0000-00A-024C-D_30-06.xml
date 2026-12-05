@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bitMessage>
+   <fault faultCode="100FC01"/>
+   <faultDescr>
+      <descr>The pedal mechanism is jammed</descr>
+   </faultDescr>
+</bitMessage>

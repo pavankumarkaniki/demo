@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcMatchTable>
+   <lcMatchingHeader>
+      <lcItem>
+         <description>
+            <para>Question</para>
+         </description>
+      </lcItem>
+      <lcMatchingItem>
+         <description>
+            <para>Answer Menu</para>
+         </description>
+      </lcMatchingItem>
+   </lcMatchingHeader>
+   <lcMatchingPair>
+      <lcItem>
+         <description>
+            <para>Which part of the hub assembly allows wheel components 
+ to rotate freely around the axle?</para>
+         </description>
+      </lcItem>
+      <lcMatchingItem>
+         <description>
+            <para>Bearings</para>
+         </description>
+      </lcMatchingItem>
+   </lcMatchingPair>
+   <lcMatchingPair>
+      <lcItem>
+         <description>
+            <para>To which part of the assembly are the spokes attached?</para>
+         </description>
+      </lcItem>
+      <lcMatchingItem>
+         <description>
+            <para>Hub shell</para>
+         </description>
+      </lcMatchingItem>
+   </lcMatchingPair>
+   <lcMatchingPair>
+      <lcItem>
+         <description>
+            <para>Which part of the hub assembly is attached to the dropouts?</para>
+         </description>
+      </lcItem>
+      <lcMatchingItem>
+         <description>
+            <para>Axle</para>
+         </description>
+      </lcMatchingItem>
+   </lcMatchingPair>
+</lcMatchTable>

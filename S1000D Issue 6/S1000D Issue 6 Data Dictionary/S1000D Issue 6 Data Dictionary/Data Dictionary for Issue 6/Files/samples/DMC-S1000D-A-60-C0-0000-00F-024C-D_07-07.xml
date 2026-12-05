@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcAnswerOption id="ao_003" shuffle="1">
+   <lcAnswerOptionContent>
+      <description>
+         <para>handlebar/headset</para>
+      </description>
+   </lcAnswerOptionContent>
+   <lcCorrectResponse lcName="lcCorrectResponse"/>
+</lcAnswerOption>

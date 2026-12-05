@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workAreaLocationGroup>
+   <zoneRef zoneNumber="250"/>
+   <zoneRef zoneNumber="260"/>
+   <workLocation>
+from <productItem productItemType="pi01" productItemName="62"/> 
+to <productItem productItemType="pi01" productItemName="63"/>
+   </workLocation>
+</workAreaLocationGroup>

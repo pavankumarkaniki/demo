@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmNode>
+   <externalApplication application="MMS">
+      <paraBasic>Update the Maintenance Management System (MMS)</paraBasic>
+      <send>
+         <sendName>code</sendName>
+         <variableRef variableName="ECU.fault-code"/>
+      </send>
+   </externalApplication>
+</dmNode>

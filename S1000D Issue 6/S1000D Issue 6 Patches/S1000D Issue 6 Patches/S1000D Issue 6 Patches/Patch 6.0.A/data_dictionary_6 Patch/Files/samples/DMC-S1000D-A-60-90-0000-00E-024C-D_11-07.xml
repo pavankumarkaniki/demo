@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<electricalLogic>
+   <electricalEquipState initialStateFlag="1">
+      <electricalEquipConnection>
+         <contact contactIdent="C"/>
+         <contact contactIdent="NC"/>
+      </electricalEquipConnection>
+      <electricalStateDescr>DEENERGIZED</electricalStateDescr>
+   </electricalEquipState>
+   <electricalEquipState>
+      <electricalEquipConnection>
+         <contact contactIdent="C"/>
+         <contact contactIdent="NO"/>
+      </electricalEquipConnection>
+      <electricalStateDescr>ENERGIZED</electricalStateDescr>
+   </electricalEquipState>
+</electricalLogic>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <standardPartGroup>
+      <identSleeveGroup>
+         <identSleeve>
+            <partNumber>ident_642</partNumber>
+         </identSleeve>
+         <identSleeve>
+            <partNumber>ident_531</partNumber>
+         </identSleeve>
+      </identSleeveGroup>
+   </standardPartGroup>
+</wiringData>

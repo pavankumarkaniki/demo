@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<para>
+   <captionGroup cols="3" colsep="1" rowsep="1">
+      <colspec colnum="1" colname="col1" colwidth="25mm"/>
+      <colspec colnum="2"
+               colname="col2"
+               colwidth="10mm"
+               colsep="0"
+               rowsep="0"/>
+      <colspec colnum="3" colname="col3" colwidth="25mm"/>
+      <captionBody>
+         <captionRow>
+            <captionEntry colname="col1" alignCaptionEntry="center" valign="middle">
+               <caption color="co02" captionWidth="20mm" captionHeight="10mm">
+                  <captionLine>L FUEL</captionLine>
+               </caption>
+            </captionEntry>
+            <captionEntry colname="col2" alignCaptionEntry="center" valign="middle">
+               <captionText>or</captionText>
+            </captionEntry>
+            <captionEntry colname="col3" alignCaptionEntry="center" valign="middle">
+               <caption color="co02" captionWidth="20mm" captionHeight="10mm">
+                  <captionLine>R FUEL</captionLine>
+               </caption>
+            </captionEntry>
+         </captionRow>
+      </captionBody>
+   </captionGroup>
+</para>

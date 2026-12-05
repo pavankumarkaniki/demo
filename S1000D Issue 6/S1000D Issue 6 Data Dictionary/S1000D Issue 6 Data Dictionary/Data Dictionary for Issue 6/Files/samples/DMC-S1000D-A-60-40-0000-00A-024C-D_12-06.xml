@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<faultReporting>
+   <isolatedFault id="flt-0003" faultCode="NYCJD03">
+      <faultDescr>
+         <descr>Horn failed</descr>
+      </faultDescr>
+      <locateAndRepair>
+         <locateAndRepairLruItem>
+            <lru>
+               <name>Horn</name>
+               <identNumber>
+                  <manufacturerCode>KZ444</manufacturerCode>
+                  <partAndSerialNumber>
+                     <partNumber>Horn-001</partNumber>
+                  </partAndSerialNumber>
+               </identNumber>
+            </lru>
+            <repair>
+               <refs>
+                  <dmRef>
+                     <dmRefIdent>
+                        <dmCode modelIdentCode="S1000DBIKE"
+                                systemDiffCode="AAA"
+                                systemCode="DA3"
+                                subSystemCode="1"
+                                subSubSystemCode="0"
+                                assyCode="00"
+                                disassyCode="00"
+                                disassyCodeVariant="AA"
+                                infoCode="921"
+                                infoCodeVariant="A"
+                                itemLocationCode="A"/>
+                     </dmRefIdent>
+                  </dmRef>
+               </refs>
+            </repair>
+         </locateAndRepairLruItem>
+      </locateAndRepair>
+   </isolatedFault>
+</faultReporting>

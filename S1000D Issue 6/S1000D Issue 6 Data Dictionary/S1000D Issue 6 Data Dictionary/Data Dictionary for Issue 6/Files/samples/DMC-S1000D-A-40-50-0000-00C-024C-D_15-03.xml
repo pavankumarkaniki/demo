@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table id="tab-0007">
+   <title changeType="add" changeMark="1" reasonForUpdateRefIds="rfu-0014">Title added</title>
+   <tgroup cols="4">
+      <tbody>
+         <row changeType="add" changeMark="1" reasonForUpdateRefIds="rfu-0015">
+            <entry>
+               <para>This paragraph has been added.</para>
+            </entry>
+...
+</row>
+...
+</tbody>
+   </tgroup>
+</table>

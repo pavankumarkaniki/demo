@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<learningOverview>
+   <title>Steering system sverview</title>
+   <description>
+<!--the following dmRef points to an objective item found in the learn plan for this lesson. -->
+      <para>
+In order for a rider to keep his or her bike moving in a given direction, he or she must steer the bike. A bike's steering system offers input, which helps the bike and rider to remain upright. Additionally, the rider's balance affects the bike's steering. If the rider's center of gravity sways more to the left or right of the wheels, the bike will lean. This lean causes the handlebar to turn in the direction of the lean, pulling the bike in that direction. In order to rebalance, the rider uses inertia and the steering system.
+</para>
+      <para>
+Objective: Given a photograph of a bike's steering system, you will be able to identify each part with 80 percent accuracy.
+<dmRef referredFragment="lo-001">
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="D00"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="00"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="932"
+                       infoCodeVariant="A"
+                       itemLocationCode="T"
+                       learnCode="H31"
+                       learnEventCode="A"/>
+               <issueInfo issueNumber="001" inWork="01"/>
+               <language countryIsoCode="US" languageIsoCode="en"/>
+            </dmRefIdent>
+         </dmRef>
+      </para>
+   </description>
+</learningOverview>

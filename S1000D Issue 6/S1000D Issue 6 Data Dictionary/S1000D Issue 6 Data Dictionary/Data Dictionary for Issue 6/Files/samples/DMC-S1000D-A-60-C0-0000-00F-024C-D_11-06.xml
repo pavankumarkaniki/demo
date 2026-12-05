@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcSingleSelect>
+   <title/>
+   <lcQuestion>
+      <description>
+         <para>Select your answer, and then click NEXT.</para>
+         <para>What is the function of the valve attached to a bike's inner tube?</para>
+      </description>
+   </lcQuestion>
+   <lcAnswerOptionGroup>
+      <lcAnswerOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Holds the inner tube in place</para>
+            </description>
+         </lcAnswerOptionContent>
+      </lcAnswerOption>
+      <lcAnswerOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Indicates the correct direction of rotation</para>
+            </description>
+         </lcAnswerOptionContent>
+      </lcAnswerOption>
+      <lcAnswerOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Allows inflation of the tube and tire to the correct pressure</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcCorrectResponse lcName="lcCorrectResponse"/>
+      </lcAnswerOption>
+      <lcAnswerOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Protects the tube from damage</para>
+            </description>
+         </lcAnswerOptionContent>
+      </lcAnswerOption>
+   </lcAnswerOptionGroup>
+   <lcFeedbackItemGroup>...</lcFeedbackItemGroup>
+</lcSingleSelect>

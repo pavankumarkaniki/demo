@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqTechInfoGroup>
+   <reqTechInfo reqTechInfoCategory="ti04">
+      <externalPubRef>
+         <externalPubRefIdent>
+            <externalPubTitle>Power Supply Schematic (132E470092)</externalPubTitle>
+         </externalPubRefIdent>
+      </externalPubRef>
+   </reqTechInfo>
+</reqTechInfoGroup>

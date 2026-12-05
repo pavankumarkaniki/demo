@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wireConnection>
+   <fromEquip>
+      <functionalItemRef functionalItemNumber="6QXA"/>
+   </fromEquip>
+   <toEquip>
+      <functionalItemRef functionalItemNumber="6712VR"/>
+   </toEquip>
+</wireConnection>

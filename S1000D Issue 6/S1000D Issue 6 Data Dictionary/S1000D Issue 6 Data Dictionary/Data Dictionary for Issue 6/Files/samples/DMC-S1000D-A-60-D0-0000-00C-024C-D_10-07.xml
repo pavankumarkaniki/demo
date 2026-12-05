@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dialog>
+   <dialogGroup>
+      <userEntry>
+         <prompt>
+            <paraBasic>Enter your name</paraBasic>
+         </prompt>
+         <variableRef variableName="name"/>
+      </userEntry>
+      <menu choiceSelection="single" choiceType="select">
+         <prompt>
+            <paraBasic>Did you ever ride a bicycle?</paraBasic>
+         </prompt>
+         <menuChoice>
+            <prompt>
+               <paraBasic>Yes</paraBasic>
+            </prompt>
+            <assertion>
+               <variableRef variableName="level"/>
+               <expression>
+                  <stringValue>experienced</stringValue>
+               </expression>
+            </assertion>
+         </menuChoice>
+         <menuChoice>
+            <prompt>
+               <paraBasic>No</paraBasic>
+            </prompt>
+            <noAssertions/>
+         </menuChoice>
+      </menu>
+   </dialogGroup>
+   <dialogGroup dialogSeparator="1">
+      <message>
+         <prompt>
+            <paraBasic>You must be an experienced user to access this data.</paraBasic>
+         </prompt>
+      </message>
+   </dialogGroup>
+</dialog>

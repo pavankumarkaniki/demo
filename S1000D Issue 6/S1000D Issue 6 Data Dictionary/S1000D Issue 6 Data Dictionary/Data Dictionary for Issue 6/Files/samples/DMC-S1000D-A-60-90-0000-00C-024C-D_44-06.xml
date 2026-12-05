@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <wireGroup>
+      <wireAlts>
+         <wire wireState="active" applicRefId="app-0001">
+            <wireIdent>
+               <wireNumber>QX24QA</wireNumber>
+            </wireIdent>
+            <wireConnection>
+               <fromEquip>
+                  <functionalItemRef functionalItemNumber="6QXA"/>
+               </fromEquip>
+            </wireConnection>
+            <wireInfo>
+               <wireCode>
+                  <wireType>AP</wireType>
+               </wireCode>
+            </wireInfo>
+         </wire>
+         <wire wireState="notactiv" applicRefId="app-0002">
+            <wireIdent>
+               <wireNumber>NC00001NA</wireNumber>
+            </wireIdent>
+            <wireConnection>
+               <fromEquip>
+                  <functionalItemRef functionalItemNumber="61UR"/>
+               </fromEquip>
+            </wireConnection>
+            <wireInfo>
+               <wireCode>
+                  <wireType>TB</wireType>
+               </wireCode>
+            </wireInfo>
+         </wire>
+      </wireAlts>
+   </wireGroup>
+</wiringData>

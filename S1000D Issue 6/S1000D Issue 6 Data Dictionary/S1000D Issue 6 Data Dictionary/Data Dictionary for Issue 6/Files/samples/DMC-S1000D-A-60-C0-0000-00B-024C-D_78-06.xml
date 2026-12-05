@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcTechnicalRqmts>
+   <title>Technical requirements</title>
+   <description>
+      <para>This section lists the technical requirements needed to complete the instruction.</para>
+   </description>
+   <lcBrowsers>
+      <description>
+         <para>This courseware is created to run in the Internet Explorer 6.x Web browser.</para>
+      </description>
+   </lcBrowsers>
+   <lcLms>
+      <description>
+         <para>Lesson content packages will be tracked in the Sum Total LMS.</para>
+      </description>
+   </lcLms>
+   <lcNonLmsItEnvironment>
+      <description>
+         <para>The courseware does not require any special considerations when it is running outside of an LMS.</para>
+      </description>
+   </lcNonLmsItEnvironment>
+   <lcPaperBasedMaterials>
+      <description>
+         <para>This courseware will use the Basic bike repair manual, document number X45R56.</para>
+      </description>
+   </lcPaperBasedMaterials>
+   <lcClassroom>
+      <description>
+         <para>Instruction will be taken in the Learning Lab at Speedy Courier's main office. The training is part of the employee's first-day orientation and is required. No courier assignments will be given until the employee completes the orientation and the training.</para>
+      </description>
+   </lcClassroom>
+   <lcOjt>
+      <description>
+         <para>In addition to the performance practices and test that are used in the curriculum, couriers will have access to the repair facilitiy in order to hone their skills and abilities in repairing the bike.</para>
+      </description>
+   </lcOjt>
+   <lcAccessibility>
+      <description>
+         <para>This courseware meets W3C Web Accessibility Initiative Guidelines Priority 1 checkpoints.</para>
+      </description>
+   </lcAccessibility>
+   <lcPlayers>
+      <description>
+         <para>The courseware will make use of the following players and plug-ins: Adobe Flash player and Adobe Acrobat reader.</para>
+      </description>
+   </lcPlayers>
+   <lcGraphicStandards>
+      <description>
+         <para>Graphics utilized are JPEG and SWF files. SWF files may contain 3D animation or interactivity. SWF files are being utilized in lieu of CGM files to reach a broader audience because they can be viewed utilizing the Adobe Flash player.</para>
+      </description>
+   </lcGraphicStandards>
+   <lcViewers>
+      <description>
+         <para>This course will use RealPlayer and Windows Media player.</para>
+      </description>
+   </lcViewers>
+   <lcResolution>
+      <description>
+         <para>Although the courseware can be viewed using different resolutions, it is best viewed in 1024x768 resolution.</para>
+      </description>
+   </lcResolution>
+   <lcFileSizeLimitations>
+      <description>
+         <para>This courseware keeps it file size to the bare minimum. It tries to keep all files below 100k. If some files are larger than the 100k, a pre-loader is attached.</para>
+      </description>
+   </lcFileSizeLimitations>
+   <lcDownloadTime>
+      <description>
+         <para>Download time will vary due to the users computer specifications.</para>
+      </description>
+   </lcDownloadTime>
+   <lcSecurity>
+      <description>
+         <para>Security level is unclassified.</para>
+      </description>
+   </lcSecurity>
+</lcTechnicalRqmts>

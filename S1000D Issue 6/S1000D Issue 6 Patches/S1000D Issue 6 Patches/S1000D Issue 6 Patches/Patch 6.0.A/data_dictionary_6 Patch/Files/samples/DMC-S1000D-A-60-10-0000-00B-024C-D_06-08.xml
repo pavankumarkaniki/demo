@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<frontMatterInfo frontMatterInfoType="fmi01">
+   <title>Notice to the reader:</title>
+   <reducedPara>This publication contains highly sophistcated stuff. Read it with:
+<reducedRandomList listItemPrefix="pf03">
+         <reducedRandomListItem>
+            <reducedListItemPara>reflection</reducedListItemPara>
+         </reducedRandomListItem>
+         <reducedRandomListItem>
+            <reducedListItemPara>pride</reducedListItemPara>
+         </reducedRandomListItem>
+      </reducedRandomList>
+   </reducedPara>
+</frontMatterInfo>

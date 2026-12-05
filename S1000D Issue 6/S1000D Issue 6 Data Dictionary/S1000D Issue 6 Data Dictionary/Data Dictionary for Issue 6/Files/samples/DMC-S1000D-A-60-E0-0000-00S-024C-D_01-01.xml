@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<terminologyRef id="trid-210" terminologyIdentNumber="trm-acr00a5001-1">
+    <dmRef>
+        <dmRefIdent>
+            <dmCode modelIdentCode="S1000DLIGHTING" systemDiffCode="AAA" systemCode="D00"
+                subSystemCode="0" subSubSystemCode="0" assyCode="00" disassyCode="00"
+                disassyCodeVariant="AA" infoCode="0A6" infoCodeVariant="A" itemLocationCode="D"/>
+        </dmRefIdent>
+    </dmRef>
+</terminologyRef>

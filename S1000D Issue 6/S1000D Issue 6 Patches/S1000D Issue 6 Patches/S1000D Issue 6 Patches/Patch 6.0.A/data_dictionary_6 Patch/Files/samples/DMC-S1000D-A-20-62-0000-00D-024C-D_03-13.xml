@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productDefinitionRelationship>
+   <externalAssert applicPropertyIdent="brakeSerialNo" applicPropertyType="prodattr">
+      <applicCrossRefTableRef>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="D00"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="00"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="00W"
+                       infoCodeVariant="A"
+                       itemLocationCode="D"/>
+            </dmRefIdent>
+         </dmRef>
+      </applicCrossRefTableRef>
+   </externalAssert>
+   <associate associationType="alias">
+      <externalAssert applicPropertyIdent="serialNo" applicPropertyType="prodattr">
+         <applicCrossRefTableRef>
+            <dmRef>
+               <dmRefIdent>
+                  <dmCode modelIdentCode="BRAKE"
+                          systemDiffCode="AAA"
+                          systemCode="D00"
+                          subSystemCode="0"
+                          subSubSystemCode="0"
+                          assyCode="00"
+                          disassyCode="00"
+                          disassyCodeVariant="AA"
+                          infoCode="00W"
+                          infoCodeVariant="A"
+                          itemLocationCode="D"/>
+               </dmRefIdent>
+            </dmRef>
+         </applicCrossRefTableRef>
+      </externalAssert>
+   </associate>
+</productDefinitionRelationship>

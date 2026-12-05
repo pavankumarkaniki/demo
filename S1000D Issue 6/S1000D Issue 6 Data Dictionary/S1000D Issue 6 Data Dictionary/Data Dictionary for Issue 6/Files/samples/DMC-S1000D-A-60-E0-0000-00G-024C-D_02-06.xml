@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supplySet>
+   <supplyRef supplyNumber="BSB-DUROFIX_FIXATIF_UW_SPECIAL" supplyNumberType="sp01"/>
+   <supplyRef supplyNumber="BSB-DUROFIX_FIXATIF_UW" supplyNumberType="sp01"/>
+</supplySet>

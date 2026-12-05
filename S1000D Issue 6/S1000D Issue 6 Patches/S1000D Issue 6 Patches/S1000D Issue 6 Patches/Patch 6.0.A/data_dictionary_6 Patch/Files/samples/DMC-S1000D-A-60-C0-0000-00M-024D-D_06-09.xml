@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scoEntry>
+   <scoEntryTitle>Module 4 - Drive train</scoEntryTitle>
+   <scoEntryItem>
+      <scoEntry scoEntryType="scot01">
+         <scoEntryTitle>Drive train description</scoEntryTitle>
+         <scoEntryItem>
+            <dmRef>
+               <dmRefIdent>
+                  <dmCode modelIdentCode="S1000DBIKE"
+                          systemDiffCode="AAA"
+                          systemCode="DA4"
+                          subSystemCode="0"
+                          subSubSystemCode="0"
+                          assyCode="00"
+                          disassyCode="00"
+                          disassyCodeVariant="AA"
+                          infoCode="041"
+                          infoCodeVariant="A"
+                          itemLocationCode="T"
+                          learnCode="T10"
+                          learnEventCode="B"/>
+                  <language countryIsoCode="US" languageIsoCode="en"/>
+               </dmRefIdent>
+            </dmRef>
+         </scoEntryItem>
+      </scoEntry>
+   </scoEntryItem>
+   <scoEntryItem>
+      <scoEntry scoEntryType="scot01">
+         <scoEntryTitle>Drive train maintenance</scoEntryTitle>
+         <scoEntryItem>
+            <dmRef>
+               <dmRefIdent>
+                  <dmCode modelIdentCode="S1000DBIKE"
+                          systemDiffCode="AAA"
+                          systemCode="DA4"
+                          subSystemCode="0"
+                          subSubSystemCode="0"
+                          assyCode="00"
+                          disassyCode="00"
+                          disassyCodeVariant="AA"
+                          infoCode="041"
+                          infoCodeVariant="A"
+                          itemLocationCode="T"
+                          learnCode="T2G"
+                          learnEventCode="C"/>
+                  <language countryIsoCode="US" languageIsoCode="en"/>
+               </dmRefIdent>
+            </dmRef>
+         </scoEntryItem>
+      </scoEntry>
+   </scoEntryItem>
+   <scoEntryItem>
+      <scoEntry scoEntryType="scot01">
+         <scoEntryTitle>Assessment</scoEntryTitle>
+         <scoEntryItem>
+            <dmRef>
+               <dmRefIdent>
+                  <dmCode modelIdentCode="S1000DBIKE"
+                          systemDiffCode="AAA"
+                          systemCode="DA4"
+                          subSystemCode="0"
+                          subSubSystemCode="0"
+                          assyCode="00"
+                          disassyCode="00"
+                          disassyCodeVariant="AA"
+                          infoCode="041"
+                          infoCodeVariant="A"
+                          itemLocationCode="T"
+                          learnCode="T88"
+                          learnEventCode="E"/>
+                  <language countryIsoCode="US" languageIsoCode="en"/>
+               </dmRefIdent>
+            </dmRef>
+         </scoEntryItem>
+      </scoEntry>
+   </scoEntryItem>
+</scoEntry>

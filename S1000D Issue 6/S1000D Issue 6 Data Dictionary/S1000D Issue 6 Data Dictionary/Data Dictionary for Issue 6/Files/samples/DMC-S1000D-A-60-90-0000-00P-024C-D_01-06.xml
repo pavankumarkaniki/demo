@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringFields>
+   <descrWire>
+      <descrWireNumber>
+         <fieldName>Wire Number</fieldName>
+      </descrWireNumber>
+   </descrWire>
+   <descrHarness>
+      <descrHarnessIdent>
+         <fieldName>Harness Identification</fieldName>
+      </descrHarnessIdent>
+   </descrHarness>
+   <descrElectricalEquip>
+      <descrFunctionalItemRef>
+         <fieldName>Functional Item</fieldName>
+      </descrFunctionalItemRef>
+   </descrElectricalEquip>
+   <descrStandardPartGroup>
+      <descrConnector>
+         <descrPartNumber>
+            <fieldName>Manufacturer Part Number</fieldName>
+         </descrPartNumber>
+      </descrConnector>
+   </descrStandardPartGroup>
+</wiringFields>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmNode>
+   <title>Practical part</title>
+   <proceduralStep>
+      <para>Take the bicycle from the garage.</para>
+   </proceduralStep>
+   <proceduralStep>
+      <para>Clean the dust from the bicycle.</para>
+   </proceduralStep>
+   <proceduralStep>
+      <para>Sit on the bike.</para>
+   </proceduralStep>
+   <proceduralStep>
+      <para>...and (RIDE)!</para>
+   </proceduralStep>
+</dmNode>

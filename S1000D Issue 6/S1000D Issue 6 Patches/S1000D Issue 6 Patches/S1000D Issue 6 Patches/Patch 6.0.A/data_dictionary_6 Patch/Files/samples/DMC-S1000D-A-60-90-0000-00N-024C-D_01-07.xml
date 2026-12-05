@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <standardPartGroup>
+      <wireMaterialGroup>
+         <wireMaterial>
+            <partNumber>Connector_C1</partNumber>
+         </wireMaterial>
+         <wireMaterial>
+            <partNumber>Diode_D2</partNumber>
+         </wireMaterial>
+      </wireMaterialGroup>
+   </standardPartGroup>
+</wiringData>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcHotspot id="hotspotsAssessment001">
+   <title/>
+   <lcQuestion>
+      <description>
+         <para>Identify the headset by clicking it in the image.</para>
+      </description>
+   </lcQuestion>
+   <lcHotspotMap>
+      <figure>
+         <title/>
+         <graphic id="hsa-001"
+                  infoEntityIdent="ICN-S1000DBIKE-AAA-DA20000-A-06RT9-00029-A-001-01"
+                  reproductionHeight="400pt"
+                  reproductionWidth="400pt">
+            <hotspot id="hotspot001" objectCoordinates="150,90,180,90,150,170,180,170">
+               <lcCorrectResponse lcName="hotspot001"/>
+            </hotspot>
+            <hotspot id="hotspot002" objectCoordinates="200,180,230,180,200,380,230,380">
+</hotspot>
+            <hotspot id="hotspot003" objectCoordinates="120,50,190,50,120,100,190,100">
+</hotspot>
+         </graphic>
+      </figure>
+   </lcHotspotMap>
+</lcHotspot>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supportEquipDescr id="seq-0001" materialUsage="mu05">
+   <name>Tool kit 578015T01</name>
+   <materialSetRef materialSetIdent="578015T01" materialSetIssue="00"/>
+   <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   <embeddedSupportEquipDescr id="seq-0002">
+      <name>Screwdriver</name>
+      <toolRef toolNumber="BSK-SCRDV-001" specific="0"/>
+      <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   </embeddedSupportEquipDescr>
+</supportEquipDescr>

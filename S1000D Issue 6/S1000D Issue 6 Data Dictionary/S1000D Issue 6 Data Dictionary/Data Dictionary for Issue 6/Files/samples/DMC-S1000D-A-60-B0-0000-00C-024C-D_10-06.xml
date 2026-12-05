@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbSupplySet id="mat-0018"
+             sbMaterialType="sbmt01"
+             sbMaterialIdent="BSK-SPST-100"
+             sbMaterialIssue="001"
+             sbProcurableFlag="1"
+             sbSupplierValue="any">
+   <name>Clean up set</name>
+   <sbProcurementInfo>
+...
+</sbProcurementInfo>
+   <sbIndustrySupport>
+...
+</sbIndustrySupport>
+   <sbIndividualSupply sbMaterialType="sbmt01">
+...
+</sbIndividualSupply>
+</sbSupplySet>

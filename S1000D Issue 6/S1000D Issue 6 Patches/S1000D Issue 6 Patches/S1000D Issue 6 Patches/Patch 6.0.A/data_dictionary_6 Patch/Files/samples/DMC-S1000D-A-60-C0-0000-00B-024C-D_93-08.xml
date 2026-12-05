@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcLearningObjectives>
+   <title>Learning Objectives</title>
+   <description>
+      <para>Objectives for the Basic bike awareness course</para>
+   </description>
+   <lcObjectiveItemGroup>
+      <title>Steering system lesson objectives</title>
+      <description>
+         <para>Objectives for the steering system lesson</para>
+      </description>
+      <lcObjectiveItem>
+         <title>Terminal objective</title>
+         <description>
+            <para>Perform steps to remove and install the parts of a bike's steering system.</para>
+         </description>
+         <lcContentIdentifierName>
+            <description>
+               <para>Module 3: Steering system</para>
+            </description>
+         </lcContentIdentifierName>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="D00"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="00"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="100"
+                       infoCodeVariant="A"
+                       itemLocationCode="T"
+                       learnCode="T2G"
+                       learnEventCode="C"/>
+               <issueInfo issueNumber="001" inWork="01"/>
+               <language countryIsoCode="US" languageIsoCode="en"/>
+            </dmRefIdent>
+         </dmRef>
+         <lcObjectiveItemGroup>
+            <title>Enabling objectives</title>
+            <description>
+               <para>Steering system module enabling objectives</para>
+            </description>
+            <lcObjectiveItem id="lo-001">
+               <title>Enabling objective for SCO 1</title>
+               <description>
+                  <para id="para-001">Identify the parts of a bike's steering system.</para>
+               </description>
+               <lcContentIdentifierName>
+                  <description>
+                     <para>SCO 1 – Steering system description</para>
+                  </description>
+               </lcContentIdentifierName>
+               <dmRef>
+                  <dmRefIdent>
+                     <dmCode modelIdentCode="S1000DBIKE"
+                             systemDiffCode="AAA"
+                             systemCode="D00"
+                             subSystemCode="0"
+                             subSubSystemCode="0"
+                             assyCode="00"
+                             disassyCode="00"
+                             disassyCodeVariant="AA"
+                             infoCode="100"
+                             infoCodeVariant="A"
+                             itemLocationCode="T"
+                             learnCode="T2G"
+                             learnEventCode="C"/>
+                     <issueInfo issueNumber="001" inWork="01"/>
+                     <language countryIsoCode="US" languageIsoCode="en"/>
+                  </dmRefIdent>
+               </dmRef>
+            </lcObjectiveItem>
+            <lcObjectiveItem id="lo-002">
+               <title>Enabling objective</title>
+               <description>
+                  <para id="para-0002">Describe the steps for installing and removing a bike's steering system.</para>
+               </description>
+               <lcContentIdentifierName>
+                  <description>
+                     <para>SCO 2 – Steering system installation and removal</para>
+                  </description>
+               </lcContentIdentifierName>
+               <dmRef>
+                  <dmRefIdent>
+                     <dmCode modelIdentCode="S1000DBIKE"
+                             systemDiffCode="AAA"
+                             systemCode="D00"
+                             subSystemCode="0"
+                             subSubSystemCode="0"
+                             assyCode="00"
+                             disassyCode="00"
+                             disassyCodeVariant="AA"
+                             infoCode="100"
+                             infoCodeVariant="A"
+                             itemLocationCode="T"
+                             learnCode="T2G"
+                             learnEventCode="C"/>
+                     <issueInfo issueNumber="001" inWork="01"/>
+                     <language countryIsoCode="US" languageIsoCode="en"/>
+                  </dmRefIdent>
+               </dmRef>
+            </lcObjectiveItem>
+         </lcObjectiveItemGroup>
+      </lcObjectiveItem>
+   </lcObjectiveItemGroup>
+</lcLearningObjectives>

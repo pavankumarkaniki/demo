@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: x2idoc-student-postgres
+    environment:
+      POSTGRES_DB: x2idoc_students
+      POSTGRES_USER: x2idoc
+      POSTGRES_PASSWORD: x2idoc_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - student_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U x2idoc -d x2idoc_students"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  student_postgres_data:

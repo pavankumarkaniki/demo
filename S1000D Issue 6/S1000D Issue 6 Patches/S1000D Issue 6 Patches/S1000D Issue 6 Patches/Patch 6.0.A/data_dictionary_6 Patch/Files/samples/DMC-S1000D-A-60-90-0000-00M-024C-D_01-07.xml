@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <standardPartGroup>
+      <conduitGroup>
+         <conduit>
+            <partNumber>condt_468</partNumber>
+         </conduit>
+         <conduit>
+            <partNumber>condt_579</partNumber>
+         </conduit>
+      </conduitGroup>
+   </standardPartGroup>
+</wiringData>

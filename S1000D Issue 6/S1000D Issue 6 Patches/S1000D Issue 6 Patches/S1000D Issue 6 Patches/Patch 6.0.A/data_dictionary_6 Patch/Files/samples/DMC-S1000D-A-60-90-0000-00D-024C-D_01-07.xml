@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <harnessGroup>
+      <harness applicRefId="app-0001">
+         <harnessIdent>W5250</harnessIdent>
+         <harnessInfo>
+            <harnessName>E ROUTE RH</harnessName>
+         </harnessInfo>
+         <routing>
+            <clippingPoint>271-11</clippingPoint>
+            <clippingPoint>273-2</clippingPoint>
+         </routing>
+         <responsiblePartnerCompany enterpriseCode="K0378"/>
+      </harness>
+   </harnessGroup>
+</wiringData>

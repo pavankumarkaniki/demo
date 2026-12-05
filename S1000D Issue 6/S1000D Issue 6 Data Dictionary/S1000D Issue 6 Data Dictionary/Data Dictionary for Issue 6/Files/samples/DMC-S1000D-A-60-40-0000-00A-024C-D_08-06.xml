@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lru>
+   <name>Tire</name>
+   <identNumber>
+      <manufacturerCode>KT666</manufacturerCode>
+      <partAndSerialNumber>
+         <partNumber>TIRES-010101</partNumber>
+      </partAndSerialNumber>
+   </identNumber>
+</lru>

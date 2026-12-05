@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcGraphicStandards>
+   <description>
+      <para>Graphics utilized are JPEG and SWF files. SWF files may contain 3D animation or interactivity. SWF files are being utilized in lieu of CGM files to reach a broader audience because they can be viewed utilizing the Adobe Flash player.</para>
+   </description>
+</lcGraphicStandards>

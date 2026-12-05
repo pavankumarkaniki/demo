@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcSummary>
+   <description>
+      <para>
+Damage to any of a bike's steering system components could render the system inoperable. Therefore, you should know how to remove and install each piece. The handlebar, stem, and headset all play a vital role in steering. This topic provided the information you will need to remove and install the components of a bike's steering system. 
+</para>
+      <!--the following dmRef points to an objective item listed lcObjectives section of the learn plan for this lesson. -->
+      <para>
+Now that you have completed this topic, you should be able to describe the procedures for installing and removing a bike's steering system.
+</para>
+      <para>
+         <dmRef referredFragment="lo-002">
+            <dmRefIdent>
+               <dmCode modelIdentCode="S1000DBIKE"
+                       systemDiffCode="AAA"
+                       systemCode="D00"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="00"
+                       disassyCode="00"
+                       disassyCodeVariant="AA"
+                       infoCode="932"
+                       infoCodeVariant="A"
+                       itemLocationCode="T"
+                       learnCode="H31"
+                       learnEventCode="A"/>
+               <issueInfo issueNumber="001" inWork="01"/>
+               <language countryIsoCode="US" languageIsoCode="en"/>
+            </dmRefIdent>
+         </dmRef>
+      </para>
+   </description>
+</lcSummary>

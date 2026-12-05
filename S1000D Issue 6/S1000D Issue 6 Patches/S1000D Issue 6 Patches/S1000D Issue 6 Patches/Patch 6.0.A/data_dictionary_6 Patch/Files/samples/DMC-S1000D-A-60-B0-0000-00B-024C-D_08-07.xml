@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbTimeCompliance sbTimeComplianceType="sbtct01">
+   <limit limitTypeValue="po">
+      <threshold thresholdUnitOfMeasure="th02">
+         <thresholdValue>1000</thresholdValue>
+      </threshold>
+   </limit>
+</sbTimeCompliance>

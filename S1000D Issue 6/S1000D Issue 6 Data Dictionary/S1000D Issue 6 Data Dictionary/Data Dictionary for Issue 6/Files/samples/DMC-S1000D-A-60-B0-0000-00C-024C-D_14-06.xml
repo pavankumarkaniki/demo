@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbRemovedSpareDescr>
+   <name>Fork</name>
+   <identNumber>
+      <manufacturerCode>KZ666</manufacturerCode>
+      <partAndSerialNumber>
+         <partNumber>FK-1000</partNumber>
+      </partAndSerialNumber>
+   </identNumber>
+</sbRemovedSpareDescr>

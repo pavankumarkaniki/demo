@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<externalApplication application="MMS">
+   <paraBasic>Receive test scores</paraBasic>
+   <receiveByPosition>
+      <returnedValuePosition>1</returnedValuePosition>
+      <variableRef variableName="Score Test 1"/>
+   </receiveByPosition>
+   <receiveByPosition>
+      <returnedValuePosition>5</returnedValuePosition>
+      <variableRef variableName="Score Test 2"/>
+   </receiveByPosition>
+</externalApplication>

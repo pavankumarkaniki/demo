@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<para>
+   <quantity quantityType="qty05">
+      <quantityGroup quantityGroupType="nominal" unitOfMeasure="N.m">
+         <quantityValue>20</quantityValue>
+         <quantityTolerance quantityToleranceType="plusorminus">2</quantityTolerance>
+      </quantityGroup>
+   </quantity>
+</para>

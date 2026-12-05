@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dialog>
+   <userEntry>
+      <prompt>
+         <paraBasic>Enter your name</paraBasic>
+      </prompt>
+      <variableRef variableName="name"/>
+   </userEntry>
+</dialog>

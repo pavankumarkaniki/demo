@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<variableDeclarations>
+   <variable valueType="string" variableName="name"/>
+   <variable valueType="string" variableName="level">
+      <initialize>
+         <expression>
+            <stringValue>amateur</stringValue>
+         </expression>
+      </initialize>
+   </variable>
+</variableDeclarations>

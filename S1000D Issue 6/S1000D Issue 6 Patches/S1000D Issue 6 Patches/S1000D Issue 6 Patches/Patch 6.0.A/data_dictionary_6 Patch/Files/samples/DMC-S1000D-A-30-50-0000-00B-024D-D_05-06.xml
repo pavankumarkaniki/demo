@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<commentStatus>
+   <security securityClassification="01"/>
+   <commentPriority commentPriorityCode="cp01"/>
+   <commentRefs>
+      <noReferences/>
+   </commentRefs>
+   <brexDmRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000D"
+                    systemDiffCode="E"
+                    systemCode="04"
+                    subSystemCode="1"
+                    subSubSystemCode="0"
+                    assyCode="0301"
+                    disassyCode="00"
+                    disassyCodeVariant="A"
+                    infoCode="022"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+         </dmRefIdent>
+      </dmRef>
+   </brexDmRef>
+</commentStatus>

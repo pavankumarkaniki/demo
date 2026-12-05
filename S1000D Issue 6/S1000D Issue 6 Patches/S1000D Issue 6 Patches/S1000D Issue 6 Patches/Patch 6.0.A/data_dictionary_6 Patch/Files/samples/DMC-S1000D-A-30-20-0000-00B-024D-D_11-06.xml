@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sourceDocRef>
+   <dmRef referredFragment="Para-0204">
+      <dmRefIdent>
+         <dmCode assyCode="00"
+                 disassyCode="00"
+                 disassyCodeVariant="00A"
+                 infoCode="040"
+                 infoCodeVariant="A"
+                 itemLocationCode="A"
+                 modelIdentCode="S1000D"
+                 subSubSystemCode="6"
+                 subSystemCode="0"
+                 systemCode="03"
+                 systemDiffCode="A"/>
+      </dmRefIdent>
+   </dmRef>
+</sourceDocRef>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<detailedFaultDescr>
+   <systemName>Engine</systemName>
+   <faultMessageBody>Engine will not start.</faultMessageBody>
+</detailedFaultDescr>

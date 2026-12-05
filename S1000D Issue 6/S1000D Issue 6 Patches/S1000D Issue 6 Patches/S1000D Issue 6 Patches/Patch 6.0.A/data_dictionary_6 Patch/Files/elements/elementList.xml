@@ -1,0 +1,1904 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataDictionary>
+   <content>
+      <element name="dmodule" type="dmoduleElemType" XSD="appliccrossreftableSchema.xsd"/>
+    
+    
+      <element name="dmodule" type="dmoduleElemType" XSD="brdocSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="brexSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="checklistSchema.xsd"/>
+      <element name="comment" type="commentElemType" XSD="commentSchema.xsd"/>
+      <element name="accessFrom" type="accessFromElemType" XSD="complexElements.xsd"/>
+      <element name="accessPoint" type="accessPointElemType" XSD="complexElements.xsd"/>
+      <element name="accessPointAlts" type="accessPointAltsElemType" XSD="complexElements.xsd"/>
+      <element name="accessPointIdent" type="accessPointIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="accessPointRef" type="accessPointRefElemType" XSD="complexElements.xsd"/>
+      <element name="accessPointRefGroup" type="accessPointRefGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="accessPointRepository" type="accessPointRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="accessPointSpec" type="accessPointSpecElemType" XSD="complexElements.xsd"/>
+      <element name="accessPointType" type="accessPointTypeElemType" XSD="complexElements.xsd"/>
+      <element name="accessTo" type="accessToElemType" XSD="complexElements.xsd"/>
+      <element name="accessory" type="accessoryElemType" XSD="complexElements.xsd"/>
+      <element name="accessoryGroup" type="accessoryGroupElemType" XSD="complexElements.xsd"/>
+      <element name="acronym" type="acronymElemType" XSD="complexElements.xsd"/>
+      <element name="acronymDefinition" type="acronymDefinitionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="acronymTerm" type="acronymTermElemType" XSD="complexElements.xsd"/>
+      <element name="action" type="actionElemType" XSD="complexElements.xsd"/>
+      <element name="actionAlts" type="actionAltsElemType" XSD="complexElements.xsd"/>
+      <element name="actionGroup" type="actionGroupElemType" XSD="complexElements.xsd"/>
+      <element name="address" type="addressElemType" XSD="complexElements.xsd"/>
+      <element name="altIdent" type="altIdentElemType" XSD="complexElements.xsd"/>
+      <element name="altIdentGroup" type="altIdentGroupElemType" XSD="complexElements.xsd"/>
+      <element name="alteredFromPart" type="alteredFromPartElemType" XSD="complexElements.xsd"/>
+      <element name="alteredFromPartDescr" type="alteredFromPartDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="amperage" type="amperageElemType" XSD="complexElements.xsd"/>
+      <element name="answer" type="answerElemType" XSD="complexElements.xsd"/>
+      <element name="applic" type="applicElemType" XSD="complexElements.xsd"/>
+      <element name="applicCrossRefTable" type="applicCrossRefTableElemType"
+               XSD="complexElements.xsd"/>
+      <element name="applicCrossRefTableCatalog" type="applicCrossRefTableCatalogElemType"
+               XSD="complexElements.xsd"/>
+      <element name="applicCrossRefTableRef" type="applicCrossRefTableRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="applicIdent" type="applicIdentElemType" XSD="complexElements.xsd"/>
+      <element name="applicRef" type="applicRefElemType" XSD="complexElements.xsd"/>
+      <element name="applicRefIdent" type="applicRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="applicRepository" type="applicRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="applicSpec" type="applicSpecElemType" XSD="complexElements.xsd"/>
+      <element name="applicSpecIdent" type="applicSpecIdentElemType" XSD="complexElements.xsd"/>
+      <element name="applicabilitySegment" type="applicabilitySegmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="assert" type="assertElemType" XSD="complexElements.xsd"/>
+      <element name="assertion" type="assertionElemType" XSD="complexElements.xsd"/>
+      <element name="assign" type="assignElemType" XSD="complexElements.xsd"/>
+      <element name="assocWarningMalfunction" type="assocWarningMalfunctionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="assocWarningMalfunctionAlts" type="assocWarningMalfunctionAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="associate" type="associateElemType" XSD="complexElements.xsd"/>
+      <element name="assy" type="assyElemType" XSD="complexElements.xsd"/>
+      <element name="assyInstruction" type="assyInstructionElemType" XSD="complexElements.xsd"/>
+      <element name="attachStoreShipPart" type="attachStoreShipPartElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attachmentRef" type="attachmentRefElemType" XSD="complexElements.xsd"/>
+      <element name="attentionListItemPara" type="attentionListItemParaElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attentionRandomList" type="attentionRandomListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attentionRandomListItem" type="attentionRandomListItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attentionSequentialList" type="attentionSequentialListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attentionSequentialListItem" type="attentionSequentialListItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="attenuation" type="attenuationElemType" XSD="complexElements.xsd"/>
+      <element name="authorityExceptions" type="authorityExceptionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="authorityInfoAndTp" type="authorityInfoAndTpElemType"
+               XSD="complexElements.xsd"/>
+      <element name="authorizationStatus" type="authorizationStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="barCode" type="barCodeElemType" XSD="complexElements.xsd"/>
+      <element name="barCodeCode" type="barCodeCodeElemType" XSD="complexElements.xsd"/>
+      <element name="barCodeSymbol" type="barCodeSymbolElemType" XSD="complexElements.xsd"/>
+      <element name="basicCorrelatedFaults" type="basicCorrelatedFaultsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="behavior" type="behaviorElemType" XSD="complexElements.xsd"/>
+      <element name="bitMessage" type="assocWarningMalfunctionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="bitMessageAlts" type="bitMessageAltsElemType" XSD="complexElements.xsd"/>
+      <element name="booleanFunction" type="booleanFunctionElemType" XSD="complexElements.xsd"/>
+      <element name="booleanOperator" type="booleanOperatorElemType" XSD="complexElements.xsd"/>
+      <element name="booleanValue" type="booleanValueElemType" XSD="complexElements.xsd"/>
+      <element name="boundary" type="boundaryElemType" XSD="complexElements.xsd"/>
+      <element name="boundaryFrom" type="boundaryFromElemType" XSD="complexElements.xsd"/>
+      <element name="boundaryTo" type="boundaryToElemType" XSD="complexElements.xsd"/>
+      <element name="brDecisionRef" type="brDecisionRefElemType" XSD="complexElements.xsd"/>
+      <element name="brex" type="brexElemType" XSD="complexElements.xsd"/>
+      <element name="brexDmRef" type="brexDmRefElemType" XSD="complexElements.xsd"/>
+      <element name="businessUnit" type="businessUnitElemType" XSD="complexElements.xsd"/>
+      <element name="businessUnitAddress" type="addressElemType" XSD="complexElements.xsd"/>
+      <element name="buyerFurnishedEquipFlag" type="buyerFurnishedEquipFlagElemType"
+               XSD="complexElements.xsd"/>
+      <element name="calibrationMarker" type="calibrationMarkerElemType"
+               XSD="complexElements.xsd"/>
+      <element name="caption" type="captionElemType" XSD="complexElements.xsd"/>
+      <element name="captionBody" type="captionBodyElemType" XSD="complexElements.xsd"/>
+      <element name="captionEntry" type="captionEntryElemType" XSD="complexElements.xsd"/>
+      <element name="captionGroup" type="captionGroupElemType" XSD="complexElements.xsd"/>
+      <element name="captionLine" type="captionLineElemType" XSD="complexElements.xsd"/>
+      <element name="captionRow" type="captionRowElemType" XSD="complexElements.xsd"/>
+      <element name="captionText" type="captionTextElemType" XSD="complexElements.xsd"/>
+      <element name="case" type="caseElemType" XSD="complexElements.xsd"/>
+      <element name="caseCond" type="caseCondElemType" XSD="complexElements.xsd"/>
+      <element name="catalogSeqNumber" type="catalogSeqNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="catalogSeqNumberRef" type="catalogSeqNumberRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="categoryOneContainerLocation" type="categoryOneContainerLocationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="caution" type="cautionElemType" XSD="complexElements.xsd"/>
+      <element name="cautionIdent" type="cautionIdentElemType" XSD="complexElements.xsd"/>
+      <element name="cautionRef" type="cautionRefElemType" XSD="complexElements.xsd"/>
+      <element name="cautionRepository" type="cautionRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="cautionSpec" type="cautionSpecElemType" XSD="complexElements.xsd"/>
+      <element name="challenge" type="challengeElemType" XSD="complexElements.xsd"/>
+      <element name="challengeAndResponse" type="challengeAndResponseElemType"
+               XSD="complexElements.xsd"/>
+      <element name="changeAuthority" type="changeAuthorityElemType" XSD="complexElements.xsd"/>
+      <element name="changeAuthorityData" type="changeAuthorityDataElemType"
+               XSD="complexElements.xsd"/>
+      <element name="changeAuthorityDataGroup" type="changeAuthorityDataGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="changeInline" type="changeInlineElemType" XSD="complexElements.xsd"/>
+      <element name="checkList" type="checkListElemType" XSD="complexElements.xsd"/>
+      <element name="checkListInfo" type="checkListInfoElemType" XSD="complexElements.xsd"/>
+      <element name="checkListInterval" type="checkListIntervalElemType"
+               XSD="complexElements.xsd"/>
+      <element name="checkListIntervals" type="checkListIntervalsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="checkListItem" type="checkListItemElemType" XSD="complexElements.xsd"/>
+      <element name="checkListItems" type="checkListItemsElemType" XSD="complexElements.xsd"/>
+      <element name="checkListPara" type="checkListParaElemType" XSD="complexElements.xsd"/>
+      <element name="checkListProcedure" type="checkListProcedureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="checkListStep" type="checkListStepElemType" XSD="complexElements.xsd"/>
+      <element name="choice" type="choiceElemType" XSD="complexElements.xsd"/>
+      <element name="circuitBreaker" type="circuitBreakerElemType" XSD="complexElements.xsd"/>
+      <element name="circuitBreakerAlts" type="circuitBreakerAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerClass" type="circuitBreakerClassElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerDescr" type="circuitBreakerDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerDescrGroup" type="circuitBreakerDescrGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerDescrSubGroup" type="circuitBreakerDescrSubGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerIdent" type="circuitBreakerIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerLocation" type="circuitBreakerLocationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerRef" type="circuitBreakerRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerRefGroup" type="circuitBreakerRefGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerRepository" type="circuitBreakerRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="circuitBreakerSpec" type="circuitBreakerSpecElemType"
+               XSD="complexElements.xsd"/>
+      <element name="closeRqmts" type="closeRqmtsElemType" XSD="complexElements.xsd"/>
+      <element name="colspec" type="colspecElemType" XSD="complexElements.xsd"/>
+      <element name="commentAddress" type="commentAddressElemType" XSD="complexElements.xsd"/>
+      <element name="commentAddressItems" type="commentAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="commentCode" type="commentCodeElemType" XSD="complexElements.xsd"/>
+      <element name="commentContent" type="commentContentElemType" XSD="complexElements.xsd"/>
+      <element name="commentIdent" type="commentIdentElemType" XSD="complexElements.xsd"/>
+      <element name="commentOriginator" type="commentOriginatorElemType"
+               XSD="complexElements.xsd"/>
+      <element name="commentPriority" type="commentPriorityElemType" XSD="complexElements.xsd"/>
+      <element name="commentRef" type="commentRefElemType" XSD="complexElements.xsd"/>
+      <element name="commentRefIdent" type="commentRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="commentRefs" type="commentRefsElemType" XSD="complexElements.xsd"/>
+      <element name="commentResponse" type="commentResponseElemType" XSD="complexElements.xsd"/>
+      <element name="commentStatus" type="commentStatusElemType" XSD="complexElements.xsd"/>
+      <element name="commonInfo" type="commonInfoElemType" XSD="complexElements.xsd"/>
+      <element name="commonInfoDescrPara" type="commonInfoDescrParaElemType"
+               XSD="complexElements.xsd"/>
+      <element name="commonInfoDescrParaAlts" type="commonInfoDescrParaAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="commonRepository" type="commonRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="complianceCategory" type="complianceCategoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="componentAssy" type="componentAssyElemType" XSD="complexElements.xsd"/>
+      <element name="componentAssyGroup" type="componentAssyGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="cond" type="condElemType" XSD="complexElements.xsd"/>
+      <element name="condCrossRefTable" type="condCrossRefTableElemType"
+               XSD="complexElements.xsd"/>
+      <element name="condCrossRefTableRef" type="condCrossRefTableRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="condDescr" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="condition" type="conditionElemType" XSD="complexElements.xsd"/>
+      <element name="condIncorporation" type="condIncorporationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="condList" type="condListElemType" XSD="complexElements.xsd"/>
+      <element name="condRef" type="condRefElemType" XSD="complexElements.xsd"/>
+      <element name="condRefGroup" type="condRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="condType" type="condTypeElemType" XSD="complexElements.xsd"/>
+      <element name="condTypeList" type="condTypeListElemType" XSD="complexElements.xsd"/>
+      <element name="conduit" type="conduitElemType" XSD="complexElements.xsd"/>
+      <element name="conduitGroup" type="conduitGroupElemType" XSD="complexElements.xsd"/>
+      <element name="connector" type="connectorElemType" XSD="complexElements.xsd"/>
+      <element name="connectorAccessories" type="connectorAccessoriesElemType"
+               XSD="complexElements.xsd"/>
+      <element name="connectorGroup" type="connectorGroupElemType" XSD="complexElements.xsd"/>
+      <element name="contact" type="contactElemType" XSD="complexElements.xsd"/>
+      <element name="contactDescr" type="contactDescrElemType" XSD="complexElements.xsd"/>
+      <element name="contactDescrGroup" type="contactDescrGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="contactDiameter" type="contactDiameterElemType" XSD="complexElements.xsd"/>
+      <element name="contactIdentification" type="contactIdentificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="contactInfo" type="contactInfoElemType" XSD="complexElements.xsd"/>
+      <element name="contactPerson" type="contactPersonElemType" XSD="complexElements.xsd"/>
+      <element name="contactPersonAddress" type="addressElemType" XSD="complexElements.xsd"/>
+      <element name="container" type="containerElemType" XSD="complexElements.xsd"/>
+      <element name="content" type="contentElemType" XSD="complexElements.xsd"/>
+      <element name="contentDescription" type="contentDescriptionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="contextAndIsolationInfo" type="contextAndIsolationInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="contextRules" type="contextRulesElemType" XSD="complexElements.xsd"/>
+      <element name="controlAuthority" type="controlAuthorityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlAuthorityGroup" type="controlAuthorityGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlAuthorityText" type="controlAuthorityTextElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorDescr" type="controlIndicatorDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorFunction" type="controlIndicatorFunctionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorGroup" type="controlIndicatorGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorIdent" type="controlIndicatorIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorKey" type="controlIndicatorKeyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorName" type="controlIndicatorNameElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorRef" type="controlIndicatorRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorRepository" type="controlIndicatorRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="controlIndicatorSpec" type="controlIndicatorSpecElemType"
+               XSD="complexElements.xsd"/>
+      <element name="copyright" type="copyrightElemType" XSD="complexElements.xsd"/>
+      <element name="copyrightPara" type="copyrightParaElemType" XSD="complexElements.xsd"/>
+      <element name="correlatedFault" type="correlatedFaultElemType" XSD="complexElements.xsd"/>
+      <element name="correlatedFaultAlts" type="correlatedFaultAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="crew" type="crewElemType" XSD="complexElements.xsd"/>
+      <element name="crewDrill" type="crewDrillElemType" XSD="complexElements.xsd"/>
+      <element name="crewDrillStep" type="crewDrillStepElemType" XSD="complexElements.xsd"/>
+      <element name="crewMember" type="crewMemberElemType" XSD="complexElements.xsd"/>
+      <element name="crewMemberGroup" type="crewMemberGroupElemType" XSD="complexElements.xsd"/>
+      <element name="crewProcedureName" type="crewProcedureNameElemType"
+               XSD="complexElements.xsd"/>
+      <element name="crewRefCard" type="crewRefCardElemType" XSD="complexElements.xsd"/>
+      <element name="customerStockNumber" type="customerStockNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dataConds" type="dataCondsElemType" XSD="complexElements.xsd"/>
+      <element name="dataDestruction" type="dataDestructionElemType" XSD="complexElements.xsd"/>
+      <element name="dataDisclosure" type="dataDisclosureElemType" XSD="complexElements.xsd"/>
+      <element name="dataDistribution" type="dataDistributionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dataHandling" type="dataHandlingElemType" XSD="complexElements.xsd"/>
+      <element name="dataRestrictions" type="dataRestrictionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="ddnAddress" type="ddnAddressElemType" XSD="complexElements.xsd"/>
+      <element name="ddnAddressItems" type="ddnAddressItemsElemType" XSD="complexElements.xsd"/>
+      <element name="ddnCode" type="ddnCodeElemType" XSD="complexElements.xsd"/>
+      <element name="ddnContent" type="ddnContentElemType" XSD="complexElements.xsd"/>
+      <element name="ddnIdent" type="ddnIdentElemType" XSD="complexElements.xsd"/>
+      <element name="ddnRef" type="ddnRefElemType" XSD="complexElements.xsd"/>
+      <element name="ddnRefAddressItems" type="ddnRefAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="ddnRefGroup" type="ddnRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="ddnRefIdent" type="ddnRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="ddnStatus" type="ddnStatusElemType" XSD="complexElements.xsd"/>
+      <element name="default" type="defaultElemType" XSD="complexElements.xsd"/>
+      <element name="definitionList" type="definitionListElemType" XSD="complexElements.xsd"/>
+      <element name="definitionListHeader" type="definitionListHeaderElemType"
+               XSD="complexElements.xsd"/>
+      <element name="definitionListItem" type="definitionListItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="definitionTitle" type="titleElemType" XSD="complexElements.xsd"/>
+      <element name="deleteObject" type="deleteObjectElemType" XSD="complexElements.xsd"/>
+      <element name="deleteObjectGroup" type="deleteObjectGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="deliveryList" type="deliveryListElemType" XSD="complexElements.xsd"/>
+      <element name="deliveryListItem" type="deliveryListItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dependency" type="dependencyElemType" XSD="complexElements.xsd"/>
+      <element name="descrAccessDoorOrPanel" type="descrAccessDoorOrPanelElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrAccessory" type="descrAccessoryElemType" XSD="complexElements.xsd"/>
+      <element name="descrAccessoryPartNumber" type="descrAccessoryPartNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrAltPartNumber" type="descrAltPartNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrAmperage" type="descrAmperageElemType" XSD="complexElements.xsd"/>
+      <element name="descrAssy" type="descrAssyElemType" XSD="complexElements.xsd"/>
+      <element name="descrAttenuation" type="descrAttenuationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrBlockGroupingValue" type="descrBlockGroupingValueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrCircuitIdent" type="descrCircuitIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrCoaxialCableFlag" type="descrCoaxialCableFlagElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrConduit" type="descrConduitElemType" XSD="complexElements.xsd"/>
+      <element name="descrConnectionListClass" type="descrConnectionListClassElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrConnector" type="descrConnectorElemType" XSD="complexElements.xsd"/>
+      <element name="descrContact" type="descrContactElemType" XSD="complexElements.xsd"/>
+      <element name="descrContactCount" type="descrContactCountElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrContactDiameter" type="descrContactDiameterElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrContactSize" type="descrContactSizeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrCrew" type="descrCrewElemType" XSD="complexElements.xsd"/>
+      <element name="descrDistributionPart" type="descrDistributionPartElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrElectricalContact" type="descrElectricalContactElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrElectricalEquip" type="descrElectricalEquipElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrElectricalStateDescr" type="descrElectricalStateDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrEmcCode" type="descrEmcCodeElemType" XSD="complexElements.xsd"/>
+      <element name="descrEquipDescrRef" type="descrEquipDescrRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrEquipName" type="descrEquipNameElemType" XSD="complexElements.xsd"/>
+      <element name="descrFeedThru" type="descrFeedThruElemType" XSD="complexElements.xsd"/>
+      <element name="descrFinishingInfo" type="descrFinishingInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrForLocation" type="descrForLocationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrForPart" type="descrForPartElemType" XSD="complexElements.xsd"/>
+      <element name="descrFrequency" type="descrFrequencyElemType" XSD="complexElements.xsd"/>
+      <element name="descrFunctionalDescrRef" type="descrFunctionalDescrRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrFunctionalItemRef" type="descrFunctionalItemRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrGroupCode" type="descrGroupCodeElemType" XSD="complexElements.xsd"/>
+      <element name="descrHarness" type="descrHarnessElemType" XSD="complexElements.xsd"/>
+      <element name="descrHarnessEnvironment" type="descrHarnessEnvironmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrHarnessIdent" type="descrHarnessIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrHarnessName" type="descrHarnessNameElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrHarnessVariantIdent" type="descrHarnessVariantIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrHarnessVariantIssue" type="descrHarnessVariantIssueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrIdentSleeve" type="descrIdentSleeveElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrIllustrationRef" type="descrIllustrationRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrImpedance" type="descrImpedanceElemType" XSD="complexElements.xsd"/>
+      <element name="descrInstallationLocation" type="descrInstallationLocationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrLength" type="descrLengthElemType" XSD="complexElements.xsd"/>
+      <element name="descrManufacturerCode" type="descrManufacturerCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMass" type="descrMassElemType" XSD="complexElements.xsd"/>
+      <element name="descrMaterial" type="descrMaterialElemType" XSD="complexElements.xsd"/>
+      <element name="descrMaxDiameter" type="descrMaxDiameterElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMaxHarnessSize" type="descrMaxHarnessSizeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMaxMountingPositions" type="descrMaxMountingPositionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMaxTemperature" type="descrMaxTemperatureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMinDiameter" type="descrMinDiameterElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMinHarnessSize" type="descrMinHarnessSizeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrMinTemperature" type="descrMinTemperatureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrNetworkAnalysisCode" type="descrNetworkAnalysisCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrNextHigherAssy" type="descrNextHigherAssyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrNumberOfCores" type="descrNumberOfCoresElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrOrientation" type="descrOrientationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrOuterDiameter" type="descrOuterDiameterElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrOuterJacketColor" type="descrOuterJacketColorElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrPartNumber" type="descrPartNumberElemType" XSD="complexElements.xsd"/>
+      <element name="descrPositionOnNextHigherAssy"
+               type="descrPositionOnNextHigherAssyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrPreparationInfo" type="descrPreparationInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrRack" type="descrRackElemType" XSD="complexElements.xsd"/>
+      <element name="descrReqQuantity" type="descrReqQuantityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrResistance" type="descrResistanceElemType" XSD="complexElements.xsd"/>
+      <element name="descrResponsiblePartnerCompany"
+               type="descrResponsiblePartnerCompanyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrRestriction" type="descrRestrictionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrRouting" type="descrRoutingElemType" XSD="complexElements.xsd"/>
+      <element name="descrScreen" type="descrScreenElemType" XSD="complexElements.xsd"/>
+      <element name="descrScreenCount" type="descrScreenCountElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSectionIdent" type="descrSectionIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrShrinkSleeve" type="descrShrinkSleeveElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrShuntGroupingValue" type="descrShuntGroupingValueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSiblingPlugIdent" type="descrSiblingPlugIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSignalInfo" type="descrSignalInfoElemType" XSD="complexElements.xsd"/>
+      <element name="descrSize" type="descrSizeElemType" XSD="complexElements.xsd"/>
+      <element name="descrSleeve" type="descrSleeveElemType" XSD="complexElements.xsd"/>
+      <element name="descrSolderSleeve" type="descrSolderSleeveElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSpecialTerminal" type="descrSpecialTerminalElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrStandardPartGroup" type="descrStandardPartGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSurfaceProtection" type="descrSurfaceProtectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrSystemBreakdownCode" type="descrSystemBreakdownCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrTerminationModuleGroupingValue"
+               type="descrTerminationModuleGroupingValueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrThermoCoupleMinus" type="descrThermoCoupleMinusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrThermoCouplePlus" type="descrThermoCouplePlusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrTransverseLink" type="descrTransverseLinkElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrTriaxialCableFlag" type="descrTriaxialCableFlagElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrTwist" type="descrTwistElemType" XSD="complexElements.xsd"/>
+      <element name="descrVoltage" type="descrVoltageElemType" XSD="complexElements.xsd"/>
+      <element name="descrWallThickness" type="descrWallThicknessElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWire" type="descrWireElemType" XSD="complexElements.xsd"/>
+      <element name="descrWireColor" type="descrWireColorElemType" XSD="complexElements.xsd"/>
+      <element name="descrWireConnectionCode" type="descrWireConnectionCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWireGauge" type="descrWireGaugeElemType" XSD="complexElements.xsd"/>
+      <element name="descrWireInfoCircuitIdent" type="descrWireInfoCircuitIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWireInfoSectionIdent" type="descrWireInfoSectionIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWireMaterial" type="descrWireMaterialElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWireNumber" type="descrWireNumberElemType" XSD="complexElements.xsd"/>
+      <element name="descrWireRoute" type="descrWireRouteElemType" XSD="complexElements.xsd"/>
+      <element name="descrWireSeqNumber" type="descrWireSeqNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="descrWireType" type="descrWireTypeElemType" XSD="complexElements.xsd"/>
+      <element name="description" type="descriptionElemType" XSD="complexElements.xsd"/>
+      <element name="detailedFaultDescr" type="detailedFaultDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="detectedFault" type="detectedFaultElemType" XSD="complexElements.xsd"/>
+      <element name="detectedFaultAlts" type="detectedFaultAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="detectedLruItem" type="detectedLruItemElemType" XSD="complexElements.xsd"/>
+      <element name="detectedSruItem" type="detectedSruItemElemType" XSD="complexElements.xsd"/>
+      <element name="detectionInfo" type="detectionInfoElemType" XSD="complexElements.xsd"/>
+      <element name="diagnosticProcess" type="diagnosticProcessElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dialog" type="dialogElemType" XSD="complexElements.xsd"/>
+      <element name="dialogAlts" type="dialogAltsElemType" XSD="complexElements.xsd"/>
+      <element name="dialogGroup" type="dialogGroupElemType" XSD="complexElements.xsd"/>
+      <element name="dispatchAddress" type="dispatchAddressElemType" XSD="complexElements.xsd"/>
+      <element name="dispatchFrom" type="dispatchFromElemType" XSD="complexElements.xsd"/>
+      <element name="dispatchPerson" type="dispatchPersonElemType" XSD="complexElements.xsd"/>
+      <element name="dispatchTo" type="dispatchToElemType" XSD="complexElements.xsd"/>
+      <element name="displayText" type="displayTextElemType" XSD="complexElements.xsd"/>
+      <element name="distributionPart" type="distributionPartElemType"
+               XSD="complexElements.xsd"/>
+      <element name="distributionPartGroup" type="distributionPartGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dmAddress" type="dmAddressElemType" XSD="complexElements.xsd"/>
+      <element name="dmAddressItems" type="dmAddressItemsElemType" XSD="complexElements.xsd"/>
+      <element name="dmCode" type="dmCodeElemType" XSD="complexElements.xsd"/>
+      <element name="dmElseSeq" type="dmSeqGenericElemType" XSD="complexElements.xsd"/>
+      <element name="dmIdent" type="dmIdentElemType" XSD="complexElements.xsd"/>
+      <element name="dmIf" type="dmIfElemType" XSD="complexElements.xsd"/>
+      <element name="dmLoop" type="dmLoopElemType" XSD="complexElements.xsd"/>
+      <element name="dmNode" type="dmNodeElemType" XSD="complexElements.xsd"/>
+      <element name="dmNodeAlts" type="dmNodeAltsElemType" XSD="complexElements.xsd"/>
+      <element name="dmRef" type="dmRefElemType" XSD="complexElements.xsd"/>
+      <element name="dmRefAddressItems" type="dmRefAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="dmRefGroup" type="dmRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="dmRefIdent" type="dmRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="dmSegmentRef" type="dmSegmentRefElemType" XSD="complexElements.xsd"/>
+      <element name="dmSeq" type="dmSeqGenericElemType" XSD="complexElements.xsd"/>
+      <element name="dmSeqAlts" type="dmSeqAltsElemType" XSD="complexElements.xsd"/>
+      <element name="dmStatus" type="dmStatusGenericElemType" XSD="complexElements.xsd"/>
+      <element name="dmThenSeq" type="dmSeqGenericElemType" XSD="complexElements.xsd"/>
+      <element name="dmTitle" type="dmTitleElemType" XSD="complexElements.xsd"/>
+      <element name="dmlAddress" type="dmlAddressElemType" XSD="complexElements.xsd"/>
+      <element name="dmlAddressItems" type="dmlAddressItemsElemType" XSD="complexElements.xsd"/>
+      <element name="dmlCode" type="dmlCodeElemType" XSD="complexElements.xsd"/>
+      <element name="dmlContent" type="dmlContentElemType" XSD="complexElements.xsd"/>
+      <element name="dmlEntry" type="dmlEntryElemType" XSD="complexElements.xsd"/>
+      <element name="dmlIdent" type="dmlIdentElemType" XSD="complexElements.xsd"/>
+      <element name="dmlRef" type="dmlRefElemType" XSD="complexElements.xsd"/>
+      <element name="dmlRefGroup" type="dmlRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="dmlRefIdent" type="dmlRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="dmlStatus" type="dmlStatusElemType" XSD="complexElements.xsd"/>
+      <element name="documentIncorporation" type="documentIncorporationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="effectivity" type="effectivityElemType" XSD="complexElements.xsd"/>
+      <element name="electricalEquip" type="electricalEquipElemType" XSD="complexElements.xsd"/>
+      <element name="electricalEquipAlts" type="electricalEquipAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="electricalEquipConnection" type="electricalEquipConnectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="electricalEquipGroup" type="electricalEquipGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="electricalEquipState" type="electricalEquipStateElemType"
+               XSD="complexElements.xsd"/>
+      <element name="electricalLogic" type="electricalLogicElemType" XSD="complexElements.xsd"/>
+      <element name="electricalPotential" type="electricalPotentialElemType"
+               XSD="complexElements.xsd"/>
+      <element name="elseIf" type="elseIfElemType" XSD="complexElements.xsd"/>
+      <element name="email" type="emailElemType" XSD="complexElements.xsd"/>
+      <element name="embeddedSpareDescr" type="embeddedSpareDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="embeddedSupplyDescr" type="embeddedSupplyDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="embeddedSupportEquipDescr" type="embeddedSupportEquipDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="emphasis" type="emphasisElemType" XSD="complexElements.xsd"/>
+      <element name="enabledState" type="enabledStateElemType" XSD="complexElements.xsd"/>
+      <element name="endItemCode" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="endMatter" type="endMatterElemType" XSD="complexElements.xsd"/>
+      <element name="enterprise" type="enterpriseElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseGroup" type="enterpriseGroupElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseIdent" type="enterpriseIdentElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseIdentAlt" type="enterpriseIdentAltElemType"
+               XSD="complexElements.xsd"/>
+      <element name="enterpriseInfo" type="enterpriseInfoElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseLogo" type="logoElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseRef" type="enterpriseRefElemType" XSD="complexElements.xsd"/>
+      <element name="enterpriseRepository" type="enterpriseRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="enterpriseSpec" type="enterpriseSpecElemType" XSD="complexElements.xsd"/>
+      <element name="entry" type="entryElemType" XSD="complexElements.xsd"/>
+      <element name="enumeration" type="enumerationElemType" XSD="complexElements.xsd"/>
+      <element name="equip" type="equipElemType" XSD="complexElements.xsd"/>
+      <element name="equipDescrRef" type="equipDescrRefElemType" XSD="complexElements.xsd"/>
+      <element name="equipGroup" type="equipGroupElemType" XSD="complexElements.xsd"/>
+      <element name="equipmentNotAvailable" type="equipmentNotAvailableElemType"
+               XSD="complexElements.xsd"/>
+      <element name="estimatedTime" type="estimatedTimeElemType" XSD="complexElements.xsd"/>
+      <element name="evaluate" type="evaluateElemType" XSD="complexElements.xsd"/>
+      <element name="exportControl" type="exportControlElemType" XSD="complexElements.xsd"/>
+      <element name="exportRegistrationCode" type="exportRegistrationCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="exportRegistrationStmt" type="exportRegistrationStmtElemType"
+               XSD="complexElements.xsd"/>
+      <element name="expression" type="expressionElemType" XSD="complexElements.xsd"/>
+      <element name="externalApplication" type="externalApplicationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalAssert" type="externalAssertElemType" XSD="complexElements.xsd"/>
+      <element name="externalCond" type="externalCondElemType" XSD="complexElements.xsd"/>
+      <element name="externalProductAttribute" type="externalProductAttributeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubCode" type="externalPubCodeElemType" XSD="complexElements.xsd"/>
+      <element name="externalPubIssue" type="externalPubIssueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubIssueDate" type="externalPubIssueDateElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubIssueInfo" type="externalPubIssueInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubRef" type="externalPubRefElemType" XSD="complexElements.xsd"/>
+      <element name="externalPubRefAddressItems" type="externalPubRefAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubRefIdent" type="externalPubRefIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalPubTitle" type="externalPubTitleElemType"
+               XSD="complexElements.xsd"/>
+      <element name="externalSco" type="externalScoElemType" XSD="complexElements.xsd"/>
+      <element name="extraResources" type="extraResourcesElemType" XSD="complexElements.xsd"/>
+      <element name="falseValue" type="emptyElemType" XSD="complexElements.xsd"/>
+      <element name="fastener" type="fastenerElemType" XSD="complexElements.xsd"/>
+      <element name="fastenerQuantity" type="fastenerQuantityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="fastenerType" type="fastenerTypeElemType" XSD="complexElements.xsd"/>
+      <element name="fault" type="faultElemType" XSD="complexElements.xsd"/>
+      <element name="faultCond" type="faultCondElemType" XSD="complexElements.xsd"/>
+      <element name="faultDescr" type="faultDescrElemType" XSD="complexElements.xsd"/>
+      <element name="faultEquip" type="faultEquipElemType" XSD="complexElements.xsd"/>
+      <element name="faultIsolation" type="faultIsolationElemType" XSD="complexElements.xsd"/>
+      <element name="faultIsolationProcedure" type="faultIsolationProcedureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="faultIsolationRef" type="faultIsolationRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="faultIsolationTest" type="faultIsolationTestElemType"
+               XSD="complexElements.xsd"/>
+      <element name="faultMessageBody" type="faultMessageBodyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="faultMessageIndication" type="faultMessageIndicationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="faultReporting" type="faultReportingElemType" XSD="complexElements.xsd"/>
+      <element name="faultySubSystem" type="faultySubSystemElemType" XSD="complexElements.xsd"/>
+      <element name="faxNumber" type="faxNumberElemType" XSD="complexElements.xsd"/>
+      <element name="feedThru" type="feedThruElemType" XSD="complexElements.xsd"/>
+      <element name="figure" type="figureElemType" XSD="complexElements.xsd"/>
+      <element name="figureAlts" type="figureAltsElemType" XSD="complexElements.xsd"/>
+      <element name="figureAltsIdent" type="figureAltsIdentElemType" XSD="complexElements.xsd"/>
+      <element name="figureIdent" type="figureIdentElemType" XSD="complexElements.xsd"/>
+      <element name="finishingInfo" type="finishingInfoElemType" XSD="complexElements.xsd"/>
+      <element name="firstVerification" type="firstVerificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="fitmentCode" type="fitmentCodeElemType" XSD="complexElements.xsd"/>
+      <element name="foldout" type="foldoutElemType" XSD="complexElements.xsd"/>
+      <element name="footnote" type="footnoteElemType" XSD="complexElements.xsd"/>
+      <element name="footnoteRef" type="footnoteRefElemType" XSD="complexElements.xsd"/>
+      <element name="footnoteRemarks" type="footnoteRemarksElemType" XSD="complexElements.xsd"/>
+      <element name="frequency" type="frequencyElemType" XSD="complexElements.xsd"/>
+      <element name="frequencyAttenuation" type="frequencyAttenuationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frequencyCharacteristics" type="frequencyCharacteristicsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="fromEquip" type="fromEquipElemType" XSD="complexElements.xsd"/>
+      <element name="frontMatter" type="frontMatterElemType" XSD="complexElements.xsd"/>
+      <element name="frontMatterDmEntry" type="frontMatterDmEntryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frontMatterExternalPubEntry" type="frontMatterExternalPubEntryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frontMatterInfo" type="frontMatterInfoElemType" XSD="complexElements.xsd"/>
+      <element name="frontMatterList" type="frontMatterListElemType" XSD="complexElements.xsd"/>
+      <element name="frontMatterPmEntry" type="frontMatterPmEntryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frontMatterSubList" type="frontMatterSubListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frontMatterTableOfContent" type="frontMatterTableOfContentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="frontMatterTitlePage" type="frontMatterTitlePageElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalDescrRef" type="functionalDescrRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItem" type="functionalItemElemType" XSD="complexElements.xsd"/>
+      <element name="functionalItemAlts" type="functionalItemAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemFamily" type="functionalItemFamilyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemIdent" type="functionalItemIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemRef" type="functionalItemRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemRefGroup" type="functionalItemRefGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemRepository" type="functionalItemRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalItemSpec" type="functionalItemSpecElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalPhysicalAreaIdent" type="functionalPhysicalAreaIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalPhysicalAreaRef" type="functionalPhysicalAreaRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalPhysicalAreaRefGroup"
+               type="functionalPhysicalAreaRefGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalPhysicalAreaRepository"
+               type="functionalPhysicalAreaRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="functionalPhysicalAreaSpec" type="functionalPhysicalAreaSpecElemType"
+               XSD="complexElements.xsd"/>
+      <element name="genericPartData" type="genericPartDataElemType" XSD="complexElements.xsd"/>
+      <element name="genericPartDataGroup" type="genericPartDataGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="genericProperty" type="genericPropertyElemType" XSD="complexElements.xsd"/>
+      <element name="genericPropertyGroup" type="genericPropertyGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="globalPropertyRef" type="globalPropertyRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="graphic" type="graphicElemType" XSD="complexElements.xsd"/>
+      <element name="groundingType" type="groundingTypeElemType" XSD="complexElements.xsd"/>
+      <element name="groupNumber" type="groupNumberElemType" XSD="complexElements.xsd"/>
+      <element name="harness" type="harnessElemType" XSD="complexElements.xsd"/>
+      <element name="harnessAlts" type="harnessAltsElemType" XSD="complexElements.xsd"/>
+      <element name="harnessEnvironment" type="harnessEnvironmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="harnessGroup" type="harnessGroupElemType" XSD="complexElements.xsd"/>
+      <element name="harnessIdent" type="harnessIdentElemType" XSD="complexElements.xsd"/>
+      <element name="harnessInfo" type="harnessInfoElemType" XSD="complexElements.xsd"/>
+      <element name="harnessSize" type="harnessSizeElemType" XSD="complexElements.xsd"/>
+      <element name="hazard" type="hazardElemType" XSD="complexElements.xsd"/>
+      <element name="hazardousClass" type="hazardousClassElemType" XSD="complexElements.xsd"/>
+      <element name="hazardIdent" type="hazardIdentElemType" XSD="complexElements.xsd"/>
+      <element name="hazards" type="hazardsElemType" XSD="complexElements.xsd"/>
+      <element name="hazardRef" type="hazardRefElemType" XSD="complexElements.xsd"/>
+      <element name="hazardRepository" type="hazardRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="hazardSpec" type="hazardSpecElemType" XSD="complexElements.xsd"/>
+      <element name="hotspot" type="hotspotElemType" XSD="complexElements.xsd"/>
+      <element name="hoursToClose" type="hoursToCloseElemType" XSD="complexElements.xsd"/>
+      <element name="hoursToOpen" type="hoursToOpenElemType" XSD="complexElements.xsd"/>
+      <element name="identAndStatusSection" type="identAndStatusSectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="identExtension" type="identExtensionElemType" XSD="complexElements.xsd"/>
+      <element name="identNumber" type="identNumberElemType" XSD="complexElements.xsd"/>
+      <element name="identSleeve" type="identSleeveElemType" XSD="complexElements.xsd"/>
+      <element name="identSleeveGroup" type="identSleeveGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="if" type="ifElemType" XSD="complexElements.xsd"/>
+      <element name="illustratedPartsCatalog" type="illustratedPartsCatalogElemType"
+               XSD="complexElements.xsd"/>
+      <element name="illustrationRef" type="illustrationRefElemType" XSD="complexElements.xsd"/>
+      <element name="ilsNumber" type="ilsNumberElemType" XSD="complexElements.xsd"/>
+      <element name="impedance" type="impedanceElemType" XSD="complexElements.xsd"/>
+      <element name="incorporation" type="incorporationElemType" XSD="complexElements.xsd"/>
+      <element name="incorporationStatus" type="incorporationStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="indexFlag" type="indexFlagElemType" XSD="complexElements.xsd"/>
+      <element name="indicationGroup" type="indicationGroupElemType" XSD="complexElements.xsd"/>
+      <element name="infoEntityRef" type="infoEntityRefElemType" XSD="complexElements.xsd"/>
+      <element name="initialProvisioningProject" type="initialProvisioningProjectElemType"
+               XSD="complexElements.xsd"/>
+      <element name="initialProvisioningProjectRef"
+               type="initialProvisioningProjectRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="initialize" type="initializeElemType" XSD="complexElements.xsd"/>
+      <element name="inlineSignificantData" type="inlineSignificantDataElemType"
+               XSD="complexElements.xsd"/>
+      <element name="insertObject" type="insertObjectGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="insertObjectGroup" type="insertObjectGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="inspection" type="inspectionElemType" XSD="complexElements.xsd"/>
+      <element name="inspectionDefinition" type="inspectionDefinitionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="inspectionType" type="inspectionTypeElemType" XSD="complexElements.xsd"/>
+      <element name="installationInfo" type="installationInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="installationLocation" type="installationLocationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="interchangeability" type="interchangeabilityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="internalRef" type="internalRefElemType" XSD="complexElements.xsd"/>
+      <element name="internet" type="internetElemType" XSD="complexElements.xsd"/>
+      <element name="isolateDetectedFault" type="isolateDetectedFaultElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolatedFault" type="isolatedFaultElemType" XSD="complexElements.xsd"/>
+      <element name="isolatedFaultAlts" type="isolatedFaultAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationInfo" type="isolationInfoElemType" XSD="complexElements.xsd"/>
+      <element name="isolationMainProcedure" type="isolationMainProcedureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationProcedure" type="isolationProcedureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationProcedureEnd" type="isolationProcedureEndElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationProcedureEndAlts" type="isolationProcedureEndAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationStep" type="isolationStepElemType" XSD="complexElements.xsd"/>
+      <element name="isolationStepAlts" type="isolationStepAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationStepAnswer" type="isolationStepAnswerElemType"
+               XSD="complexElements.xsd"/>
+      <element name="isolationStepQuestion" type="isolationStepQuestionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="issueDate" type="issueDateElemType" XSD="complexElements.xsd"/>
+      <element name="issueInfo" type="issueInfoGenericElemType" XSD="complexElements.xsd"/>
+      <element name="itemDescr" type="itemDescrElemType" XSD="complexElements.xsd"/>
+      <element name="itemIdentData" type="itemIdentDataElemType" XSD="complexElements.xsd"/>
+      <element name="itemNumber" type="itemNumberElemType" XSD="complexElements.xsd"/>
+      <element name="itemSeqNumber" type="itemSeqNumberElemType" XSD="complexElements.xsd"/>
+      <element name="language" type="languageElemType" XSD="complexElements.xsd"/>
+      <element name="lcAbilities" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcAccessibility" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcActualPerformanceStatement" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAge" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcAnswerOption" type="lcAnswerOptionElemType" XSD="complexElements.xsd"/>
+      <element name="lcAnswerOptionContent" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAnswerOptionGroup" type="lcAnswerOptionGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAssessmentComponent" type="lcAssessmentComponentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAssessmentStrategy" type="lcAssessmentStrategyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAsset" type="lcAssetElemType" XSD="complexElements.xsd"/>
+      <element name="lcAttitude" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcAttitudeTowardContent" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcAudience" type="lcAudienceElemType" XSD="complexElements.xsd"/>
+      <element name="lcBrowsers" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcCapacity" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcCauseAnalysis" type="lcCauseAnalysisElemType" XSD="complexElements.xsd"/>
+      <element name="lcClassroom" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcClient" type="lcTitleAndDescriptionElemType" XSD="complexElements.xsd"/>
+      <element name="lcCompletion" type="lcCompletionElemType" XSD="complexElements.xsd"/>
+      <element name="lcContentIdentifierName" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcCorrectResponse" type="lcCorrectResponseElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcCourseIdentNumber" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcCurrentEntryBehaviors" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcData" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcDeliveryDate" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcDesiredPerformanceStatement" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcDownloadTime" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcDragAndDrop" type="lcDragAndDropElemType" XSD="complexElements.xsd"/>
+      <element name="lcDuration" type="lcDurationElemType" XSD="complexElements.xsd"/>
+      <element name="lcEducationLevel" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcEntryBehavior" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcEnvironmentalFactor" type="lcEnvironmentalFactorElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcFeedbackItem" type="lcFeedbackItemElemType" XSD="complexElements.xsd"/>
+      <element name="lcFeedbackItemGroup" type="lcFeedbackItemGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcFileSizeLimitations" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcFormativeEvaluation" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcGapAnalysis" type="lcGapAnalysisElemType" XSD="complexElements.xsd"/>
+      <element name="lcGapItem" type="lcGapItemElemType" XSD="complexElements.xsd"/>
+      <element name="lcGapStatement" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcGoalStatement" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcGraphicStandards" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcHotspot" type="lcHotspotElemType" XSD="complexElements.xsd"/>
+      <element name="lcHotspotMap" type="lcHotspotMapElemType" XSD="complexElements.xsd"/>
+      <element name="lcHumanResourceDevelopment" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcImmediatePerformanceCompetence" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcIncentives" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcInstruction" type="lcTitleAndDescriptionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcInteraction" type="lcInteractionElemType" XSD="complexElements.xsd"/>
+      <element name="lcInternalFactor" type="lcInternalFactorElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcInterventionDefinition" type="lcInterventionDefinitionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcInterventionImplementation" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcIntro" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcItem" type="lcItemElemType" XSD="complexElements.xsd"/>
+      <element name="lcJobCode" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcJobDesign" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcJobTitle" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcJobTransfer" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcJtaItem" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcKnowledge" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcLearningObjectives" type="lcLearningObjectivesElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcLearningPlan" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcLearningPreferences" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcLearningStrategy" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcLms" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcLocalCultureConsiderations" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcManagerialSupport" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcMasteryScoreCriteria" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcMatchTable" type="lcMatchTableElemType" XSD="complexElements.xsd"/>
+      <element name="lcMatching" type="lcMatchingElemType" XSD="complexElements.xsd"/>
+      <element name="lcMatchingHeader" type="lcMatchingHeaderElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcMatchingItem" type="lcMatchingItemElemType" XSD="complexElements.xsd"/>
+      <element name="lcMatchingPair" type="lcMatchingPairElemType" XSD="complexElements.xsd"/>
+      <element name="lcMinimumPassThreshold" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcMissionStatement" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcModificationDate" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcMotives" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcMultipleSelect" type="lcMultipleSelectElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcNextSteps" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcNonLmsItEnvironment" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcNonTrainingInterventions" type="lcNonTrainingInterventionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcObjectiveItem" type="lcObjectiveItemElemType" XSD="complexElements.xsd"/>
+      <element name="lcObjectiveItemGroup" type="lcObjectiveItemGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcObjectiveStatement" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcOjt" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcOrganizationalAnalysis" type="lcOrganizationalAnalysisElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcOrganizationalCommunication" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcOrganizationalDesign" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcOrganizationalEnvironmentAnalysis"
+               type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcOrganizationalImpact" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPaperBasedMaterials" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPerformanceAnalysis" type="lcPerformanceAnalysisElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPerformanceEvaluation" type="lcPerformanceEvaluationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPerformanceRubric" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPerformanceSupport" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPerformerAnalysis" type="lcPerformerAnalysisElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPersonalDevelopment" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPhysicalAspectsOfSite" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPlanObjective" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcPlanSubject" type="lcTitleAndDescriptionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcPlayers" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcPrerequisites" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcProfessionalBackground" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcProject" type="lcProjectElemType" XSD="complexElements.xsd"/>
+      <element name="lcQuestion" type="lcDescriptionGroupElemType" XSD="complexElements.xsd"/>
+      <element name="lcRequiredEntryBehaviors" type="lcTitleAndDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcRequiredEquipment" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcRequiredFacilities" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcRequiredFinances" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcRequiredPersonnel" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcResolution" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcResources" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcReview" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcScoringMethod" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSection" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSecurity" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSequence" type="lcSequenceElemType" XSD="complexElements.xsd"/>
+      <element name="lcSequenceOption" type="lcSequenceOptionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcSequenceOptionGroup" type="lcSequenceOptionGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcSequencing" type="lcSequencingElemType" XSD="complexElements.xsd"/>
+      <element name="lcSingleSelect" type="lcSingleSelectElemType" XSD="complexElements.xsd"/>
+      <element name="lcSkills" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSocialAspectsOfSite" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcSpecialFactors" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSummary" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcSummativeEvaluation" type="lcSummativeEvaluationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcTargetAudience" type="lcTargetAudienceElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcTechnicalRqmts" type="lcTechnicalRqmtsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcTime" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcTrainingComponent" type="lcTrainingComponentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcTrainingInterventions" type="lcTrainingInterventionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcTrainingType" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcTrueFalse" type="lcTrueFalseElemType" XSD="complexElements.xsd"/>
+      <element name="lcValues" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcViewers" type="lcDescrGenericElemType" XSD="complexElements.xsd"/>
+      <element name="lcVisionStatement" type="lcDescrGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lcWorkEnvironmentAnalysis" type="lcWorkEnvironmentAnalysisElemType"
+               XSD="complexElements.xsd"/>
+      <element name="learning" type="learningElemType" XSD="complexElements.xsd"/>
+      <element name="learningAssessment" type="learningAssessmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="learningContent" type="learningContentElemType" XSD="complexElements.xsd"/>
+      <element name="learningOverview" type="learningOverviewElemType"
+               XSD="complexElements.xsd"/>
+      <element name="learningPlan" type="learningPlanElemType" XSD="complexElements.xsd"/>
+      <element name="learningSummary" type="learningSummaryElemType" XSD="complexElements.xsd"/>
+      <element name="legend" type="legendElemType" XSD="complexElements.xsd"/>
+      <element name="length" type="lengthElemType" XSD="complexElements.xsd"/>
+      <element name="levelledPara" type="levelledParaElemType" XSD="complexElements.xsd"/>
+      <element name="levelledParaAlts" type="levelledParaAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="limit" type="limitElemType" XSD="complexElements.xsd"/>
+      <element name="limitRange" type="limitRangeElemType" XSD="complexElements.xsd"/>
+      <element name="limitRangeFrom" type="limitRangeFromElemType" XSD="complexElements.xsd"/>
+      <element name="limitRangeTo" type="limitRangeToElemType" XSD="complexElements.xsd"/>
+      <element name="limitType" type="limitTypeElemType" XSD="complexElements.xsd"/>
+      <element name="limitedPartNumber" type="limitedPartNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="listItem" type="listItemElemType" XSD="complexElements.xsd"/>
+      <element name="listItemDefinition" type="listItemDefinitionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="listItemTerm" type="listItemTermElemType" XSD="complexElements.xsd"/>
+      <element name="listOfChoices" type="listOfChoicesElemType" XSD="complexElements.xsd"/>
+      <element name="localFabricationMaterial" type="localFabricationMaterialElemType"
+               XSD="complexElements.xsd"/>
+      <element name="locateAndRepair" type="locateAndRepairElemType" XSD="complexElements.xsd"/>
+      <element name="locateAndRepairLruItem" type="locateAndRepairLruItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="locateAndRepairSruItem" type="locateAndRepairSruItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="location" type="locationElemType" XSD="complexElements.xsd"/>
+      <element name="locationRcmd" type="locationRcmdElemType" XSD="complexElements.xsd"/>
+      <element name="locationRcmdSegment" type="locationRcmdSegmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="logo" type="logoElemType" XSD="complexElements.xsd"/>
+      <element name="lowestAuthorizedLevel" type="lowestAuthorizedLevelElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lowestAuthorizedLevelGroup" type="lowestAuthorizedLevelGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="lru" type="lruElemType" XSD="complexElements.xsd"/>
+      <element name="lruItem" type="lruItemElemType" XSD="complexElements.xsd"/>
+      <element name="mainProcedure" type="mainProcedureElemType" XSD="complexElements.xsd"/>
+      <element name="maintAllocation" type="maintAllocationElemType" XSD="complexElements.xsd"/>
+      <element name="maintAllocationGroup" type="maintAllocationGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="maintFunction" type="maintFunctionElemType" XSD="complexElements.xsd"/>
+      <element name="maintLevel" type="maintLevelElemType" XSD="complexElements.xsd"/>
+      <element name="maintLevelGroup" type="maintLevelGroupElemType" XSD="complexElements.xsd"/>
+      <element name="maintPlanning" type="maintPlanningElemType" XSD="complexElements.xsd"/>
+      <element name="maintQualifier" type="maintQualifierElemType" XSD="complexElements.xsd"/>
+      <element name="malfunction" type="malfunctionElemType" XSD="complexElements.xsd"/>
+      <element name="manufacturerCode" type="manufacturerCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="mass" type="massElemType" XSD="complexElements.xsd"/>
+      <element name="materialSetRef" type="materialSetRefElemType" XSD="complexElements.xsd"/>
+      <element name="maxDiameter" type="maxDiameterElemType" XSD="complexElements.xsd"/>
+      <element name="maxHarnessSize" type="maxHarnessSizeElemType" XSD="complexElements.xsd"/>
+      <element name="maxTemperature" type="maxTemperatureElemType" XSD="complexElements.xsd"/>
+      <element name="mediaIdent" type="mediaIdentElemType" XSD="complexElements.xsd"/>
+      <element name="menu" type="menuElemType" XSD="complexElements.xsd"/>
+      <element name="menuChoice" type="menuChoiceElemType" XSD="complexElements.xsd"/>
+      <element name="message" type="messageElemType" XSD="complexElements.xsd"/>
+      <element name="messageAlts" type="messageAltsElemType" XSD="complexElements.xsd"/>
+      <element name="minDiameter" type="minDiameterElemType" XSD="complexElements.xsd"/>
+      <element name="minHarnessSize" type="minHarnessSizeElemType" XSD="complexElements.xsd"/>
+      <element name="minTemperature" type="minTemperatureElemType" XSD="complexElements.xsd"/>
+      <element name="modelName" type="modelNameElemType" XSD="complexElements.xsd"/>
+      <element name="modelVersion" type="modelVersionElemType" XSD="complexElements.xsd"/>
+      <element name="modification" type="modificationElemType" XSD="complexElements.xsd"/>
+      <element name="multimedia" type="multimediaElemType" XSD="complexElements.xsd"/>
+      <element name="multimediaAlts" type="multimediaAltsElemType" XSD="complexElements.xsd"/>
+      <element name="multimediaAltsIdent" type="multimediaAltsIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="multimediaIdent" type="multimediaIdentElemType" XSD="complexElements.xsd"/>
+      <element name="multimediaObject" type="multimediaObjectElemType"
+               XSD="complexElements.xsd"/>
+      <element name="name" type="nameElemType" XSD="complexElements.xsd"/>
+      <element name="natoStockNumber" type="natoStockNumberElemType" XSD="complexElements.xsd"/>
+      <element name="nextHigherAssy" type="nextHigherAssyElemType" XSD="complexElements.xsd"/>
+      <element name="noAnswer" type="noAnswerElemType" XSD="complexElements.xsd"/>
+      <element name="noAssertions" type="noAssertionsElemType" XSD="complexElements.xsd"/>
+      <element name="noConds" type="noCondsElemType" XSD="complexElements.xsd"/>
+      <element name="noInfo" type="noInfoElemType" XSD="complexElements.xsd"/>
+      <element name="noReferences" type="noReferencesElemType" XSD="complexElements.xsd"/>
+      <element name="noSafety" type="noSafetyElemType" XSD="complexElements.xsd"/>
+      <element name="noSpares" type="noSparesElemType" XSD="complexElements.xsd"/>
+      <element name="noSupplies" type="noSuppliesElemType" XSD="complexElements.xsd"/>
+      <element name="noSupportEquips" type="noSupportEquipsElemType" XSD="complexElements.xsd"/>
+      <element name="noValue" type="emptyElemType" XSD="complexElements.xsd"/>
+      <element name="nonContextRule" type="nonContextRuleElemType" XSD="complexElements.xsd"/>
+      <element name="nonContextRules" type="nonContextRulesElemType" XSD="complexElements.xsd"/>
+      <element name="notIllustrated" type="notIllustratedElemType" XSD="complexElements.xsd"/>
+      <element name="notationName" type="notationNameElemType" XSD="complexElements.xsd"/>
+      <element name="notationRule" type="notationRuleElemType" XSD="complexElements.xsd"/>
+      <element name="notationRuleList" type="notationRuleListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="note" type="noteElemType" XSD="complexElements.xsd"/>
+      <element name="notePara" type="noteParaElemType" XSD="complexElements.xsd"/>
+      <element name="numberFunction" type="numberFunctionElemType" XSD="complexElements.xsd"/>
+      <element name="numberOfPages" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="numberOperator" type="numberOperatorElemType" XSD="complexElements.xsd"/>
+      <element name="objectPath" type="objectPathElemType" XSD="complexElements.xsd"/>
+      <element name="objectUse" type="objectUseElemType" XSD="complexElements.xsd"/>
+      <element name="objectValue" type="objectValueElemType" XSD="complexElements.xsd"/>
+      <element name="observedFault" type="observedFaultElemType" XSD="complexElements.xsd"/>
+      <element name="observedFaultAlts" type="observedFaultAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="optionalPart" type="optionalPartElemType" XSD="complexElements.xsd"/>
+      <element name="originator" type="originatorElemType" XSD="complexElements.xsd"/>
+      <element name="otherItems" type="otherItemsElemType" XSD="complexElements.xsd"/>
+      <element name="otherPossibleCause" type="otherPossibleCauseElemType"
+               XSD="complexElements.xsd"/>
+      <element name="outerDiameter" type="outerDiameterElemType" XSD="complexElements.xsd"/>
+      <element name="overLengthPartNumber" type="overLengthPartNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="packaging" type="packagingElemType" XSD="complexElements.xsd"/>
+      <element name="para" type="paraElemType" XSD="complexElements.xsd"/>
+      <element name="parameter" type="parameterElemType" XSD="complexElements.xsd"/>
+      <element name="partAndSerialNumber" type="partAndSerialNumberElemType"
+               XSD="complexElements.xsd"/>
+      <element name="partIdent" type="partIdentElemType" XSD="complexElements.xsd"/>
+      <element name="partKeyword" type="partKeywordElemType" XSD="complexElements.xsd"/>
+      <element name="partLocationSegment" type="partLocationSegmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="partNumber" type="partNumberElemType" XSD="complexElements.xsd"/>
+      <element name="partRef" type="partRefElemType" XSD="complexElements.xsd"/>
+      <element name="partRefGroup" type="partRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="partRepository" type="partRepositoryElemType" XSD="complexElements.xsd"/>
+      <element name="partSegment" type="partSegmentElemType" XSD="complexElements.xsd"/>
+      <element name="partSpec" type="partSpecElemType" XSD="complexElements.xsd"/>
+      <element name="partUsage" type="partUsageElemType" XSD="complexElements.xsd"/>
+      <element name="person" type="personElemType" XSD="complexElements.xsd"/>
+      <element name="personCategory" type="personCategoryElemType" XSD="complexElements.xsd"/>
+      <element name="personSkill" type="personSkillElemType" XSD="complexElements.xsd"/>
+      <element name="personnel" type="personnelElemType" XSD="complexElements.xsd"/>
+      <element name="phoneNumber" type="phoneNumberElemType" XSD="complexElements.xsd"/>
+      <element name="physicalChemicalDescr" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="physicalSecurityPilferageCode"
+               type="physicalSecurityPilferageCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="placardText" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="pmAddress" type="pmAddressElemType" XSD="complexElements.xsd"/>
+      <element name="pmAddressItems" type="pmAddressItemsElemType" XSD="complexElements.xsd"/>
+      <element name="pmCode" type="pmCodeElemType" XSD="complexElements.xsd"/>
+      <element name="pmEntry" type="pmEntryElemType" XSD="complexElements.xsd"/>
+      <element name="pmIdent" type="pmIdentElemType" XSD="complexElements.xsd"/>
+      <element name="pmRef" type="pmRefElemType" XSD="complexElements.xsd"/>
+      <element name="pmRefAddressItems" type="pmRefAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="pmRefGroup" type="pmRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="pmRefIdent" type="pmRefIdentElemType" XSD="complexElements.xsd"/>
+      <element name="pmStatus" type="pmStatusElemType" XSD="complexElements.xsd"/>
+      <element name="policyStatement" type="policyStatementElemType" XSD="complexElements.xsd"/>
+      <element name="positionOnNextHigherAssy" type="positionOnNextHigherAssyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="possibleCauseGroup" type="possibleCauseGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="preferredSparePart" type="preferredSparePartElemType"
+               XSD="complexElements.xsd"/>
+      <element name="preliminaryRqmts" type="preliminaryRqmtsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="preparationInfo" type="preparationInfoElemType" XSD="complexElements.xsd"/>
+      <element name="proceduralStep" type="proceduralStepElemType" XSD="complexElements.xsd"/>
+      <element name="proceduralStepAlts" type="proceduralStepAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="procedure" type="procedureElemType" XSD="complexElements.xsd"/>
+      <element name="process" type="processElemType" XSD="complexElements.xsd"/>
+      <element name="processCategory" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="procurementData" type="procurementDataElemType" XSD="complexElements.xsd"/>
+      <element name="product" type="productElemType" XSD="complexElements.xsd"/>
+      <element name="productAndModel" type="productAndModelElemType" XSD="complexElements.xsd"/>
+      <element name="productAttribute" type="productAttributeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productAttributeList" type="productAttributeListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productConfiguration" type="productConfigurationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productCrossRefTable" type="productCrossRefTableElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productCrossRefTableRef" type="productCrossRefTableRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productDefinitionRelationship"
+               type="productDefinitionRelationshipElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productIllustration" type="productIllustrationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productIntroName" type="productIntroNameElemType"
+               XSD="complexElements.xsd"/>
+      <element name="productItem" type="productItemElemType" XSD="complexElements.xsd"/>
+      <element name="productModel" type="productModelElemType" XSD="complexElements.xsd"/>
+      <element name="productName" type="productNameElemType" XSD="complexElements.xsd"/>
+      <element name="productSafety" type="productSafetyElemType" XSD="complexElements.xsd"/>
+      <element name="productionMaintData" type="productionMaintDataElemType"
+               XSD="complexElements.xsd"/>
+      <element name="prompt" type="promptElemType" XSD="complexElements.xsd"/>
+      <element name="pubMedia" type="pubMediaElemType" XSD="complexElements.xsd"/>
+      <element name="publisherLogo" type="logoElemType" XSD="complexElements.xsd"/>
+      <element name="pushButton" type="pushButtonElemType" XSD="complexElements.xsd"/>
+      <element name="qualityAssurance" type="qualityAssuranceElemType"
+               XSD="complexElements.xsd"/>
+      <element name="quantity" type="quantityElemType" XSD="complexElements.xsd"/>
+      <element name="quantityGroup" type="quantityGroupElemType" XSD="complexElements.xsd"/>
+      <element name="quantityPerNextHigherAssy" type="quantityPerNextHigherAssyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="quantityTolerance" type="quantityToleranceElemType"
+               XSD="complexElements.xsd"/>
+      <element name="quantityValue" type="quantityValueElemType" XSD="complexElements.xsd"/>
+      <element name="randomList" type="randomListElemType" XSD="complexElements.xsd"/>
+      <element name="rcmd" type="rcmdElemType" XSD="complexElements.xsd"/>
+      <element name="rcmdQuantity" type="rcmdQuantityElemType" XSD="complexElements.xsd"/>
+      <element name="reasonForAmendment" type="reasonForAmendmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reasonForSelection" type="reasonForSelectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reasonForUpdate" type="reasonForUpdateElemType" XSD="complexElements.xsd"/>
+      <element name="receiveByName" type="receiveByNameElemType" XSD="complexElements.xsd"/>
+      <element name="receiveByPosition" type="receiveByPositionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="receiveValue" type="receiveValueElemType" XSD="complexElements.xsd"/>
+      <element name="reducedListItemPara" type="reducedListItemParaElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reducedPara" type="reducedParaElemType" XSD="complexElements.xsd"/>
+      <element name="reducedRandomList" type="reducedRandomListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reducedRandomListItem" type="reducedRandomListItemElemType"
+               XSD="complexElements.xsd"/>
+      <element name="referTo" type="referToElemType" XSD="complexElements.xsd"/>
+      <element name="referencedApplicGroup" type="referencedApplicGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="referencedApplicGroupRef" type="referencedApplicGroupRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="refs" type="refsElemType" XSD="complexElements.xsd"/>
+      <element name="reinstateObject" type="insertObjectGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reinstateObjectGroup" type="reinstateObjectGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="relatedTask" type="relatedTaskElemType" XSD="complexElements.xsd"/>
+      <element name="remarkCode" type="remarkCodeElemType" XSD="complexElements.xsd"/>
+      <element name="remarks" type="remarksElemType" XSD="complexElements.xsd"/>
+      <element name="remarksGroup" type="remarksGroupElemType" XSD="complexElements.xsd"/>
+      <element name="remarksList" type="remarksListElemType" XSD="complexElements.xsd"/>
+      <element name="remarksRefs" type="remarksRefsElemType" XSD="complexElements.xsd"/>
+      <element name="remedyAction" type="remedyActionElemType" XSD="complexElements.xsd"/>
+      <element name="removalOrInstallationQuantity"
+               type="removalOrInstallationQuantityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="repair" type="repairElemType" XSD="complexElements.xsd"/>
+      <element name="replaceObject" type="replaceObjectElemType" XSD="complexElements.xsd"/>
+      <element name="replaceObjectGroup" type="replaceObjectGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="replacedBy" type="replacedByElemType" XSD="complexElements.xsd"/>
+      <element name="replacementCond" type="replacementCondElemType" XSD="complexElements.xsd"/>
+      <element name="repositorySourceDmIdent" type="sourceDmIdentGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reqCond" type="reqCondElemType" XSD="complexElements.xsd"/>
+      <element name="reqCondCircuitBreaker" type="reqCondCircuitBreakerElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reqCondDm" type="reqCondDmElemType" XSD="complexElements.xsd"/>
+      <element name="reqCondExternalPub" type="reqCondExternalPubElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reqCondGroup" type="reqCondGroupElemType" XSD="complexElements.xsd"/>
+      <element name="reqCondNoRef" type="reqCondNoRefElemType" XSD="complexElements.xsd"/>
+      <element name="reqCondPm" type="reqCondPmElemType" XSD="complexElements.xsd"/>
+      <element name="reqPersons" type="reqPersonsElemType" XSD="complexElements.xsd"/>
+      <element name="reqQuantity" type="reqQuantityElemType" XSD="complexElements.xsd"/>
+      <element name="reqSafety" type="reqSafetyElemType" XSD="complexElements.xsd"/>
+      <element name="reqSpares" type="reqSparesElemType" XSD="complexElements.xsd"/>
+      <element name="reqSupplies" type="reqSuppliesElemType" XSD="complexElements.xsd"/>
+      <element name="reqSupportEquips" type="reqSupportEquipsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="reqTechInfo" type="reqTechInfoElemType" XSD="complexElements.xsd"/>
+      <element name="reqTechInfoGroup" type="reqTechInfoGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="resistance" type="resistanceElemType" XSD="complexElements.xsd"/>
+      <element name="response" type="responseElemType" XSD="complexElements.xsd"/>
+      <element name="responsiblePartnerCompany" type="responsiblePartnerCompanyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="restrictedOperationNote" type="restrictedOperationNoteElemType"
+               XSD="complexElements.xsd"/>
+      <element name="restrictionInfo" type="restrictionInfoElemType" XSD="complexElements.xsd"/>
+      <element name="restrictionInstructions" type="restrictionInstructionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="retrofit" type="retrofitElemType" XSD="complexElements.xsd"/>
+      <element name="routing" type="routingElemType" XSD="complexElements.xsd"/>
+      <element name="row" type="rowElemType" XSD="complexElements.xsd"/>
+      <element name="rqmtSource" type="rqmtSourceElemType" XSD="complexElements.xsd"/>
+      <element name="safetyCategory" type="safetyCategoryElemType" XSD="complexElements.xsd"/>
+      <element name="safetyInformation" type="safetyInformationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="safetyRqmts" type="safetyRqmtsElemType" XSD="complexElements.xsd"/>
+      <element name="sampling" type="samplingElemType" XSD="complexElements.xsd"/>
+      <element name="sb" type="sbElemType" XSD="complexElements.xsd"/>
+      <element name="sbAccomplishmentInstructions" type="sbAccomplishmentInstructionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbAccomplishmentLimit" type="sbAccomplishmentLimitElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbAdditionalInfo" type="sbTopicSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbAlteredToPart" type="sbAlteredToPartElemType" XSD="complexElements.xsd"/>
+      <element name="sbAlteredToPartDescr" type="sbAlteredToPartDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbApproval" type="sbApprovalElemType" XSD="complexElements.xsd"/>
+      <element name="sbApprovedDm" type="sbApprovedDmElemType" XSD="complexElements.xsd"/>
+      <element name="sbAvailability" type="sbAvailabilityElemType" XSD="complexElements.xsd"/>
+      <element name="sbCompliance" type="sbComplianceElemType" XSD="complexElements.xsd"/>
+      <element name="sbConcurrentSbInfo" type="sbConcurrentSbInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbConcurrentSbList" type="sbConcurrentSbListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbCondition" type="sbRefGenericElemType" XSD="complexElements.xsd"/>
+      <element name="sbDrawingRef" type="sbDrawingRefElemType" XSD="complexElements.xsd"/>
+      <element name="sbDuration" type="sbTimeGenericElemType" XSD="complexElements.xsd"/>
+      <element name="sbEstimatedTime" type="sbTimeGenericElemType" XSD="complexElements.xsd"/>
+      <element name="sbExternalSpareSet" type="sbExternalMaterialSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbExternalSupplySet" type="sbExternalMaterialSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbExternalSupportEquipSet" type="sbExternalMaterialSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbImpact" type="sbImpactElemType" XSD="complexElements.xsd"/>
+      <element name="sbImpactList" type="sbImpactListElemType" XSD="complexElements.xsd"/>
+      <element name="sbIndividualRemovedSpare" type="sbIndividualRemovedSpareElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbIndividualSpare" type="sbIndividualSpareElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbIndividualSupply" type="sbIndividualSupplyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbIndividualSupportEquip" type="sbIndividualSupportEquipElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbIndustrySupport" type="sbIndustrySupportElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbInstructionRef" type="sbRefGenericElemType" XSD="complexElements.xsd"/>
+      <element name="sbInterchange" type="sbInterchangeElemType" XSD="complexElements.xsd"/>
+      <element name="sbLimit" type="sbLimitElemType" XSD="complexElements.xsd"/>
+      <element name="sbManagementInfo" type="sbManagementInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbMaterialDescr" type="sbMaterialDescrElemType" XSD="complexElements.xsd"/>
+      <element name="sbMaterialInfo" type="sbMaterialInfoElemType" XSD="complexElements.xsd"/>
+      <element name="sbMaterialInfoContent" type="sbMaterialInfoContentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbMaterialSet" type="sbMaterialSetElemType" XSD="complexElements.xsd"/>
+      <element name="sbMaterialSetList" type="sbMaterialSetListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbMaterialSetRef" type="sbMaterialSetRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbOriginalIssueDate" type="sbOriginalIssueDateElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbPlanningInfo" type="sbTopicSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbPriceInfo" type="sbPriceInfoElemType" XSD="complexElements.xsd"/>
+      <element name="sbProcurementAddress" type="sbProcurementAddressElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbProcurementInfo" type="sbProcurementInfoElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbProductModification" type="sbProductModificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbProductModificationList" type="sbProductModificationListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbRemovedSpareDescr" type="sbRemovedSpareDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbRemovedSpareSet" type="sbRemovedSpareSetElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbRemovedSparesList" type="sbRemovedSparesListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbReplacement" type="sbReplacementElemType" XSD="complexElements.xsd"/>
+      <element name="sbReplacementSb" type="sbReplacementSbElemType" XSD="complexElements.xsd"/>
+      <element name="sbRevisionInfo" type="sbTopicSetGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbSpareSet" type="sbSpareSetElemType" XSD="complexElements.xsd"/>
+      <element name="sbSparesList" type="sbSparesListElemType" XSD="complexElements.xsd"/>
+      <element name="sbSummary" type="sbTopicSetGenericElemType" XSD="complexElements.xsd"/>
+      <element name="sbSuppliesList" type="sbSuppliesListElemType" XSD="complexElements.xsd"/>
+      <element name="sbSupplySet" type="sbSupplySetElemType" XSD="complexElements.xsd"/>
+      <element name="sbSupportEquipSet" type="sbSupportEquipSetElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbSupportEquipsList" type="sbSupportEquipsListElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbTaskType" type="sbTaskTypeElemType" XSD="complexElements.xsd"/>
+      <element name="sbTimeAssessment" type="sbTimeAssessmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbTimeCompliance" type="sbTimeComplianceElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sbTimeInfo" type="sbTimeInfoElemType" XSD="complexElements.xsd"/>
+      <element name="sbTopic" type="sbTopicElemType" XSD="complexElements.xsd"/>
+      <element name="sbTopicContent" type="descriptionElemType" XSD="complexElements.xsd"/>
+      <element name="scoContent" type="scoContentElemType" XSD="complexElements.xsd"/>
+      <element name="scoEntry" type="scoEntryElemType" XSD="complexElements.xsd"/>
+      <element name="scoEntryItem" type="scoEntryItemElemType" XSD="complexElements.xsd"/>
+      <element name="scormContentPackageAddress" type="scormContentPackageAddressElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageAddressItems"
+               type="scormContentPackageAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageCode" type="scormContentPackageCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageIdent" type="scormContentPackageIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageMedia" type="scormContentPackageMediaElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageRef" type="scormContentPackageRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageRefAddressItems"
+               type="scormContentPackageRefAddressItemsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageRefIdent" type="scormContentPackageRefIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="scormContentPackageStatus" type="scormContentPackageStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="screen" type="screenElemType" XSD="complexElements.xsd"/>
+      <element name="screenGroup" type="screenGroupElemType" XSD="complexElements.xsd"/>
+      <element name="secondVerification" type="secondVerificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="security" type="securityElemType" XSD="complexElements.xsd"/>
+      <element name="selectOrManufacture" type="selectOrManufactureElemType"
+               XSD="complexElements.xsd"/>
+      <element name="selectOrManufactureFromIdent" type="selectOrManufactureFromIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="send" type="sendElemType" XSD="complexElements.xsd"/>
+      <element name="sequentialList" type="sequentialListElemType" XSD="complexElements.xsd"/>
+      <element name="serialNumber" type="serialNumberElemType" XSD="complexElements.xsd"/>
+      <element name="service" type="serviceElemType" XSD="complexElements.xsd"/>
+      <element name="setFunction" type="setFunctionElemType" XSD="complexElements.xsd"/>
+      <element name="setOperator" type="setOperatorElemType" XSD="complexElements.xsd"/>
+      <element name="setValue" type="setValueElemType" XSD="complexElements.xsd"/>
+      <element name="shelfLife" type="shelfLifeElemType" XSD="complexElements.xsd"/>
+      <element name="shippingInfo" type="shippingInfoElemType" XSD="complexElements.xsd"/>
+      <element name="shortDescr" type="shortDescrElemType" XSD="complexElements.xsd"/>
+      <element name="shortExternalPubTitle" type="shortExternalPubTitleElemType"
+               XSD="complexElements.xsd"/>
+      <element name="shrinkSleeve" type="shrinkSleeveElemType" XSD="complexElements.xsd"/>
+      <element name="shrinkSleeveGroup" type="shrinkSleeveGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="siblingPlugIdent" type="siblingPlugIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="simplePara" type="simpleParaElemType" XSD="complexElements.xsd"/>
+      <element name="simpleRemark" type="simpleRemarkElemType" XSD="complexElements.xsd"/>
+      <element name="size" type="sizeElemType" XSD="complexElements.xsd"/>
+      <element name="skillLevel" type="skillLevelElemType" XSD="complexElements.xsd"/>
+      <element name="sleeve" type="sleeveElemType" XSD="complexElements.xsd"/>
+      <element name="sleeveDiameter" type="sleeveDiameterElemType" XSD="complexElements.xsd"/>
+      <element name="sleeveGroup" type="sleeveGroupElemType" XSD="complexElements.xsd"/>
+      <element name="snsAssy" type="snsAssyElemType" XSD="complexElements.xsd"/>
+      <element name="snsDescr" type="snsDescrElemType" XSD="complexElements.xsd"/>
+      <element name="snsRules" type="snsRulesElemType" XSD="complexElements.xsd"/>
+      <element name="snsSubSubSystem" type="snsSubSubSystemElemType" XSD="complexElements.xsd"/>
+      <element name="snsSubSystem" type="snsSubSystemElemType" XSD="complexElements.xsd"/>
+      <element name="snsSystem" type="snsSystemElemType" XSD="complexElements.xsd"/>
+      <element name="solderSleeve" type="solderSleeveElemType" XSD="complexElements.xsd"/>
+      <element name="solderSleeveGroup" type="solderSleeveGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="softwareClassification" type="softwareClassificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="softwareCustomizationStatus" type="softwareCustomizationStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sourceDmIdent" type="sourceDmIdentGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sourceMaintRecoverability" type="sourceMaintRecoverabilityElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sourcePmIdent" type="sourcePmIdentElemType" XSD="complexElements.xsd"/>
+      <element name="sourceScormContentPackageIdent"
+               type="sourceScormContentPackageIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="sourceType" type="sourceTypeElemType" XSD="complexElements.xsd"/>
+      <element name="sourcingType" type="sourcingTypeElemType" XSD="complexElements.xsd"/>
+      <element name="spanspec" type="spanspecElemType" XSD="complexElements.xsd"/>
+      <element name="spareDescr" type="spareDescrElemType" XSD="complexElements.xsd"/>
+      <element name="spareDescrGroup" type="spareDescrGroupElemType" XSD="complexElements.xsd"/>
+      <element name="sparePartClass" type="sparePartClassElemType" XSD="complexElements.xsd"/>
+      <element name="specDocument" type="specDocumentElemType" XSD="complexElements.xsd"/>
+      <element name="specGroup" type="specGroupElemType" XSD="complexElements.xsd"/>
+      <element name="specialStorage" type="specialStorageElemType" XSD="complexElements.xsd"/>
+      <element name="sru" type="sruElemType" XSD="complexElements.xsd"/>
+      <element name="sruItem" type="sruItemElemType" XSD="complexElements.xsd"/>
+      <element name="standardPartGroup" type="standardPartGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="stringFunction" type="stringFunctionElemType" XSD="complexElements.xsd"/>
+      <element name="stringOperator" type="stringOperatorElemType" XSD="complexElements.xsd"/>
+      <element name="structureObjectRule" type="structureObjectRuleElemType"
+               XSD="complexElements.xsd"/>
+      <element name="structureObjectRuleGroup" type="structureObjectRuleGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="subCrewDrill" type="subCrewDrillElemType" XSD="complexElements.xsd"/>
+      <element name="subStringFunction" type="subStringFunctionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="subjectIdent" type="subjectIdentElemType" XSD="complexElements.xsd"/>
+      <element name="supersedure" type="supersedureElemType" XSD="complexElements.xsd"/>
+      <element name="supervisorLevel" type="supervisorLevelElemType" XSD="complexElements.xsd"/>
+      <element name="supplyClassification" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="supplyDescr" type="supplyDescrElemType" XSD="complexElements.xsd"/>
+      <element name="supplyDescrGroup" type="supplyDescrGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplyIdent" type="supplyIdentElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRef" type="supplyRefElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRepository" type="supplyRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplyRqmt" type="supplyRqmtElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRqmtAltIdent" type="supplyRqmtAltIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplyRqmtAltStatus" type="supplyRqmtAltStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplyRqmtAlts" type="supplyRqmtAltsElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRqmtIdent" type="supplyRqmtIdentElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRqmtRef" type="supplyRqmtRefElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRqmtRepository" type="supplyRqmtRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplyRqmtSpec" type="supplyRqmtSpecElemType" XSD="complexElements.xsd"/>
+      <element name="supplyRqmtStatus" type="supplyRqmtStatusElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supplySet" type="supplySetElemType" XSD="complexElements.xsd"/>
+      <element name="supplySetGroup" type="supplySetGroupElemType" XSD="complexElements.xsd"/>
+      <element name="supplySpec" type="supplySpecElemType" XSD="complexElements.xsd"/>
+      <element name="supportEquipDescr" type="supportEquipDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="supportEquipDescrGroup" type="supportEquipDescrGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="symbol" type="symbolElemType" XSD="complexElements.xsd"/>
+      <element name="systemBreakdownCode" type="systemBreakdownCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="systemIdent" type="systemIdentElemType" XSD="complexElements.xsd"/>
+      <element name="systemLocation" type="systemLocationElemType" XSD="complexElements.xsd"/>
+      <element name="systemName" type="systemNameElemType" XSD="complexElements.xsd"/>
+      <element name="systemPosition" type="systemPositionElemType" XSD="complexElements.xsd"/>
+      <element name="table" type="tableElemType" XSD="complexElements.xsd"/>
+      <element name="targetDmIssueInfo" type="issueInfoGenericElemType"
+               XSD="complexElements.xsd"/>
+      <element name="targetDmStatus" type="dmStatusGenericElemType" XSD="complexElements.xsd"/>
+      <element name="task" type="taskElemType" XSD="complexElements.xsd"/>
+      <element name="taskCategory" type="taskCategoryElemType" XSD="complexElements.xsd"/>
+      <element name="taskDefinition" type="taskDefinitionElemType" XSD="complexElements.xsd"/>
+      <element name="taskDefinitionAlts" type="taskDefinitionAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="taskDescr" type="taskDescrElemType" XSD="complexElements.xsd"/>
+      <element name="taskDuration" type="taskDurationElemType" XSD="complexElements.xsd"/>
+      <element name="taskGroup" type="taskGroupElemType" XSD="complexElements.xsd"/>
+      <element name="taskItem" type="taskItemElemType" XSD="complexElements.xsd"/>
+      <element name="taskMarker" type="taskMarkerElemType" XSD="complexElements.xsd"/>
+      <element name="tbody" type="tbodyElemType" XSD="complexElements.xsd"/>
+      <element name="techData" type="techDataElemType" XSD="complexElements.xsd"/>
+      <element name="techStandard" type="techStandardElemType" XSD="complexElements.xsd"/>
+      <element name="temperature" type="temperatureElemType" XSD="complexElements.xsd"/>
+      <element name="terminologyDefinition" type="terminologyDefinitionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="terminologyIdent" type="terminologyIdentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="terminologyPara" type="terminologyParaElemType" XSD="complexElements.xsd"/>
+      <element name="terminologyRef" type="terminologyRefElemType" XSD="complexElements.xsd"/>
+      <element name="terminologyRepository" type="terminologyRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="terminologySpec" type="terminologySpecElemType" XSD="complexElements.xsd"/>
+      <element name="terminologyTerm" type="terminologyTermElemType" XSD="complexElements.xsd"/>
+      <element name="termTitle" type="titleElemType" XSD="complexElements.xsd"/>
+      <element name="testDescr" type="testDescrElemType" XSD="complexElements.xsd"/>
+      <element name="testParameters" type="testParametersElemType" XSD="complexElements.xsd"/>
+      <element name="testProcedure" type="testProcedureElemType" XSD="complexElements.xsd"/>
+      <element name="tfoot" type="tfootElemType" XSD="complexElements.xsd"/>
+      <element name="tgroup" type="tgroupElemType" XSD="complexElements.xsd"/>
+      <element name="thead" type="theadElemType" XSD="complexElements.xsd"/>
+      <element name="threshold" type="thresholdElemType" XSD="complexElements.xsd"/>
+      <element name="thresholdInterval" type="thresholdIntervalElemType"
+               XSD="complexElements.xsd"/>
+      <element name="thresholdValue" type="xs:string" XSD="complexElements.xsd"/>
+      <element name="thumbTabText" type="thumbTabTextElemType" XSD="complexElements.xsd"/>
+      <element name="timeLimit" type="timeLimitElemType" XSD="complexElements.xsd"/>
+      <element name="timeLimitCategory" type="timeLimitCategoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="timeLimitInfo" type="timeLimitInfoElemType" XSD="complexElements.xsd"/>
+      <element name="title" type="titleElemType" XSD="complexElements.xsd"/>
+      <element name="toEquip" type="toEquipElemType" XSD="complexElements.xsd"/>
+      <element name="tocEntry" type="tocEntryElemType" XSD="complexElements.xsd"/>
+      <element name="tocList" type="tocListElemType" XSD="complexElements.xsd"/>
+      <element name="tolerance" type="toleranceElemType" XSD="complexElements.xsd"/>
+      <element name="tool" type="toolElemType" XSD="complexElements.xsd"/>
+      <element name="toolAlts" type="toolAltsElemType" XSD="complexElements.xsd"/>
+      <element name="toolIdent" type="toolIdentElemType" XSD="complexElements.xsd"/>
+      <element name="toolRef" type="toolRefElemType" XSD="complexElements.xsd"/>
+      <element name="toolRefGroup" type="toolRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="toolRepository" type="toolRepositoryElemType" XSD="complexElements.xsd"/>
+      <element name="toolSpec" type="toolSpecElemType" XSD="complexElements.xsd"/>
+      <element name="toolsList" type="toolsListElemType" XSD="complexElements.xsd"/>
+      <element name="toolsListCode" type="toolsListCodeElemType" XSD="complexElements.xsd"/>
+      <element name="toolsListGroup" type="toolsListGroupElemType" XSD="complexElements.xsd"/>
+      <element name="toolsRefs" type="toolsRefsElemType" XSD="complexElements.xsd"/>
+      <element name="totalQuantity" type="totalQuantityElemType" XSD="complexElements.xsd"/>
+      <element name="trade" type="tradeElemType" XSD="complexElements.xsd"/>
+      <element name="trainingStep" type="trainingStepElemType" XSD="complexElements.xsd"/>
+      <element name="transport" type="transportElemType" XSD="complexElements.xsd"/>
+      <element name="transverseLink" type="transverseLinkElemType" XSD="complexElements.xsd"/>
+      <element name="trigger" type="triggerElemType" XSD="complexElements.xsd"/>
+      <element name="trueValue" type="emptyElemType" XSD="complexElements.xsd"/>
+      <element name="twist" type="twistElemType" XSD="complexElements.xsd"/>
+      <element name="twistGroup" type="twistGroupElemType" XSD="complexElements.xsd"/>
+      <element name="typeDesignation" type="typeDesignationElemType" XSD="complexElements.xsd"/>
+      <element name="unitOfIssue" type="unitOfIssueElemType" XSD="complexElements.xsd"/>
+      <element name="unitOfIssueQualificationSegment"
+               type="unitOfIssueQualificationSegmentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="unverified" type="unverifiedElemType" XSD="complexElements.xsd"/>
+      <element name="update" type="updateElemType" XSD="complexElements.xsd"/>
+      <element name="updateAddress" type="updateAddressElemType" XSD="complexElements.xsd"/>
+      <element name="updateCode" type="updateCodeElemType" XSD="complexElements.xsd"/>
+      <element name="updateIdent" type="updateIdentElemType" XSD="complexElements.xsd"/>
+      <element name="updateIdentAndStatusSection" type="updateIdentAndStatusSectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="updateStatus" type="updateStatusElemType" XSD="complexElements.xsd"/>
+      <element name="usableOnCodeAssy" type="usableOnCodeAssyElemType"
+               XSD="complexElements.xsd"/>
+      <element name="usableOnCodeEquip" type="usableOnCodeEquipElemType"
+               XSD="complexElements.xsd"/>
+      <element name="usage" type="usageElemType" XSD="complexElements.xsd"/>
+      <element name="userEntry" type="userEntryElemType" XSD="complexElements.xsd"/>
+      <element name="validate" type="validateElemType" XSD="complexElements.xsd"/>
+      <element name="variable" type="variableElemType" XSD="complexElements.xsd"/>
+      <element name="variableDeclarations" type="variableDeclarationsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="variablePostSet" type="variablePostSetElemType" XSD="complexElements.xsd"/>
+      <element name="variablePreSet" type="variablePreSetElemType" XSD="complexElements.xsd"/>
+      <element name="variableRef" type="variableRefElemType" XSD="complexElements.xsd"/>
+      <element name="verbatimText" type="verbatimTextElemType" XSD="complexElements.xsd"/>
+      <element name="viewLocation" type="viewLocationElemType" XSD="complexElements.xsd"/>
+      <element name="voltage" type="voltageElemType" XSD="complexElements.xsd"/>
+      <element name="wallThickness" type="wallThicknessElemType" XSD="complexElements.xsd"/>
+      <element name="warning" type="warningElemType" XSD="complexElements.xsd"/>
+      <element name="warningAndCautionPara" type="warningAndCautionParaElemType"
+               XSD="complexElements.xsd"/>
+      <element name="warningIdent" type="warningIdentElemType" XSD="complexElements.xsd"/>
+      <element name="warningMalfunction" type="assocWarningMalfunctionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="warningMalfunctionAlts" type="warningMalfunctionAltsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="warningRef" type="warningRefElemType" XSD="complexElements.xsd"/>
+      <element name="warningRepository" type="warningRepositoryElemType"
+               XSD="complexElements.xsd"/>
+      <element name="warningSpec" type="warningSpecElemType" XSD="complexElements.xsd"/>
+      <element name="warningsAndCautions" type="warningsAndCautionsElemType"
+               XSD="complexElements.xsd"/>
+      <element name="warningsAndCautionsRef" type="warningsAndCautionsRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wire" type="wireElemType" XSD="complexElements.xsd"/>
+      <element name="wireAlts" type="wireAltsElemType" XSD="complexElements.xsd"/>
+      <element name="wireCode" type="wireCodeElemType" XSD="complexElements.xsd"/>
+      <element name="wireConnection" type="wireConnectionElemType" XSD="complexElements.xsd"/>
+      <element name="wireConnectionCode" type="wireConnectionCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wireGauge" type="wireGaugeElemType" XSD="complexElements.xsd"/>
+      <element name="wireGroup" type="wireGroupElemType" XSD="complexElements.xsd"/>
+      <element name="wireIdent" type="wireIdentElemType" XSD="complexElements.xsd"/>
+      <element name="wireInfo" type="wireInfoElemType" XSD="complexElements.xsd"/>
+      <element name="wireInstallationCode" type="wireInstallationCodeElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wireMaterial" type="wireMaterialElemType" XSD="complexElements.xsd"/>
+      <element name="wireMaterialGroup" type="wireMaterialGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wiringData" type="wiringDataElemType" XSD="complexElements.xsd"/>
+      <element name="wiringFields" type="wiringFieldsElemType" XSD="complexElements.xsd"/>
+      <element name="wiringPossibleCause" type="wiringPossibleCauseElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wiringPossibleCauseFrom" type="wiringPossibleCauseFromElemType"
+               XSD="complexElements.xsd"/>
+      <element name="wiringPossibleCauseTo" type="wiringPossibleCauseToElemType"
+               XSD="complexElements.xsd"/>
+      <element name="workAreaLocationGroup" type="workAreaLocationGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="workLocation" type="workLocationElemType" XSD="complexElements.xsd"/>
+      <element name="yesAnswer" type="yesAnswerElemType" XSD="complexElements.xsd"/>
+      <element name="yesNoAnswer" type="yesNoAnswerElemType" XSD="complexElements.xsd"/>
+      <element name="zone" type="zoneElemType" XSD="complexElements.xsd"/>
+      <element name="zoneAlts" type="zoneAltsElemType" XSD="complexElements.xsd"/>
+      <element name="zoneGroup" type="zoneGroupElemType" XSD="complexElements.xsd"/>
+      <element name="zoneIdent" type="zoneIdentElemType" XSD="complexElements.xsd"/>
+      <element name="zoneRef" type="zoneRefElemType" XSD="complexElements.xsd"/>
+      <element name="zoneRefGroup" type="zoneRefGroupElemType" XSD="complexElements.xsd"/>
+      <element name="zoneRepository" type="zoneRepositoryElemType" XSD="complexElements.xsd"/>
+      <element name="zoneSide" type="zoneSideElemType" XSD="complexElements.xsd"/>
+      <element name="zoneSpec" type="zoneSpecElemType" XSD="complexElements.xsd"/>
+      <element name="imfIdentAndStatusSection" type="imfIdentAndStatusSectionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="imfAddress" type="imfAddressElemType" XSD="complexElements.xsd"/>
+      <element name="imfAddressItems" type="imfAddressItemsElemType" XSD="complexElements.xsd"/>
+      <element name="imfCode" type="imfCodeElemType" XSD="complexElements.xsd"/>
+      <element name="imfContent" type="imfContentElemType" XSD="complexElements.xsd"/>
+      <element name="imfIdent" type="imfIdentElemType" XSD="complexElements.xsd"/>
+      <element name="imfStatus" type="imfStatusElemType" XSD="complexElements.xsd"/>
+      <element name="legacyIdentGroup" type="legacyIdentGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="legacyIdent" type="legacyIdentElemType" XSD="complexElements.xsd"/>
+      <element name="icnKeywordGroup" type="icnKeywordGroupElemType" XSD="complexElements.xsd"/>
+      <element name="icnTitle" type="icnTitleElemType" XSD="complexElements.xsd"/>
+      <element name="icnVariation" type="icnVariationElemType" XSD="complexElements.xsd"/>
+      <element name="icnSupportingFiles" type="icnSupportingFilesElemType"
+               XSD="complexElements.xsd"/>
+      <element name="icnSourceFiles" type="icnSourceFilesElemType" XSD="complexElements.xsd"/>
+      <element name="icnResourceFiles" type="icnResourceFilesElemType"
+               XSD="complexElements.xsd"/>
+      <element name="icnSupportingFilesDescr" type="icnSupportingFilesDescrElemType"
+               XSD="complexElements.xsd"/>
+      <element name="icnContents" type="icnContentsElemType" XSD="complexElements.xsd"/>
+      <element name="icnObjectGroup" type="icnObjectGroupElemType" XSD="complexElements.xsd"/>
+      <element name="icnObject" type="icnObjectElemType" XSD="complexElements.xsd"/>
+      <element name="icnInfoItemGroup" type="icnInfoItemGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="icnInfoItem" type="icnInfoItemElemType" XSD="complexElements.xsd"/>
+      <element name="techName" type="techNameElemType" XSD="complexElements.xsd"/>
+      <element name="infoName" type="infoNameElemType" XSD="complexElements.xsd"/>
+      <element name="infoNameVariant" type="infoNameElemType" XSD="complexElements.xsd"/>
+      <element name="workArea" type="workAreaElemType" XSD="complexElements.xsd"/>
+      <element name="shortName" type="shortNameElemType" XSD="complexElements.xsd"/>
+      <element name="descr" type="descrElemType" XSD="complexElements.xsd"/>
+      <element name="brDoc" type="brDocElemType" XSD="complexElements.xsd"/>
+      <element name="brLevelledPara" type="brLevelledParaElemType" XSD="complexElements.xsd"/>
+      <element name="brPara" type="brParaElemType" XSD="complexElements.xsd"/>
+      <element name="brRelatedTo" type="brRelatedToElemType" XSD="complexElements.xsd"/>
+      <element name="brDecisionPointContent" type="brDecisionPointContentElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecision" type="brDecisionElemType" XSD="complexElements.xsd"/>
+      <element name="brDecisionText" type="brDecisionTextElemType" XSD="complexElements.xsd"/>
+      <element name="brDecisionPending" type="brDecisionPendingElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionExplanation" type="brDecisionExplanationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionPointText" type="brDecisionPointTextElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionPointExplanation" type="brDecisionPointExplanationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brAudit" type="brAuditElemType" XSD="complexElements.xsd"/>
+      <element name="brAction" type="brActionElemType" XSD="complexElements.xsd"/>
+      <element name="brCurrentStatus" type="brCurrentStatusElemType" XSD="complexElements.xsd"/>
+      <element name="brRequiredDate" type="brRequiredDateElemType" XSD="complexElements.xsd"/>
+      <element name="brStatusDate" type="brStatusDateElemType" XSD="complexElements.xsd"/>
+      <element name="s1000dSchemas" type="s1000dSchemasElemType" XSD="complexElements.xsd"/>
+      <element name="sourceDocRef" type="sourceDocRefElemType" XSD="complexElements.xsd"/>
+      <element name="brCategoryGroup" type="brCategoryGroupElemType" XSD="complexElements.xsd"/>
+      <element name="brCategory" type="brCategoryElemType" XSD="complexElements.xsd"/>
+      <element name="brCategoryDescription" type="brCategoryDescriptionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="configAttributes" type="configAttributesElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionPointValueGroup" type="brDecisionPointValueGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionPointValue" type="brDecisionPointValueElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionValueGroup" type="brDecisionValueGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="brDecisionValue" type="brDecisionValueElemType" XSD="complexElements.xsd"/>
+      <element name="brDecisionPointRef" type="brDecisionPointRefElemType"
+               XSD="complexElements.xsd"/>
+      <element name="example" type="exampleElemType" XSD="complexElements.xsd"/>
+      <element name="markupExample" type="markupExampleElemType" XSD="complexElements.xsd"/>
+      <element name="narrativeExample" type="narrativeExampleElemType"
+               XSD="complexElements.xsd"/>
+      <element name="simpleRefPara" type="simpleRefParaElemType" XSD="complexElements.xsd"/>
+      <element name="derivativeClassification" type="derivativeClassificationElemType"
+               XSD="complexElements.xsd"/>
+      <element name="classificationActionGroup" type="classificationActionGroupElemType"
+               XSD="complexElements.xsd"/>
+      <element name="classificationAction" type="classificationActionElemType"
+               XSD="complexElements.xsd"/>
+      <element name="valueAfterAction" type="valueAfterActionElemType"
+               XSD="complexElements.xsd"/>
+    
+      <element name="dmodule" type="dmoduleElemType" XSD="comrepSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="condcrossreftableSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="containerSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="crewSchema.xsd"/>
+    
+      <element name="ddn" type="ddnElemType" XSD="ddnSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="descriptSchema.xsd"/>
+      <element name="dml" type="dmlElemType" XSD="dmlSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="faultSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="frontmatterSchema.xsd"/>
+      <element name="icnMetadataFile" type="icnMetadataFileElemType"
+               XSD="icnmetadataSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="ipdSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="learningSchema.xsd"/>
+      <element name="pm" type="pmElemType" XSD="pmSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="prdcrossreftableSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="procedSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="processSchema.xsd"/>
+    
+      <element name="dmodule" type="dmoduleElemType" XSD="sbSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="schedulSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="scocontentSchema.xsd"/>
+      <element name="scormContentPackage" type="scormContentPackageElemType"
+               XSD="scormcontentpackageSchema.xsd"/>
+      <element name="SITA" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="accessDoorOrPanel" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="additionalModification" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="authorityInfo" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="authorityNotes" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="authorization" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="blockGroupingValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="building" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="businessUnitName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="circuitIdent" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="city" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="clippingPoint" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="coaxialCableFlag" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="commentTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="connectionListClass" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="contactCount" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="contactOrderValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="contactSize" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="country" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="department" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="derivativeSource" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="diagnosticsReason" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="dispatchFileName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="displayName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="division" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="electricalStateDescr" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="emcCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="enterpriseName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="enterpriseUnit" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="entityControlNumber" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="equipName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="excludedModification" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="faultContext" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="fieldName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="firstName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="fullNatoStockNumber" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="functionalItemCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="genericPartDataValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="groupCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="harnessName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="harnessVariantIdent" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="harnessVariantIssue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="helpInfo" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="icnKeyword" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="instructionIdent" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="integerValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="jobTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="lastName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="material" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="maxMountingPositions" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="middleName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="modificationTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="networkAnalysisCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="numberOfCores" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="orientation" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="outerJacketColor" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="paraBasic" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="pmEntryTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="pmTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="postOfficeBox" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="postalZipCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="potentialConnectionsOrder" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="province" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="quantityPerUnit" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="rack" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="realValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="restriction" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="returnedValueName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="returnedValuePosition" type="xs:positiveInteger" XSD="simpleElements.xsd"/>
+      <element name="room" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="scoEntryTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="scormContentPackageTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="screenCount" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="screenOrder" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="sectionIdent" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="sendName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="shortPmTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="shuntGroupingValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="signalInfo" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="snsCode" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="snsTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="specialConnection" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="specialTerminal" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="state" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="street" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="stringValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="subScript" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="subStringLength" type="xs:integer" XSD="simpleElements.xsd"/>
+      <element name="subStringPosition" type="xs:integer" XSD="simpleElements.xsd"/>
+      <element name="superScript" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="surfaceProtection" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="taskTitle" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="techPubBase" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="terminationModuleGroupingValue" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="testName" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="thermoCoupleMinus" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="thermoCouplePlus" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="triaxialCableFlag" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="wireColor" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="wireNumber" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="wireRoute" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="wireSeqNumber" type="xs:string" XSD="simpleElements.xsd"/>
+      <element name="wireType" type="xs:string" XSD="simpleElements.xsd"/>
+    
+      <element name="dataUpdateFile" type="dataUpdateFileElemType" XSD="updateSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="wrngdataSchema.xsd"/>
+      <element name="dmodule" type="dmoduleElemType" XSD="wrngfldsSchema.xsd"/>
+    
+    
+   </content>
+</dataDictionary>

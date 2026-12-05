@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<warningMalfunctionAlts>
+   <warningMalfunction id="warn1">
+      <fault faultCode="100FC01"/>
+   </warningMalfunction>
+   <warningMalfunction id="warn2">
+      <fault faultCode="100FC02"/>
+   </warningMalfunction>
+</warningMalfunctionAlts>

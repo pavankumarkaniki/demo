@@ -1,0 +1,2336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X2-iDoc — Introduction to Technical Documentation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @font-face {
+      font-family: "Avenir Next LT Pro";
+      src: local("Avenir Next LT Pro"), local("Avenir Next"), local("Avenir");
+      font-weight: 400 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-canvas: #FAF9F6;
+      --bg-surface: #FFFFFF;
+      --bg-tile: #F8FAFC;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+      --border-subtle: rgba(148, 163, 184, 0.35);
+      --brand-purple: #7C3AED;
+      --brand-purple-dark: #6D28D9;
+      --brand-soft: rgba(124, 58, 237, 0.08);
+      --grid-dot: rgba(148, 163, 184, 0.28);
+      --grid-line: rgba(203, 213, 225, 0.35);
+    }
+
+    html.dark {
+      --bg-canvas: #090A0F;
+      --bg-surface: #11131C;
+      --bg-tile: #161926;
+      --text-main: #F3F4F6;
+      --text-muted: #9CA3AF;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --brand-purple: #8B5CF6;
+      --brand-purple-dark: #7C3AED;
+      --brand-soft: rgba(139, 92, 246, 0.14);
+      --grid-dot: rgba(139, 92, 246, 0.14);
+      --grid-line: rgba(255, 255, 255, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Avenir Next LT Pro", "Avenir Next", "Avenir", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-canvas);
+      color: var(--text-main);
+      background-image:
+        radial-gradient(var(--grid-dot) 1.1px, transparent 1.1px),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 28px 28px, 140px 140px, 140px 140px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .surface-card-light {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.08);
+    }
+
+    .hero-glow-light {
+      background:
+        radial-gradient(circle at 88% 20%, rgba(168, 85, 247, 0.14), transparent 48%),
+        radial-gradient(circle at 15% 85%, rgba(124, 58, 237, 0.08), transparent 45%),
+        var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 12px 28px -14px rgba(15, 23, 42, 0.1);
+    }
+
+    .inner-tile {
+      background-color: var(--bg-tile);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-brand-primary {
+      background: linear-gradient(135deg, #8B5CF6 0%, #6D28D9 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -6px rgba(109, 40, 217, 0.5);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+
+    .btn-brand-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px -6px rgba(109, 40, 217, 0.58);
+    }
+
+    .btn-brand-primary:active {
+      transform: translateY(0);
+    }
+
+    .stage-transition {
+      animation: fadeSlideIn 0.25s ease-out;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes flowDash {
+      to {
+        stroke-dashoffset: -16;
+      }
+    }
+
+    .animate-flow {
+      stroke-dasharray: 5 3;
+      animation: flowDash 1.1s linear infinite;
+    }
+
+    .avatar-ring-glow {
+      box-shadow: 0 0 0 2.5px #8B5CF6, 0 0 14px rgba(139, 92, 246, 0.45);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- =====================================================================
+       EXACT BRAND HEADER (UNCHANGED LAYOUT & CONTROLS)
+  ====================================================================== -->
+  <header id="x2-brand-header" class="sticky top-0 z-40 w-full backdrop-blur-md border-b" style="background-color: color-mix(in srgb, var(--bg-surface) 90%, transparent); border-color: var(--border-subtle);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Left: Exact X2-iDoc aspirella Logo -->
+      <a href="#top" onclick="switchStage(1); switchSubtopic(1); return false;" class="flex items-center select-none shrink-0" aria-label="X2-iDoc Aspirella Home">
+        <svg viewBox="0 0 255 64" class="h-11 sm:h-12 w-auto" xmlns="http://www.w3.org/2000/svg">
+          <!-- Outer Orbital Ring & Dashed Arc -->
+          <path d="M58 14 A24 24 0 1 0 74 44" fill="none" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 14 A24 24 0 0 1 48 6" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="3.5 3" stroke-linecap="round"/>
+          <!-- Top Doc + Gear Icon -->
+          <g transform="translate(38, 4)" stroke="#6D28D9" stroke-width="1.3" fill="none">
+            <rect x="2" y="1" width="13" height="16" rx="1.8" fill="#F5F3FF"/>
+            <line x1="5" y1="5" x2="12" y2="5"/>
+            <line x1="5" y1="8" x2="12" y2="8"/>
+            <circle cx="8.5" cy="12.5" r="2.2"/>
+          </g>
+          <!-- Bold X2 Mark -->
+          <text x="6" y="42" font-size="31" font-weight="800" fill="#6D28D9" letter-spacing="-1.5">X2</text>
+          <!-- Bottom Mechanical Roller / Bearing Graphic -->
+          <g transform="translate(22, 41)" fill="#4B5563" stroke="#374151" stroke-width="0.9">
+            <rect x="0" y="5" width="38" height="4" rx="1.5"/>
+            <ellipse cx="12" cy="7" rx="5" ry="7" fill="#6B7280"/>
+            <ellipse cx="26" cy="7" rx="5" ry="7" fill="#6B7280"/>
+            <rect x="15" y="2" width="8" height="10" rx="1.5" fill="#9CA3AF"/>
+          </g>
+          <!-- -iDoc Wordmark -->
+          <text x="77" y="38" font-size="23" font-weight="700" fill="#7C3AED" letter-spacing="-0.5">-iDoc</text>
+          <line x1="81" y1="43" x2="188" y2="43" stroke="#7C3AED" stroke-width="1.4"/>
+          <circle cx="189" cy="43" r="2.8" fill="#7C3AED"/>
+          <!-- aspirella Script Sub-brand -->
+          <text x="104" y="57" font-size="13.5" font-style="italic" font-weight="600" fill="#6D28D9" letter-spacing="0.4">aspirella</text>
+        </svg>
+      </a>
+
+      <!-- Right: Theme Toggle, POINTS Pill, Stopwatch, Notifications (3), Avatar -->
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <!-- Dark/Light Theme Button -->
+        <button id="theme-toggle-btn" onclick="toggleTheme()" title="Toggle Light / Dark Theme" class="w-9 h-9 rounded-xl border flex items-center justify-center transition hover:border-purple-500" style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);">
+          <i id="theme-icon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+
+        <!-- POINTS Pill -->
+        <div class="h-9 px-3 sm:px-3.5 rounded-xl border flex items-center gap-1.5 select-none" style="background-color: #FEF9E7; border-color: #F5DF9E; color: #B45309;">
+          <i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-600 shrink-0"></i>
+          <span class="text-[11px] font-extrabold tracking-wide uppercase">POINTS</span>
+          <span id="header-points-value" class="text-xs sm:text-sm font-extrabold ml-0.5">0</span>
+        </div>
+
+        <!-- Pomodoro / Stopwatch Button -->
+        <div class="relative">
+          <button onclick="toggleHeaderPopover('pomodoro')" title="Focus Timer" class="w-9 h-9 rounded-xl border flex items-center justify-center transition hover:border-purple-500 text-purple-600" style="background-color: var(--bg-surface); border-color: var(--border-subtle);">
+            <i data-lucide="timer" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Pomodoro Popover -->
+          <div id="popover-pomodoro" class="hidden absolute right-0 mt-2 w-80 sm:w-88 rounded-2xl border p-5 shadow-2xl z-50" style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);">
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-purple-500/12 text-purple-600 flex items-center justify-center">
+                  <i data-lucide="timer" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-extrabold leading-tight">Pomodoro Technique</h4>
+                  <p class="text-[11px] opacity-65">Stay focused. Achieve more.</p>
+                </div>
+              </div>
+              <button onclick="closeHeaderPopovers()" class="p-1 rounded-lg opacity-60 hover:opacity-100">
+                <i data-lucide="x" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl inner-tile border mb-4 text-[11px] font-bold">
+              <button id="pomo-tab-focus" onclick="setPomodoroMode('focus')" class="py-1.5 px-2 rounded-lg bg-purple-600 text-white flex items-center justify-center gap-1">
+                <span>Focus</span>
+              </button>
+              <button id="pomo-tab-short" onclick="setPomodoroMode('short')" class="py-1.5 px-2 rounded-lg opacity-75 hover:opacity-100">
+                <span>Short Break</span>
+              </button>
+              <button id="pomo-tab-long" onclick="setPomodoroMode('long')" class="py-1.5 px-2 rounded-lg opacity-75 hover:opacity-100">
+                <span>Long Break</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 text-center mb-4">
+              <div>
+                <label class="text-[10px] font-bold opacity-65 block mb-1">Focus</label>
+                <input id="pomo-input-focus" type="number" min="1" max="90" value="25" onchange="updatePomodoroDurations()" class="w-full py-1.5 rounded-lg border text-center text-xs font-extrabold inner-tile" />
+                <span class="text-[10px] opacity-55">min</span>
+              </div>
+              <div>
+                <label class="text-[10px] font-bold opacity-65 block mb-1">Short Break</label>
+                <input id="pomo-input-short" type="number" min="1" max="30" value="5" onchange="updatePomodoroDurations()" class="w-full py-1.5 rounded-lg border text-center text-xs font-extrabold inner-tile" />
+                <span class="text-[10px] opacity-55">min</span>
+              </div>
+              <div>
+                <label class="text-[10px] font-bold opacity-65 block mb-1">Long Break</label>
+                <input id="pomo-input-long" type="number" min="5" max="60" value="15" onchange="updatePomodoroDurations()" class="w-full py-1.5 rounded-lg border text-center text-xs font-extrabold inner-tile" />
+                <span class="text-[10px] opacity-55">min</span>
+              </div>
+            </div>
+
+            <div class="w-36 h-36 rounded-full border-4 border-purple-500/20 mx-auto flex flex-col items-center justify-center mb-4">
+              <span id="pomo-mode-label" class="text-[10px] font-extrabold uppercase tracking-wider text-purple-600">FOCUS</span>
+              <span id="pomo-clock-display" class="text-2xl font-extrabold font-mono mt-0.5">25:00</span>
+              <span class="text-[9px] uppercase tracking-wider opacity-60 mt-1">READY WHEN YOU ARE</span>
+            </div>
+
+            <div class="flex items-center gap-2 mb-4">
+              <button id="pomo-start-btn" onclick="togglePomodoroTimer()" class="flex-1 btn-brand-primary py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i>
+                <span id="pomo-start-label">Start Focus</span>
+              </button>
+              <button onclick="resetPomodoroTimer()" title="Reset Timer" class="w-10 h-10 rounded-xl border inner-tile flex items-center justify-center hover:border-purple-500">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="pt-3 border-t" style="border-color: var(--border-subtle);">
+              <div class="flex items-center justify-between text-[11px] font-bold mb-2">
+                <span class="flex items-center gap-1.5"><i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-500"></i> Completed Focus Sessions</span>
+                <span id="pomo-sessions-count" class="text-purple-600 font-extrabold">0</span>
+              </div>
+              <div class="grid grid-cols-4 gap-1.5" id="pomo-session-bars">
+                <div class="h-1.5 rounded-full bg-purple-500/15"></div>
+                <div class="h-1.5 rounded-full bg-purple-500/15"></div>
+                <div class="h-1.5 rounded-full bg-purple-500/15"></div>
+                <div class="h-1.5 rounded-full bg-purple-500/15"></div>
+              </div>
+              <p class="text-[10px] opacity-60 mt-2">Complete 4 focus sessions to reach your next milestone.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Notifications Bell with Badge 3 -->
+        <div class="relative">
+          <button onclick="toggleHeaderPopover('notifications')" title="Notifications" class="w-9 h-9 rounded-xl border flex items-center justify-center transition hover:border-purple-500 relative" style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);">
+            <i data-lucide="bell" class="w-4 h-4"></i>
+            <span id="notif-badge" class=" -top-1.5 -right-1.5 absolute min-w-[18px] h-[18px] px-1 rounded-full bg-fuchsia-600 text-white text-[10px] font-extrabold flex items-center justify-center shadow">3</span>
+          </button>
+
+          <!-- Notifications Popover -->
+          <div id="popover-notifications" class="hidden absolute right-0 mt-2 w-80 sm:w-96 rounded-2xl border p-4 shadow-2xl z-50" style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b" style="border-color: var(--border-subtle);">
+              <div>
+                <h4 class="text-sm font-extrabold">Notifications</h4>
+                <p id="notif-unread-subtitle" class="text-[11px] opacity-65">You have 3 unread updates</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="markAllNotificationsRead()" class="text-[11px] font-bold text-purple-600 hover:underline">Mark all as read</button>
+                <button onclick="closeHeaderPopovers()" class="p-1 rounded-lg opacity-60 hover:opacity-100">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+            <div class="space-y-2.5 text-xs" id="notif-items-container">
+              <div class="p-3 rounded-xl bg-purple-500/10 border border-purple-500/20">
+                <p class="font-extrabold">New Chapter Unlocked!</p>
+                <p class="opacity-75 mt-0.5">Introduction to Technical Documentation is now active.</p>
+                <span class="text-[10px] opacity-60 block mt-1">5 min ago</span>
+              </div>
+              <div class="p-3 rounded-xl inner-tile border">
+                <p class="font-extrabold">Interactive Labs Ready</p>
+                <p class="opacity-75 mt-0.5">Explore Lifecycle Routing and Schematic Callouts in Stage 3.</p>
+                <span class="text-[10px] opacity-60 block mt-1">30 min ago</span>
+              </div>
+              <div class="p-3 rounded-xl inner-tile border">
+                <p class="font-extrabold">3-Minute Knowledge Check</p>
+                <p class="opacity-75 mt-0.5">Auto-advance quiz ready in Stage 4.</p>
+                <span class="text-[10px] opacity-60 block mt-1">2 hours ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Avatar with Glowing Purple Ring -->
+        <button onclick="showToast('Demo Student • X2-iDoc Module 1 Active')" title="Student Profile" class="w-9 h-9 rounded-full overflow-hidden avatar-ring-glow shrink-0 bg-gradient-to-br from-purple-600 to-indigo-700 flex items-center justify-center text-white font-extrabold text-xs">
+          <svg viewBox="0 0 40 40" class="w-full h-full">
+            <rect width="40" height="40" fill="#4C1D95"/>
+            <circle cx="20" cy="15" r="7" fill="#FDE68A"/>
+            <path d="M9 35 C10 26, 30 26, 31 35 Z" fill="#7C3AED"/>
+            <path d="M13 13 C14 7, 26 7, 27 13 C24 10, 16 10, 13 13 Z" fill="#1F2937"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Toast Feedback Banner -->
+  <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden max-w-sm px-4 py-3 rounded-2xl border shadow-xl text-xs font-bold flex items-center gap-2.5 transition-all" style="background-color: var(--bg-surface); border-color: rgba(124, 58, 237, 0.4); color: var(--text-main);">
+    <i data-lucide="sparkles" class="w-4 h-4 text-purple-600 shrink-0"></i>
+    <span id="toast-message">Updated</span>
+  </div>
+
+  <!-- =====================================================================
+       MAIN CONTENT SHELL
+  ====================================================================== -->
+  <main id="top" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- Module Hero Banner -->
+    <section class="hero-glow-light rounded-3xl p-6 sm:p-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2.5 max-w-3xl">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-purple-500/12 text-purple-600 border border-purple-500/25">
+              MOD-01 • FOUNDATION MODULE
+            </span>
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold inner-tile border opacity-80">
+              40 MIN • INTERACTIVE WORKSPACE
+            </span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+            Introduction to Technical Documentation
+          </h1>
+          <p class="text-xs sm:text-sm opacity-75 leading-relaxed">
+            Learn how engineering data becomes clear, safe, and structured information across global industries—through interactive content, related tools, hands-on activities, and a timed knowledge quiz.
+          </p>
+        </div>
+
+        <!-- Stage Completion Progress Card -->
+        <div class="inner-tile rounded-2xl border p-4 sm:p-5 lg:w-72 shrink-0">
+          <div class="flex items-center justify-between text-xs font-extrabold mb-2">
+            <span class="opacity-70 uppercase tracking-wider text-[10px]">Core Stages Completed</span>
+            <span id="stage-progress-fraction" class="text-purple-600">0 / 4</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-purple-500/15 overflow-hidden mb-2.5">
+            <div id="stage-progress-bar" class="h-full rounded-full bg-gradient-to-r from-purple-600 to-violet-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <p id="stage-progress-caption" class="text-[11px] opacity-70">
+            Start with Stage 1: Content Showcase
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage Switcher Tabs (4 Active Stages + 2 Upcoming Placeholders) -->
+    <nav aria-label="Module Stages" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+      <button id="stage-tab-1" onclick="switchStage(1)" class="p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 border-purple-600 bg-purple-600 text-white shadow-md">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider">
+          <span>Stage 01</span>
+          <i id="stage-check-1" data-lucide="book-open" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">Content Showcase</p>
+          <p class="text-[10px] opacity-80 mt-0.5">Core topics & cases</p>
+        </div>
+      </button>
+
+      <button id="stage-tab-2" onclick="switchStage(2)" class="p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 surface-card-light hover:border-purple-500">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-purple-600">
+          <span>Stage 02</span>
+          <i id="stage-check-2" data-lucide="wrench" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">Tools</p>
+          <p class="text-[10px] opacity-65 mt-0.5">Content-related stack</p>
+        </div>
+      </button>
+
+      <button id="stage-tab-3" onclick="switchStage(3)" class="p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 surface-card-light hover:border-purple-500">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-purple-600">
+          <span>Stage 03</span>
+          <i id="stage-check-3" data-lucide="cpu" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">Activity</p>
+          <p class="text-[10px] opacity-65 mt-0.5">Interactive workbench</p>
+        </div>
+      </button>
+
+      <button id="stage-tab-4" onclick="switchStage(4)" class="p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 surface-card-light hover:border-purple-500">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-purple-600">
+          <span>Stage 04</span>
+          <i id="stage-check-4" data-lucide="brain-circuit" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">Quiz</p>
+          <p class="text-[10px] opacity-65 mt-0.5">3-min timed test</p>
+        </div>
+      </button>
+
+      <button id="stage-tab-5" onclick="switchStage(5)" class="p-3.5 rounded-2xl border border-dashed text-left transition flex flex-col justify-between gap-2 inner-tile opacity-80 hover:opacity-100">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider opacity-60">
+          <span>Stage 05</span>
+          <i data-lucide="scan" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">AR Approach</p>
+          <p class="text-[10px] opacity-60 mt-0.5">Upcoming slot</p>
+        </div>
+      </button>
+
+      <button id="stage-tab-6" onclick="switchStage(6)" class="p-3.5 rounded-2xl border border-dashed text-left transition flex flex-col justify-between gap-2 inner-tile opacity-80 hover:opacity-100">
+        <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider opacity-60">
+          <span>Stage 06</span>
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold leading-tight">Revision</p>
+          <p class="text-[10px] opacity-60 mt-0.5">Upcoming slot</p>
+        </div>
+      </button>
+    </nav>
+
+    <!-- ===================================================================
+         STAGE 1: CONTENT SHOWCASE
+    ==================================================================== -->
+    <div id="stage-panel-1" class="stage-panel stage-transition space-y-6">
+
+      <!-- TOPIC HUB OVERVIEW (5 Clickable Cards + Interactive Pipeline) -->
+      <div id="subtopic-1" class="subtopic-view space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-extrabold">Learning Objectives — Core Topics Overview</h2>
+              <p class="text-xs sm:text-sm opacity-75 mt-1">Select any of the 5 core topics below to explore its detailed breakdown and interactive visual.</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-xl bg-purple-500/10 text-purple-600 text-xs font-bold border border-purple-500/20 self-start">
+              5 Core Topics
+            </span>
+          </div>
+
+          <!-- Interactive Pipeline Diagram -->
+          <div class="rounded-2xl border inner-tile p-5 sm:p-6 mb-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider opacity-70">Engineering-to-User Information Pipeline</span>
+              <span class="text-[11px] text-purple-600 font-semibold">Click any node to inspect</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-11 gap-4 items-center">
+              <div class="lg:col-span-3 space-y-2.5">
+                <button onclick="inspectPipelineNode('cad')" class="w-full text-left p-3.5 rounded-xl border border-purple-500/30 bg-purple-500/[0.06] hover:border-purple-600 transition flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-purple-600 text-white flex items-center justify-center shrink-0">
+                    <i data-lucide="box" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold">3D CAD & STEP Files</p>
+                    <p class="text-[11px] opacity-65">Geometry & assemblies</p>
+                  </div>
+                </button>
+                <button onclick="inspectPipelineNode('bom')" class="w-full text-left p-3.5 rounded-xl border surface-card-light hover:border-purple-500 transition flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+                    <i data-lucide="list-tree" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold">Engineering BOM & Specs</p>
+                    <p class="text-[11px] opacity-65">Part numbers & tolerances</p>
+                  </div>
+                </button>
+              </div>
+
+              <div class="lg:col-span-1 flex justify-center">
+                <svg class="w-8 h-8 lg:w-full lg:h-8 rotate-90 lg:rotate-0" viewBox="0 0 60 24">
+                  <line x1="2" y1="12" x2="52" y2="12" stroke="#8b5cf6" stroke-width="2.5" class="animate-flow"/>
+                  <polygon points="50,7 58,12 50,17" fill="#8b5cf6"/>
+                </svg>
+              </div>
+
+              <div class="lg:col-span-3">
+                <button onclick="inspectPipelineNode('engine')" class="w-full p-5 rounded-2xl bg-gradient-to-br from-purple-600 to-violet-800 text-white shadow-lg text-center hover:scale-[1.02] transition">
+                  <div class="w-11 h-11 rounded-xl bg-white/15 mx-auto flex items-center justify-center mb-2.5">
+                    <i data-lucide="file-cog" class="w-6 h-6"></i>
+                  </div>
+                  <p class="text-xs font-extrabold uppercase tracking-wider text-purple-200">Conversion Layer</p>
+                  <p class="text-base font-extrabold mt-0.5">Tech Doc Engineer</p>
+                  <p class="text-[11px] text-purple-100 mt-1">Clarifies, structures & standardizes</p>
+                </button>
+              </div>
+
+              <div class="lg:col-span-1 flex justify-center">
+                <svg class="w-8 h-8 lg:w-full lg:h-8 rotate-90 lg:rotate-0" viewBox="0 0 60 24">
+                  <line x1="2" y1="12" x2="52" y2="12" stroke="#8b5cf6" stroke-width="2.5" class="animate-flow"/>
+                  <polygon points="50,7 58,12 50,17" fill="#8b5cf6"/>
+                </svg>
+              </div>
+
+              <div class="lg:col-span-3 space-y-2.5">
+                <button onclick="inspectPipelineNode('user')" class="w-full text-left p-3.5 rounded-xl border surface-card-light hover:border-purple-500 transition flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold">Safe Operation & Setup</p>
+                    <p class="text-[11px] opacity-65">Operators & end users</p>
+                  </div>
+                </button>
+                <button onclick="inspectPipelineNode('service')" class="w-full text-left p-3.5 rounded-xl border surface-card-light hover:border-purple-500 transition flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+                    <i data-lucide="wrench" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold">Maintenance & Spare Parts</p>
+                    <p class="text-[11px] opacity-65">Technicians & IPCs</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <div id="pipeline-inspector-box" class="mt-4 p-3.5 rounded-xl bg-purple-500/10 border border-purple-500/20 text-xs flex items-center gap-3">
+              <i data-lucide="info" class="w-4 h-4 text-purple-600 shrink-0"></i>
+              <p id="pipeline-inspector-text"><strong>3D CAD & STEP Files:</strong> Engineers design complex assemblies in SolidWorks, Creo, or CATIA. Technical illustrators extract simplified views from these models.</p>
+            </div>
+          </div>
+
+          <!-- 5 Clickable Topic Cards Grid -->
+          <div id="objectives-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TOPIC 01 DETAIL VIEW: WHAT IS TECHNICAL DOCUMENTATION? -->
+      <div id="subtopic-1-detail" class="subtopic-view hidden space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="mb-4">
+            <button onclick="switchSubtopic(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-purple-500/30 bg-purple-500/8 text-purple-600 text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>Back to All Topics</span>
+            </button>
+          </div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">Topic 01 • Core Concept</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-1">What is Technical Documentation?</h2>
+          <p class="text-xs sm:text-sm opacity-75 mt-1">
+            Technical Documentation is the process of creating clear, accurate, and structured information that explains how a product, system, or equipment should be installed, operated, maintained, repaired, or manufactured.
+          </p>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-purple-500/8 border-l-4 border-purple-600 my-6">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-purple-600 mb-1">Definition</p>
+            <p class="text-sm sm:text-base font-medium leading-relaxed">
+              Technical Documentation is the organized creation, management, and maintenance of technical information that enables users to safely and effectively use, maintain, troubleshoot, or manufacture a product.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="inner-tile p-4 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600 uppercase">Primary Goal</p>
+              <p class="text-xs sm:text-sm font-bold mt-1">Convert Complex Engineering Data</p>
+              <p class="text-xs opacity-75 mt-1 leading-relaxed">Translates CAD assemblies, engineering drawings, and technical specifications into clear information for the intended audience.</p>
+            </div>
+            <div class="inner-tile p-4 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600 uppercase">Lifecycle Coverage</p>
+              <p class="text-xs sm:text-sm font-bold mt-1">Install, Operate, Maintain & Repair</p>
+              <p class="text-xs opacity-75 mt-1 leading-relaxed">Guides manufacturing teams, end users, and service engineers from initial setup through routine maintenance and troubleshooting.</p>
+            </div>
+            <div class="inner-tile p-4 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600 uppercase">Engineering Bridge</p>
+              <p class="text-xs sm:text-sm font-bold mt-1">Precision + Usability</p>
+              <p class="text-xs opacity-75 mt-1 leading-relaxed">Ensures technical accuracy while keeping instructions structured, readable, and safe in everyday field use.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOPIC 02 DETAIL VIEW: TRACTOR CASE STUDY -->
+      <div id="subtopic-2" class="subtopic-view hidden space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="mb-4">
+            <button onclick="switchSubtopic(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-purple-500/30 bg-purple-500/8 text-purple-600 text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>Back to All Topics</span>
+            </button>
+          </div>
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">Topic 02 • Case Study</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Why is Technical Documentation Important?</h2>
+              <p class="text-xs sm:text-sm opacity-75 mt-1">Compare operating a new tractor without an operator's manual versus with complete technical documentation.</p>
+            </div>
+
+            <div class="inline-flex p-1 rounded-xl inner-tile border self-start">
+              <button id="tractor-btn-without" onclick="setTractorMode(false)" class="px-4 py-2 rounded-lg text-xs font-extrabold bg-purple-600 text-white transition">
+                Without Manual
+              </button>
+              <button id="tractor-btn-with" onclick="setTractorMode(true)" class="px-4 py-2 rounded-lg text-xs font-extrabold opacity-75 hover:opacity-100 transition">
+                With Documentation
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div id="tractor-schematic-card" class="lg:col-span-6 rounded-2xl border border-purple-500/25 bg-purple-500/[0.03] p-5 transition-all">
+              <div class="flex items-center justify-between mb-2">
+                <span id="tractor-status-pill" class="px-2.5 py-1 rounded-md text-[11px] font-extrabold uppercase bg-purple-500/12 text-purple-600">
+                  WITHOUT MANUAL • OPERATIONAL RISK
+                </span>
+                <span class="text-[11px] font-mono opacity-60">FIG 1.2 — AGRI-TRAC X2</span>
+              </div>
+
+              <svg viewBox="0 0 420 230" class="w-full h-auto my-2">
+                <line x1="20" y1="200" x2="400" y2="200" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 4"/>
+                <path d="M135 55 L210 55 L222 115 L130 115 Z" fill="#8B5CF6" fill-opacity="0.16" stroke="#7C3AED" stroke-width="2.2"/>
+                <rect x="145" y="65" width="55" height="42" rx="4" fill="#64748B" fill-opacity="0.14" stroke="#64748B" stroke-width="1.5"/>
+                <path d="M222 88 L325 96 L332 145 L222 145 Z" fill="#8B5CF6" fill-opacity="0.22" stroke="#7C3AED" stroke-width="2.2"/>
+                <rect x="295" y="48" width="9" height="44" rx="3" fill="#475569"/>
+                <path d="M295 48 L308 40" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+                <rect x="115" y="135" width="225" height="22" rx="5" fill="#334155"/>
+                <circle cx="155" cy="160" r="40" fill="#1E293B" stroke="#475569" stroke-width="4"/>
+                <circle cx="155" cy="160" r="18" fill="#7C3AED"/>
+                <circle cx="155" cy="160" r="6" fill="#F8FAFC"/>
+                <circle cx="310" cy="174" r="26" fill="#1E293B" stroke="#475569" stroke-width="3.5"/>
+                <circle cx="310" cy="174" r="11" fill="#7C3AED"/>
+                <circle cx="310" cy="174" r="4" fill="#F8FAFC"/>
+
+                <g id="tractor-callouts">
+                  <line x1="172" y1="88" x2="95" y2="55" stroke="#7C3AED" stroke-width="1.8"/>
+                  <circle id="tc-1" cx="85" cy="52" r="13" fill="#6D28D9"/>
+                  <text x="85" y="56" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">1</text>
+
+                  <line x1="275" y1="115" x2="355" y2="62" stroke="#7C3AED" stroke-width="1.8"/>
+                  <circle id="tc-2" cx="365" cy="56" r="13" fill="#6D28D9"/>
+                  <text x="365" y="60" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">2</text>
+
+                  <line x1="210" y1="102" x2="88" y2="112" stroke="#7C3AED" stroke-width="1.8"/>
+                  <circle id="tc-3" cx="76" cy="112" r="13" fill="#6D28D9"/>
+                  <text x="76" y="116" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">3</text>
+
+                  <line x1="310" y1="160" x2="375" y2="132" stroke="#7C3AED" stroke-width="1.8"/>
+                  <circle id="tc-4" cx="385" cy="126" r="13" fill="#6D28D9"/>
+                  <text x="385" y="130" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">4</text>
+                </g>
+              </svg>
+
+              <div id="tractor-consequences-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-3">
+              <h3 class="text-sm font-extrabold uppercase tracking-wider text-purple-600">8 Core Reasons Technical Documentation Is Essential</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="shield" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Ensures safe product usage</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="trending-down" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Reduces service & repair costs</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="factory" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Supports manufacturing processes</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="search-check" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Helps technicians troubleshoot</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="headphones" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Reduces customer support calls</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="scale" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Meets legal & regulatory rules</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="smile" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Improves customer satisfaction</span>
+                </div>
+                <div class="inner-tile p-3.5 rounded-xl border flex items-center gap-2.5">
+                  <i data-lucide="database" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span class="text-xs font-bold">Preserves company knowledge</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOPIC 03 DETAIL VIEW: 10 ENGINEERING INDUSTRIES -->
+      <div id="subtopic-3" class="subtopic-view hidden space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="mb-4">
+            <button onclick="switchSubtopic(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-purple-500/30 bg-purple-500/8 text-purple-600 text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>Back to All Topics</span>
+            </button>
+          </div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">Topic 03 • Industry Applications</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Where is Technical Documentation Used?</h2>
+          <p class="text-xs sm:text-sm opacity-75 mt-1 mb-5">Select any of the 10 engineering industries to inspect product examples and key documentation deliverables.</p>
+
+          <div id="industries-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 mb-5">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="industry-detail-panel" class="p-5 rounded-2xl bg-purple-500/[0.06] border border-purple-500/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TOPIC 04 DETAIL VIEW: 7 TYPES OF TECHNICAL DOCUMENTATION -->
+      <div id="subtopic-4" class="subtopic-view hidden space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="mb-4">
+            <button onclick="switchSubtopic(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-purple-500/30 bg-purple-500/8 text-purple-600 text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>Back to All Topics</span>
+            </button>
+          </div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">Topic 04 • Deliverable Taxonomy</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-1">7 Core Types of Technical Documentation</h2>
+          <p class="text-xs sm:text-sm opacity-75 mt-1 mb-5">Select a document category to view its audience, purpose, and real-world examples.</p>
+
+          <div id="doc-types-tabs" class="flex flex-wrap gap-2 mb-5">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="doc-type-detail-card" class="inner-tile rounded-2xl border p-5 sm:p-6">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TOPIC 05 DETAIL VIEW: CAREER PATHWAYS -->
+      <div id="subtopic-5" class="subtopic-view hidden space-y-6">
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <div class="mb-4">
+            <button onclick="switchSubtopic(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-purple-500/30 bg-purple-500/8 text-purple-600 text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>Back to All Topics</span>
+            </button>
+          </div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">Topic 05 • Career Growth</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Career Benefits for Technical Illustrators & Writers</h2>
+          <p class="text-xs sm:text-sm opacity-75 mt-1 mb-6">Explore progression ladders, core skills, and shared global career advantages.</p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+            <div class="inner-tile rounded-2xl border p-5">
+              <h3 class="text-base font-extrabold text-purple-600 mb-2">Technical Illustrator Track</h3>
+              <p class="text-xs opacity-75 mb-4">Converts 3D CAD, STEP files, SolidWorks, Creo, CATIA, and Siemens NX assemblies into exploded views, callouts, and clear visuals.</p>
+              <div class="space-y-2 text-xs font-bold">
+                <div class="p-2.5 rounded-xl surface-card-light">1. Junior Technical Illustrator</div>
+                <div class="p-2.5 rounded-xl surface-card-light">2. Technical Illustrator</div>
+                <div class="p-2.5 rounded-xl surface-card-light">3. Senior Technical Illustrator</div>
+                <div class="p-2.5 rounded-xl surface-card-light">4. Illustration Lead</div>
+                <div class="p-2.5 rounded-xl surface-card-light">5. Technical Documentation Specialist / Manager</div>
+              </div>
+            </div>
+
+            <div class="inner-tile rounded-2xl border p-5">
+              <h3 class="text-base font-extrabold text-purple-600 mb-2">Technical Writer Track</h3>
+              <p class="text-xs opacity-75 mb-4">Transforms engineering specifications and procedures into structured manuals, STE instructions, HTML5/interactive guides, and AR/AI-assisted content.</p>
+              <div class="space-y-2 text-xs font-bold">
+                <div class="p-2.5 rounded-xl surface-card-light">1. Technical Writer</div>
+                <div class="p-2.5 rounded-xl surface-card-light">2. Senior Technical Writer</div>
+                <div class="p-2.5 rounded-xl surface-card-light">3. Documentation Specialist / Content Strategist</div>
+                <div class="p-2.5 rounded-xl surface-card-light">4. Information Architect / Quality Reviewer</div>
+                <div class="p-2.5 rounded-xl surface-card-light">5. Documentation Manager / Project Manager</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="inner-tile p-3.5 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600">Job Security</p>
+              <p class="text-[11px] opacity-75 mt-1">Essential across product lifecycles & regulations.</p>
+            </div>
+            <div class="inner-tile p-3.5 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600">Global Reach</p>
+              <p class="text-[11px] opacity-75 mt-1">Collaborate with international engineering teams.</p>
+            </div>
+            <div class="inner-tile p-3.5 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600">Multi-Industry</p>
+              <p class="text-[11px] opacity-75 mt-1">Automotive, aerospace, energy, medical & more.</p>
+            </div>
+            <div class="inner-tile p-3.5 rounded-xl border">
+              <p class="text-xs font-extrabold text-purple-600">Modern Tech</p>
+              <p class="text-[11px] opacity-75 mt-1">CAD, PLM, HTML5, AR/VR & AI workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 1 Bottom Action Bar -->
+      <div class="surface-card-light rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+            <i data-lucide="award" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold">Completed Stage 1 Content Showcase?</p>
+            <p class="text-xs opacity-70">Earn +100 Points and move to Stage 2: Tools.</p>
+          </div>
+        </div>
+        <button id="complete-stage-1-btn" onclick="completeStage(1, 100, 2)" class="btn-brand-primary w-full sm:w-auto px-6 py-3 rounded-xl text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2">
+          <span>Complete Stage 1 (+100 PTS) & Next</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         STAGE 2: TOOLS (CONTENT-RELATED)
+    ==================================================================== -->
+    <div id="stage-panel-2" class="stage-panel hidden stage-transition space-y-6">
+      <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-purple-600">STAGE 02 • CONTENT-RELATED TOOLSET</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Technical Documentation Software & Formats</h2>
+            <p class="text-xs sm:text-sm opacity-75 mt-1">Filter tools by role to see how illustrators, writers, and digital publishers turn CAD and specs into manuals.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5" id="tool-filter-bar">
+            <button onclick="filterTools('all')" data-filter="all" class="tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-purple-600 text-white transition">All Tools</button>
+            <button onclick="filterTools('illustration')" data-filter="illustration" class="tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold inner-tile border hover:border-purple-500 transition">Illustration & 3D</button>
+            <button onclick="filterTools('cad')" data-filter="cad" class="tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold inner-tile border hover:border-purple-500 transition">CAD & Graphics</button>
+            <button onclick="filterTools('authoring')" data-filter="authoring" class="tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold inner-tile border hover:border-purple-500 transition">Authoring & Digital</button>
+          </div>
+        </div>
+
+        <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="surface-card-light rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+            <i data-lucide="wrench" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold">Ready for hands-on practice?</p>
+            <p class="text-xs opacity-70">Earn +100 Points and proceed to Stage 3: Activity.</p>
+          </div>
+        </div>
+        <button id="complete-stage-2-btn" onclick="completeStage(2, 100, 3)" class="btn-brand-primary w-full sm:w-auto px-6 py-3 rounded-xl text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2">
+          <span>Complete Stage 2 (+100 PTS) & Next</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         STAGE 3: ACTIVITY WORKBENCH
+    ==================================================================== -->
+    <div id="stage-panel-3" class="stage-panel hidden stage-transition space-y-6">
+
+      <!-- Activity 3.1: Lifecycle Deliverable Routing -->
+      <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-5 pb-4 border-b" style="border-color: var(--border-subtle);">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-600">Activity 01 • Lifecycle Deliverable Routing</span>
+            <h2 class="text-xl font-extrabold mt-0.5">Match Lifecycle Phases to Technical Documentation</h2>
+            <p class="text-xs sm:text-sm opacity-75 mt-0.5">Select a lifecycle phase and verify the 3 matching technical documentation deliverables.</p>
+          </div>
+          <div class="px-3.5 py-2 rounded-xl border border-purple-500/25 bg-purple-500/[0.06] text-xs font-extrabold text-purple-600 self-start">
+            Phases Verified: <span id="workbench-cleared-count">0</span> / 5
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 mb-6" id="workbench-stations-bar">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="workbench-active-bay" class="inner-tile rounded-2xl border p-5 sm:p-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Activity 3.2: Schematic Callout Inspection -->
+      <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b" style="border-color: var(--border-subtle);">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-600">Activity 02 • Schematic Callout & Manual Mapping</span>
+            <h2 class="text-xl font-extrabold mt-0.5">Tractor Callout Inspection (H1–H4)</h2>
+            <p class="text-xs sm:text-sm opacity-75 mt-0.5">Click a callout marker on the schematic and pair each operational need with the right document.</p>
+          </div>
+          <div class="px-3.5 py-2 rounded-xl border border-purple-500/25 bg-purple-500/[0.06] text-xs font-extrabold text-purple-600 self-start">
+            Callouts Mapped: <span id="audit-cleared-count">0</span> / 4
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-6 inner-tile rounded-2xl border p-4">
+            <div class="flex items-center justify-between text-[11px] font-mono opacity-65 mb-2 px-1">
+              <span>DWG-REF: TRACTOR-GEN-01</span>
+              <span>SCALE 1:10 • SCHEMATIC</span>
+            </div>
+            <svg viewBox="0 0 420 220" class="w-full h-auto">
+              <line x1="16" y1="194" x2="404" y2="194" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+              <path d="M135 52 L210 52 L222 112 L130 112 Z" fill="#8B5CF6" fill-opacity="0.12" stroke="#7C3AED" stroke-width="2"/>
+              <rect x="145" y="62" width="55" height="40" rx="3" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <path d="M222 85 L325 93 L332 142 L222 142 Z" fill="#8B5CF6" fill-opacity="0.18" stroke="#7C3AED" stroke-width="2"/>
+              <rect x="295" y="45" width="9" height="44" rx="2" fill="#475569"/>
+              <path d="M295 45 L308 37" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+              <rect x="115" y="132" width="225" height="20" rx="4" fill="#334155"/>
+              <circle cx="155" cy="157" r="37" fill="#1E293B" stroke="#475569" stroke-width="3.5"/>
+              <circle cx="155" cy="157" r="15" fill="#7C3AED"/>
+              <circle cx="155" cy="157" r="5" fill="#F8FAFC"/>
+              <circle cx="310" cy="171" r="23" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+              <circle cx="310" cy="171" r="9" fill="#7C3AED"/>
+              <circle cx="310" cy="171" r="3.5" fill="#F8FAFC"/>
+
+              <g class="cursor-pointer" onclick="selectAuditHotspot(0)">
+                <line x1="172" y1="84" x2="88" y2="48" stroke="#7C3AED" stroke-width="1.5"/>
+                <circle id="audit-pin-0" cx="76" cy="45" r="14" fill="#7C3AED"/>
+                <text x="76" y="49.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">H1</text>
+              </g>
+              <g class="cursor-pointer" onclick="selectAuditHotspot(1)">
+                <line x1="275" y1="112" x2="355" y2="55" stroke="#7C3AED" stroke-width="1.5"/>
+                <circle id="audit-pin-1" cx="367" cy="48" r="14" fill="#64748B"/>
+                <text x="367" y="52.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">H2</text>
+              </g>
+              <g class="cursor-pointer" onclick="selectAuditHotspot(2)">
+                <line x1="215" y1="128" x2="82" y2="112" stroke="#7C3AED" stroke-width="1.5"/>
+                <circle id="audit-pin-2" cx="70" cy="112" r="14" fill="#64748B"/>
+                <text x="70" y="116.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">H3</text>
+              </g>
+              <g class="cursor-pointer" onclick="selectAuditHotspot(3)">
+                <line x1="310" y1="158" x2="372" y2="128" stroke="#7C3AED" stroke-width="1.5"/>
+                <circle id="audit-pin-3" cx="384" cy="122" r="14" fill="#64748B"/>
+                <text x="384" y="126.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">H4</text>
+              </g>
+            </svg>
+            <p class="text-[11px] text-center opacity-65 mt-1">Click callout markers <strong>H1–H4</strong> to inspect & map documentation</p>
+          </div>
+
+          <div id="audit-inspector-panel" class="lg:col-span-6 inner-tile rounded-2xl border p-5 sm:p-6">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="surface-card-light rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/12 text-purple-600 flex items-center justify-center shrink-0">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold">Finished the Stage 3 activities?</p>
+            <p class="text-xs opacity-70">Earn +100 Points and proceed to Stage 4: Quiz.</p>
+          </div>
+        </div>
+        <button id="complete-stage-3-btn" onclick="completeStage(3, 100, 4)" class="btn-brand-primary w-full sm:w-auto px-6 py-3 rounded-xl text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2">
+          <span>Complete Stage 3 (+100 PTS) & Next</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         STAGE 4: QUIZ ("TEST KNOWLEDGE" + PROGRESS BAR + POLISHED ENDING)
+    ==================================================================== -->
+    <div id="stage-panel-4" class="stage-panel hidden stage-transition space-y-6">
+
+      <!-- 1. Start Card -->
+      <div id="quiz-start-card" class="hero-glow-light rounded-3xl p-7 sm:p-10 text-center max-w-3xl mx-auto">
+        <div class="w-16 h-16 rounded-2xl bg-purple-600 text-white mx-auto flex items-center justify-center shadow-lg shadow-purple-500/25 mb-5">
+          <i data-lucide="brain-circuit" class="w-8 h-8"></i>
+        </div>
+        <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-purple-500/12 text-purple-600 border border-purple-500/25">
+          STAGE 04 • KNOWLEDGE CHECK
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mt-3 tracking-tight">
+          Ready to Test Your Knowledge?
+        </h2>
+        <p class="text-xs sm:text-sm opacity-75 max-w-xl mx-auto mt-2 leading-relaxed">
+          Evaluate your understanding of technical documentation fundamentals, the tractor case study, engineering industries, document types, and career paths.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl mx-auto my-6 text-left">
+          <div class="inner-tile p-3.5 rounded-2xl border flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-purple-600/12 text-purple-600 flex items-center justify-center shrink-0">
+              <i data-lucide="clock" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold">03:00 Timer</p>
+              <p class="text-[11px] opacity-65">3-minute countdown</p>
+            </div>
+          </div>
+          <div class="inner-tile p-3.5 rounded-2xl border flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-purple-600/12 text-purple-600 flex items-center justify-center shrink-0">
+              <i data-lucide="zap" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold">Auto-Advance</p>
+              <p class="text-[11px] opacity-65">Instant next on click</p>
+            </div>
+          </div>
+          <div class="inner-tile p-3.5 rounded-2xl border flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-purple-600/12 text-purple-600 flex items-center justify-center shrink-0">
+              <i data-lucide="trophy" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold">+250 Max PTS</p>
+              <p class="text-[11px] opacity-65">10 questions</p>
+            </div>
+          </div>
+        </div>
+
+        <button onclick="startKnowledgeTest()" class="btn-brand-primary px-8 py-4 rounded-2xl text-sm sm:text-base font-extrabold inline-flex items-center gap-2.5 shadow-xl">
+          <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+          <span>Test Knowledge</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- 2. Active Timed Quiz Container -->
+      <div id="quiz-active-container" class="hidden surface-card-light rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-5 border-b" style="border-color: var(--border-subtle);">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-600">Timed Assessment • Auto-Advance Active</span>
+            <h2 id="quiz-q-step-heading" class="text-lg sm:text-xl font-extrabold mt-0.5">Question 1 of 10</h2>
+          </div>
+
+          <div id="quiz-timer-pill" class="px-4 py-2 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-600 flex items-center gap-2 self-start sm:self-center transition-colors">
+            <i data-lucide="timer" class="w-4 h-4"></i>
+            <span class="text-[11px] font-bold uppercase tracking-wider">Time Left:</span>
+            <span id="quiz-countdown-clock" class="text-base font-extrabold font-mono">03:00</span>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="mb-6">
+          <div class="flex items-center justify-between text-xs font-bold mb-2">
+            <span id="quiz-progress-label" class="text-purple-600">Progress: 0%</span>
+            <span id="quiz-answered-counter" class="opacity-70">0 / 10 Answered</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-purple-500/15 overflow-hidden">
+            <div id="quiz-progress-bar" class="h-full rounded-full bg-gradient-to-r from-purple-600 to-violet-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div id="quiz-question-box" class="min-h-[240px]">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-5 mt-6 border-t" style="border-color: var(--border-subtle);">
+          <button id="quiz-prev-btn" onclick="prevQuizQuestion()" class="px-3.5 py-2 rounded-xl border text-xs font-bold hover:border-purple-500 transition flex items-center gap-1.5 disabled:opacity-35" style="border-color: var(--border-subtle);">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Previous
+          </button>
+
+          <span class="text-[11px] font-semibold opacity-65">
+            Select an option to advance automatically
+          </span>
+        </div>
+      </div>
+
+      <!-- 3. Results & Summary -->
+      <div id="quiz-results-container" class="hidden space-y-6">
+        <div class="hero-glow-light rounded-3xl p-7 sm:p-10 border border-purple-500/25">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b" style="border-color: var(--border-subtle);">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-purple-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-purple-500/25">
+                <i data-lucide="award" class="w-7 h-7"></i>
+              </div>
+              <div>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-purple-500/12 text-purple-600">
+                  ASSESSMENT COMPLETE
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold mt-1 tracking-tight">Assessment Summary</h2>
+                <p id="quiz-time-taken-text" class="text-xs font-semibold opacity-70 mt-0.5">Completed in 00:00</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 self-start md:self-center">
+              <div class="inner-tile px-5 py-3.5 rounded-2xl border text-center">
+                <span class="text-[10px] font-extrabold uppercase tracking-wider opacity-60 block">Accuracy</span>
+                <span id="quiz-score-pct" class="text-2xl sm:text-3xl font-extrabold text-purple-600">0%</span>
+              </div>
+              <div class="inner-tile px-5 py-3.5 rounded-2xl border text-center">
+                <span class="text-[10px] font-extrabold uppercase tracking-wider opacity-60 block">Points Earned</span>
+                <span id="quiz-xp-badge" class="text-2xl sm:text-3xl font-extrabold text-purple-600">+0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-5">
+            <p id="quiz-xp-earned-text" class="text-xs sm:text-sm font-medium opacity-80">
+              Answered <strong id="quiz-score-fraction">0/10</strong> correctly.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="retakeQuiz()" class="px-4 py-2.5 rounded-xl border border-purple-500/35 text-purple-600 text-xs font-extrabold hover:bg-purple-500/10 transition flex items-center gap-1.5">
+                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Retake (03:00)
+              </button>
+              <button onclick="switchStage(1); switchSubtopic(1);" class="btn-brand-primary px-5 py-2.5 rounded-xl text-xs font-extrabold flex items-center gap-1.5">
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i> Back to Content Showcase
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card-light rounded-2xl p-6 sm:p-8">
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-purple-600 mb-4">Question-by-Question Review</h3>
+          <div id="quiz-review-list" class="space-y-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         STAGE 5 & 6: UPCOMING PLACEHOLDERS
+    ==================================================================== -->
+    <div id="stage-panel-5" class="stage-panel hidden stage-transition">
+      <div class="surface-card-light rounded-3xl p-8 sm:p-10 text-center max-w-2xl mx-auto">
+        <div class="w-14 h-14 rounded-2xl bg-purple-500/12 text-purple-600 mx-auto flex items-center justify-center mb-4">
+          <i data-lucide="scan" class="w-7 h-7"></i>
+        </div>
+        <h2 class="text-2xl font-extrabold">AR Approach</h2>
+        <p class="text-xs sm:text-sm opacity-75 mt-2 max-w-md mx-auto leading-relaxed">
+          Augmented Reality interactive service overlays for field inspection and maintenance guidance will be integrated into this stage slot.
+        </p>
+        <button onclick="switchStage(1)" class="mt-6 btn-brand-primary px-5 py-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Return to Stage 1
+        </button>
+      </div>
+    </div>
+
+    <div id="stage-panel-6" class="stage-panel hidden stage-transition">
+      <div class="surface-card-light rounded-3xl p-8 sm:p-10 text-center max-w-2xl mx-auto">
+        <div class="w-14 h-14 rounded-2xl bg-purple-500/12 text-purple-600 mx-auto flex items-center justify-center mb-4">
+          <i data-lucide="refresh-cw" class="w-7 h-7"></i>
+        </div>
+        <h2 class="text-2xl font-extrabold">Revision</h2>
+        <p class="text-xs sm:text-sm opacity-75 mt-2 max-w-md mx-auto leading-relaxed">
+          Guided key-concept recall, terminology flashcards, and revision checkpoints will be added to this stage slot.
+        </p>
+        <button onclick="switchStage(4)" class="mt-6 btn-brand-primary px-5 py-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Go to Stage 4 Quiz
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- =====================================================================
+       APPLICATION DATA & INTERACTIVE ENGINE
+  ====================================================================== -->
+  <script>
+    const PIPELINE_NODES = {
+      cad: {
+        title: "3D CAD & STEP Files",
+        desc: "Engineers design assemblies in SolidWorks, Creo, CATIA, or Siemens NX. Technical illustrators extract clean views and exploded assemblies from these models."
+      },
+      bom: {
+        title: "Engineering BOM & Specs",
+        desc: "Bills of Materials, tolerances, and engineering drawings define part numbers, quantities, and technical specifications required for accurate manuals and spare parts lists."
+      },
+      engine: {
+        title: "Tech Doc Engineer",
+        desc: "Structures complex engineering information into clear, accurate, and user-focused documentation tailored to operators, technicians, and manufacturing teams."
+      },
+      user: {
+        title: "Safe Operation & Setup",
+        desc: "Operator manuals, installation guides, and safety instructions help users start, operate, and use equipment safely without guesswork."
+      },
+      service: {
+        title: "Maintenance & Spare Parts",
+        desc: "Service manuals, troubleshooting guides, exploded views, and Illustrated Parts Catalogues (IPCs) support rapid repairs and replacement part ordering."
+      }
+    };
+
+    const LEARNING_OBJECTIVES = [
+      {
+        badge: "TOPIC 01",
+        title: "What is Technical Documentation?",
+        whatIsIt: "Creating clear, accurate, and structured information explaining how products or systems are installed, operated, maintained, repaired, or manufactured.",
+        targetSubtopic: "1-detail"
+      },
+      {
+        badge: "TOPIC 02",
+        title: "Why is Technical Documentation Important?",
+        whatIsIt: "Ensures safety, lowers repair and support costs, meets legal standards, and avoids the 4 critical risks of operating a tractor without a manual.",
+        targetSubtopic: 2
+      },
+      {
+        badge: "TOPIC 03",
+        title: "Where is Technical Documentation Used?",
+        whatIsIt: "Used across 10 engineering industries: Automotive, Aerospace, Heavy Engineering, Agriculture, Medical, Oil & Gas, Marine, Renewable Energy, Construction, and Electronics.",
+        targetSubtopic: 3
+      },
+      {
+        badge: "TOPIC 04",
+        title: "Types of Technical Documentation",
+        whatIsIt: "Covers 7 categories: User, Service, Manufacturing, Engineering, Spare Parts (IPC/SPC), Electrical (WDM), and Compliance documentation.",
+        targetSubtopic: 4
+      },
+      {
+        badge: "TOPIC 05",
+        title: "Benefits of Choosing Technical Documentation as a Career",
+        whatIsIt: "High-growth career tracks for Technical Illustrators and Technical Writers with global demand, modern CAD/HTML5/AR/AI tools, and leadership progression.",
+        targetSubtopic: 5
+      }
+    ];
+
+    const INDUSTRIES_DATA = [
+      { name: "Automotive", icon: "car", examples: "Cars, Trucks, EVs", docs: "Owner's Manual, Service Manual, Wiring Diagram Manual (WDM), Spare Parts Catalogue (SPC)" },
+      { name: "Aerospace", icon: "plane", examples: "Aircraft Manuals, Avionics", docs: "Flight & Maintenance Manuals, Illustrated Parts Catalogues (IPC), Safety Procedures" },
+      { name: "Heavy Engineering", icon: "hard-hat", examples: "Excavators, Cranes", docs: "Operator Manual, Hydraulic/Mechanical Service Guides, Exploded Parts Lists" },
+      { name: "Agriculture", icon: "tractor", examples: "Tractors, Harvesters", docs: "Operator's Manual, Maintenance Intervals, Warning Decals, Spare Parts Catalogue" },
+      { name: "Medical", icon: "heart-pulse", examples: "MRI, CT Scanner Manuals", docs: "Installation & Calibration Guides, User Operation Manuals, Regulatory Compliance" },
+      { name: "Oil & Gas", icon: "flame", examples: "Pumps, Valves, Pressure Rigs", docs: "Safety & Hazard Manuals, Maintenance & Inspection Procedures, Valve Specs" },
+      { name: "Marine", icon: "ship", examples: "Ships, Naval Equipment", docs: "Shipboard System Manuals, Routine Maintenance Schedules, Parts Catalogues" },
+      { name: "Renewable Energy", icon: "wind", examples: "Wind Turbines, Solar Plants", docs: "Site Installation Manuals, Turbine Maintenance Guides, Electrical Schematics" },
+      { name: "Construction", icon: "building-2", examples: "Building & Site Equipment", docs: "Safe Setup Guides, Operating Instructions, Preventive Maintenance Checklists" },
+      { name: "Electronics", icon: "cpu", examples: "Consumer & Industrial Devices", docs: "Quick Start Guides, User Manuals, Safety & Compliance Declarations" }
+    ];
+
+    const DOC_TYPES_DATA = [
+      {
+        id: "user",
+        label: "1. User Documentation",
+        audience: "End Users & Operators",
+        summary: "Helps everyday users safely set up, start, operate, and care for a product without needing deep design engineering background.",
+        examples: ["User Manual", "Operator Manual", "Quick Start Guide", "Installation Manual"]
+      },
+      {
+        id: "service",
+        label: "2. Service Documentation",
+        audience: "Service & Maintenance Engineers",
+        summary: "Provides detailed diagnostic, inspection, repair, and overhaul procedures to restore equipment performance safely and efficiently.",
+        examples: ["Service Manual", "Maintenance Manual", "Repair Manual", "Troubleshooting Guide"]
+      },
+      {
+        id: "mfg",
+        label: "3. Manufacturing Documentation",
+        audience: "Production & Assembly Teams",
+        summary: "Standardizes factory floor build sequences, assembly steps, and quality checks for repeatable manufacturing.",
+        examples: ["Assembly Instructions", "Work Instructions", "Manufacturing Process Sheets", "Standard Operating Procedures (SOP)"]
+      },
+      {
+        id: "eng",
+        label: "4. Engineering Documentation",
+        audience: "Design & Systems Engineers",
+        summary: "Captures technical design definitions, dimensions, materials, and structural bills of materials during product development.",
+        examples: ["CAD Drawings", "Engineering Specifications", "Design Calculations", "Bill of Materials (BOM)"]
+      },
+      {
+        id: "parts",
+        label: "5. Spare Parts Documentation",
+        audience: "Parts Specialists & Technicians",
+        summary: "Identifies replaceable components with exploded views and item numbers so exact spare parts can be ordered accurately.",
+        examples: ["Illustrated Parts Catalogue (IPC)", "Spare Parts Catalogue (SPC)", "Exploded View Drawings", "Parts Lists"]
+      },
+      {
+        id: "electrical",
+        label: "6. Electrical Documentation",
+        audience: "Electrical & Controls Technicians",
+        summary: "Maps circuits, wire harnesses, connectors, and control paths for installation, testing, and fault tracing.",
+        examples: ["Wiring Diagrams (WDM)", "Circuit Diagrams", "Connector Views", "Harness Drawings"]
+      },
+      {
+        id: "compliance",
+        label: "7. Compliance Documentation",
+        audience: "Safety, Quality & Regulatory Auditors",
+        summary: "Documents hazard mitigation, safety instructions, and conformance with regional or international standards.",
+        examples: ["Risk Assessment", "Safety Instructions", "CE Documentation", "ISO Documentation"]
+      }
+    ];
+
+    const TOOLS_DATA = [
+      { name: "Arbortext IsoDraw", category: "illustration", badge: "Technical Illustration", desc: "Creates technical illustrations, exploded views, callouts, and balloon-numbered parts graphics from CAD models." },
+      { name: "SolidWorks Composer", category: "illustration", badge: "3D & Exploded Views", desc: "Generates exploded assemblies, 2D views, animations, and interactive content directly from 3D CAD models." },
+      { name: "Creo Illustrate", category: "illustration", badge: "3D Service Graphics", desc: "Produces engineering service illustrations, exploded views, and step-by-step visual procedures." },
+      { name: "Cortona3D", category: "illustration", badge: "Interactive Publications", desc: "Supports interactive technical manuals and visual maintenance procedures for complex equipment." },
+      { name: "3D CAD & STEP Files", category: "cad", badge: "Engineering Source", desc: "Neutral STEP files and CAD models from SolidWorks, Creo, CATIA, and Siemens NX supply accurate product geometry." },
+      { name: "Adobe Illustrator", category: "cad", badge: "Vector Graphics", desc: "Refines vector diagrams, line art, safety labels, and clean editorial graphics for technical publications." },
+      { name: "Adobe Photoshop", category: "cad", badge: "Raster & Retouching", desc: "Prepares, cleans, and balances photographic assets and visual overlays used alongside technical guides." },
+      { name: "HTML5 & STE Guides", category: "authoring", badge: "Digital & Controlled Text", desc: "Delivers structured web/interactive manuals using clear, concise language and emerging AR/AI-assisted workflows." }
+    ];
+
+    const WORKBENCH_STATIONS = [
+      {
+        station: "PHASE 01",
+        role: "R&D & Design",
+        icon: "compass",
+        brief: "Engineers finalize product geometry, part lists, and design calculations during development.",
+        required: ["CAD Drawings", "Bill of Materials (BOM)", "Engineering Specifications"],
+        choices: ["CAD Drawings", "Bill of Materials (BOM)", "Engineering Specifications", "Quick Start Guide", "Spare Parts Catalogue (SPC)", "Connector Views"]
+      },
+      {
+        station: "PHASE 02",
+        role: "Factory Assembly",
+        icon: "factory",
+        brief: "Production teams need repeatable step-by-step build sequences and standardized shop-floor procedures.",
+        required: ["Assembly Instructions", "Work Instructions", "Standard Operating Procedures (SOP)"],
+        choices: ["Assembly Instructions", "Work Instructions", "Standard Operating Procedures (SOP)", "Owner's Manual", "Troubleshooting Guide", "CE Documentation"]
+      },
+      {
+        station: "PHASE 03",
+        role: "End-User Setup",
+        icon: "user-check",
+        brief: "Customers receiving a new machine need clear setup, safe startup, and everyday operating instructions.",
+        required: ["Installation Manual", "Operator Manual", "Quick Start Guide"],
+        choices: ["Installation Manual", "Operator Manual", "Quick Start Guide", "Design Calculations", "Harness Drawings", "ISO Documentation"]
+      },
+      {
+        station: "PHASE 04",
+        role: "Field Service & Parts",
+        icon: "wrench",
+        brief: "Technicians diagnosing faults, servicing assemblies, and ordering replacements require structured maintenance & parts data.",
+        required: ["Service Manual", "Troubleshooting Guide", "Illustrated Parts Catalogue (IPC)"],
+        choices: ["Service Manual", "Troubleshooting Guide", "Illustrated Parts Catalogue (IPC)", "Manufacturing Process Sheets", "Risk Assessment", "CAD Drawings"]
+      },
+      {
+        station: "PHASE 05",
+        role: "Safety & Compliance",
+        icon: "shield-check",
+        brief: "Product release requires hazard communication, safety instructions, and standards compliance documentation.",
+        required: ["Risk Assessment", "Safety Instructions", "CE Documentation"],
+        choices: ["Risk Assessment", "Safety Instructions", "CE Documentation", "Exploded View Drawings", "Operator Manual", "Work Instructions"]
+      }
+    ];
+
+    const AUDIT_HOTSPOTS = [
+      {
+        pin: "H1",
+        part: "Operator Cab & Controls",
+        issue: "A new buyer does not know how to start the tractor safely or interpret control indicators.",
+        options: ["Operator Manual & Safety Guide", "Exploded Spare Parts List (SPC)", "CAD Tolerance Sheet"],
+        correct: "Operator Manual & Safety Guide"
+      },
+      {
+        pin: "H2",
+        part: "Engine & Hood Assembly",
+        issue: "Periodic fluid checks and fault diagnostics are unclear without scheduled service steps.",
+        options: ["Quick Start Flyer", "Maintenance & Troubleshooting Guide", "CE Declaration Only"],
+        correct: "Maintenance & Troubleshooting Guide"
+      },
+      {
+        pin: "H3",
+        part: "Chassis & Warning Labels",
+        issue: "Hazard symbols near moving and hot components are misunderstood, raising injury risk.",
+        options: ["Safety Instructions & Hazard Labels", "Bill of Materials (BOM)", "Assembly Process Sheet"],
+        correct: "Safety Instructions & Hazard Labels"
+      },
+      {
+        pin: "H4",
+        part: "Wheel & Hub Subassembly",
+        issue: "A worn bearing or hub part must be ordered accurately without guessing part numbers.",
+        options: ["Design Calculation Report", "Illustrated Parts Catalogue (IPC)", "Operator Greeting Card"],
+        correct: "Illustrated Parts Catalogue (IPC)"
+      }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: "What is the primary goal of Technical Documentation?",
+        options: [
+          "To replace engineering CAD models with marketing brochures",
+          "To convert complex engineering information into clear, structured information for users",
+          "To document internal company payroll and HR policies",
+          "To eliminate the need for trained service technicians"
+        ],
+        correct: 1,
+        explanation: "Technical documentation converts complex engineering information into clear, accurate, and structured guidance so users can safely install, operate, maintain, repair, or manufacture products."
+      },
+      {
+        q: "Which lifecycle tasks does Technical Documentation explain how to perform?",
+        options: [
+          "Only product marketing and sales pricing",
+          "Install, operate, maintain, repair, or manufacture a product/system",
+          "Only software coding and database backups",
+          "Only legal contract negotiation"
+        ],
+        correct: 1,
+        explanation: "Technical documentation explains how a product, system, or equipment is installed, operated, maintained, repaired, or manufactured."
+      },
+      {
+        q: "In the tractor example without an operator's manual, which risk occurs?",
+        options: [
+          "Automatic calibration of all hydraulic valves",
+          "Guaranteed zero maintenance cost for 10 years",
+          "Unclear starting steps, unknown maintenance intervals, misunderstood warnings, and unidentified spare parts",
+          "Automatic translation into every global language"
+        ],
+        correct: 2,
+        explanation: "Without a manual, users face unsafe startup, unknown maintenance intervals, misunderstood warning symbols, and difficulty identifying spare parts."
+      },
+      {
+        q: "Which of the following is a key benefit of good technical documentation?",
+        options: [
+          "Increases avoidable service and repair costs",
+          "Reduces customer support requests and ensures safe product usage",
+          "Removes the need for safety warnings",
+          "Hides product maintenance intervals"
+        ],
+        correct: 1,
+        explanation: "Good technical documentation ensures safe usage, reduces service/repair costs, supports manufacturing, aids troubleshooting, and lowers support calls."
+      },
+      {
+        q: "Which set of industries is explicitly covered under where technical documentation is used?",
+        options: [
+          "Automotive, Aerospace, Heavy Engineering, Agriculture, Medical, Oil & Gas, Marine, Renewable Energy, Construction & Electronics",
+          "Fashion retail, cinema, and restaurant menus only",
+          "Real estate brokerage and banking only",
+          "Sports leagues and music streaming only"
+        ],
+        correct: 0,
+        explanation: "Module 1 highlights all 10 engineering sectors: Automotive, Aerospace, Heavy Engineering, Agriculture, Medical, Oil & Gas, Marine, Renewable Energy, Construction, and Electronics."
+      },
+      {
+        q: "Which document type is designed to help identify and order replacement components using exploded views and part numbers?",
+        options: [
+          "Spare Parts Documentation (such as IPC / SPC)",
+          "Engineering Design Calculation",
+          "Customer Warranty Terms",
+          "Marketing Brochures"
+        ],
+        correct: 0,
+        explanation: "Spare Parts Documentation—including Illustrated Parts Catalogues (IPC), Spare Parts Catalogues (SPC), and Exploded View Drawings—supports part identification and ordering."
+      },
+      {
+        q: "Which category covers Assembly Instructions, Work Instructions, and Standard Operating Procedures (SOP)?",
+        options: [
+          "User Documentation",
+          "Manufacturing Documentation",
+          "Electrical Documentation",
+          "Spare Parts Documentation"
+        ],
+        correct: 1,
+        explanation: "Manufacturing Documentation supports production teams with assembly instructions, work instructions, manufacturing process sheets, and SOPs."
+      },
+      {
+        q: "Wiring Diagrams (WDM), Circuit Diagrams, Connector Views, and Harness Drawings belong to which type?",
+        options: [
+          "Electrical Documentation",
+          "Compliance Documentation",
+          "User Documentation",
+          "Marketing Documentation"
+        ],
+        correct: 0,
+        explanation: "Electrical Documentation covers wiring diagrams (WDM), circuit diagrams, connector views, and harness drawings."
+      },
+      {
+        q: "What do Technical Illustrators commonly work with to create clear visual instructions?",
+        options: [
+          "3D CAD models, STEP files, SolidWorks, Creo, CATIA, Siemens NX, and illustration tools",
+          "Spreadsheet accounting ledgers only",
+          "Audio podcast scripts only",
+          "Social media ad copy only"
+        ],
+        correct: 0,
+        explanation: "Technical illustrators work with 3D CAD models, STEP files, CAD suites, and illustration tools to build clear assemblies, exploded views, and callouts."
+      },
+      {
+        q: "Which emerging digital capabilities are part of modern technical documentation career growth?",
+        options: [
+          "Interactive manuals, HTML5 documentation, digital spare parts catalogues, AR, and AI-assisted documentation",
+          "Eliminating all technical review and safety checks",
+          "Relying exclusively on handwritten notes",
+          "Ignoring customer and regulatory requirements"
+        ],
+        correct: 0,
+        explanation: "Modern technical documentation includes interactive manuals, HTML5 guides, digital parts catalogues, AR, and AI-assisted workflows."
+      }
+    ];
+
+    const state = {
+      theme: localStorage.getItem('x2_theme') || 'light',
+      points: 0,
+      completedStages: new Set(),
+      activeStage: 1,
+      activeSubtopic: 1,
+      tractorWithDocs: false,
+      selectedIndustryIdx: 0,
+      selectedDocTypeIdx: 0,
+      toolFilter: 'all',
+      activeWorkbenchIdx: 0,
+      workbenchSelected: {},
+      workbenchCleared: new Set(),
+      activeAuditIdx: 0,
+      auditResolved: {},
+      quizPhase: 'start', // 'start' | 'active' | 'results'
+      quizCurrentIdx: 0,
+      quizAnswers: {},
+      quizSecondsLeft: 180,
+      quizIntervalId: null,
+      quizStartedAt: null,
+      pomoMode: 'focus',
+      pomoDurations: { focus: 25, short: 5, long: 15 },
+      pomoSecondsLeft: 25 * 60,
+      pomoRunning: false,
+      pomoIntervalId: null,
+      pomoCompletedSessions: 0,
+      notificationsRead: false
+    };
+
+    function showToast(message) {
+      const banner = document.getElementById('toast-banner');
+      const msgEl = document.getElementById('toast-message');
+      if (!banner || !msgEl) return;
+      msgEl.textContent = message;
+      banner.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 2800);
+    }
+
+    function applyTheme() {
+      const htmlEl = document.documentElement;
+      const iconEl = document.getElementById('theme-icon');
+      if (state.theme === 'dark') {
+        htmlEl.classList.add('dark');
+        if (iconEl) iconEl.setAttribute('data-lucide', 'sun');
+      } else {
+        htmlEl.classList.remove('dark');
+        if (iconEl) iconEl.setAttribute('data-lucide', 'moon');
+      }
+      localStorage.setItem('x2_theme', state.theme);
+      lucide.createIcons();
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      showToast(state.theme === 'dark' ? 'Dark theme enabled' : 'Light CAD theme enabled');
+    }
+
+    function toggleHeaderPopover(which) {
+      const pomoEl = document.getElementById('popover-pomodoro');
+      const notifEl = document.getElementById('popover-notifications');
+      if (which === 'pomodoro') {
+        if (notifEl) notifEl.classList.add('hidden');
+        if (pomoEl) pomoEl.classList.toggle('hidden');
+      } else if (which === 'notifications') {
+        if (pomoEl) pomoEl.classList.add('hidden');
+        if (notifEl) notifEl.classList.toggle('hidden');
+      }
+    }
+
+    function closeHeaderPopovers() {
+      const pomoEl = document.getElementById('popover-pomodoro');
+      const notifEl = document.getElementById('popover-notifications');
+      if (pomoEl) pomoEl.classList.add('hidden');
+      if (notifEl) notifEl.classList.add('hidden');
+    }
+
+    function markAllNotificationsRead() {
+      state.notificationsRead = true;
+      const badge = document.getElementById('notif-badge');
+      const sub = document.getElementById('notif-unread-subtitle');
+      if (badge) badge.classList.add('hidden');
+      if (sub) sub.textContent = 'All caught up • 0 unread updates';
+      showToast('All notifications marked as read');
+    }
+
+    // Pomodoro Controls
+    function formatClock(sec) {
+      const safe = Math.max(0, sec);
+      const m = String(Math.floor(safe / 60)).padStart(2, '0');
+      const s = String(safe % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function renderPomodoroUI() {
+      const label = document.getElementById('pomo-mode-label');
+      const clock = document.getElementById('pomo-clock-display');
+      const startLabel = document.getElementById('pomo-start-label');
+      const sessionsEl = document.getElementById('pomo-sessions-count');
+      const barsEl = document.getElementById('pomo-session-bars');
+
+      const tabFocus = document.getElementById('pomo-tab-focus');
+      const tabShort = document.getElementById('pomo-tab-short');
+      const tabLong = document.getElementById('pomo-tab-long');
+
+      const baseInactive = 'py-1.5 px-2 rounded-lg opacity-75 hover:opacity-100';
+      const activeCls = 'py-1.5 px-2 rounded-lg bg-purple-600 text-white';
+      if (tabFocus) tabFocus.className = state.pomoMode === 'focus' ? activeCls : baseInactive;
+      if (tabShort) tabShort.className = state.pomoMode === 'short' ? activeCls : baseInactive;
+      if (tabLong) tabLong.className = state.pomoMode === 'long' ? activeCls : baseInactive;
+
+      const modeText = state.pomoMode === 'focus' ? 'FOCUS' : state.pomoMode === 'short' ? 'SHORT BREAK' : 'LONG BREAK';
+      if (label) label.textContent = modeText;
+      if (clock) clock.textContent = formatClock(state.pomoSecondsLeft);
+      if (startLabel) startLabel.textContent = state.pomoRunning ? 'Pause Timer' : (state.pomoMode === 'focus' ? 'Start Focus' : 'Start Timer');
+      if (sessionsEl) sessionsEl.textContent = String(state.pomoCompletedSessions);
+
+      if (barsEl) {
+        const filled = state.pomoCompletedSessions % 4;
+        barsEl.innerHTML = Array.from({ length: 4 }, (_, i) =>
+          `<div class="h-1.5 rounded-full ${i < filled ? 'bg-purple-600' : 'bg-purple-500/15'}"></div>`
+        ).join('');
+      }
+    }
+
+    function setPomodoroMode(mode) {
+      clearInterval(state.pomoIntervalId);
+      state.pomoRunning = false;
+      state.pomoMode = mode;
+      state.pomoSecondsLeft = (state.pomoDurations[mode] || 25) * 60;
+      renderPomodoroUI();
+    }
+
+    function updatePomodoroDurations() {
+      const f = parseInt(document.getElementById('pomo-input-focus')?.value, 10) || 25;
+      const s = parseInt(document.getElementById('pomo-input-short')?.value, 10) || 5;
+      const l = parseInt(document.getElementById('pomo-input-long')?.value, 10) || 15;
+      state.pomoDurations = { focus: f, short: s, long: l };
+      if (!state.pomoRunning) {
+        state.pomoSecondsLeft = (state.pomoDurations[state.pomoMode] || 25) * 60;
+        renderPomodoroUI();
+      }
+    }
+
+    function togglePomodoroTimer() {
+      if (state.pomoRunning) {
+        clearInterval(state.pomoIntervalId);
+        state.pomoRunning = false;
+        renderPomodoroUI();
+        return;
+      }
+      state.pomoRunning = true;
+      renderPomodoroUI();
+      state.pomoIntervalId = setInterval(() => {
+        if (state.pomoSecondsLeft > 0) {
+          state.pomoSecondsLeft -= 1;
+          renderPomodoroUI();
+        } else {
+          clearInterval(state.pomoIntervalId);
+          state.pomoRunning = false;
+          if (state.pomoMode === 'focus') {
+            state.pomoCompletedSessions += 1;
+            addPoints(25, 'Focus session complete! +25 PTS');
+          }
+          renderPomodoroUI();
+        }
+      }, 1000);
+    }
+
+    function resetPomodoroTimer() {
+      clearInterval(state.pomoIntervalId);
+      state.pomoRunning = false;
+      state.pomoSecondsLeft = (state.pomoDurations[state.pomoMode] || 25) * 60;
+      renderPomodoroUI();
+    }
+
+    // Points & Stage Progress
+    function updatePointsHeader() {
+      const el = document.getElementById('header-points-value');
+      if (el) el.textContent = String(state.points);
+    }
+
+    function addPoints(pts, toastMsg) {
+      state.points += pts;
+      updatePointsHeader();
+      if (toastMsg) showToast(toastMsg);
+    }
+
+    function updateStageProgressCard() {
+      const doneCount = [1, 2, 3, 4].filter(s => state.completedStages.has(s)).length;
+      const pct = Math.round((doneCount / 4) * 100);
+      const fracEl = document.getElementById('stage-progress-fraction');
+      const barEl = document.getElementById('stage-progress-bar');
+      const capEl = document.getElementById('stage-progress-caption');
+
+      if (fracEl) fracEl.textContent = `${doneCount} / 4`;
+      if (barEl) barEl.style.width = `${pct}%`;
+      if (capEl) {
+        capEl.textContent = doneCount === 4
+          ? 'All 4 Module 1 stages completed!'
+          : `Active: Stage ${state.activeStage} • ${doneCount} of 4 core stages complete`;
+      }
+    }
+
+    function switchStage(stageNum) {
+      state.activeStage = stageNum;
+      for (let i = 1; i <= 6; i++) {
+        const panel = document.getElementById(`stage-panel-${i}`);
+        const tab = document.getElementById(`stage-tab-${i}`);
+        if (panel) panel.classList.toggle('hidden', i !== stageNum);
+        if (tab && i <= 4) {
+          const isCurrent = i === stageNum;
+          tab.className = isCurrent
+            ? 'p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 border-purple-600 bg-purple-600 text-white shadow-md'
+            : 'p-3.5 rounded-2xl border text-left transition flex flex-col justify-between gap-2 surface-card-light hover:border-purple-500';
+        }
+      }
+      updateStageProgressCard();
+      if (stageNum === 4) renderQuizStageView();
+      lucide.createIcons();
+    }
+
+    function completeStage(stageNum, pts, nextStageNum) {
+      if (!state.completedStages.has(stageNum)) {
+        state.completedStages.add(stageNum);
+        addPoints(pts, `Stage ${stageNum} completed! +${pts} PTS`);
+      } else {
+        showToast(`Moving to Stage ${nextStageNum}`);
+      }
+      const checkIcon = document.getElementById(`stage-check-${stageNum}`);
+      if (checkIcon) checkIcon.setAttribute('data-lucide', 'check-circle-2');
+      updateStageProgressCard();
+      switchStage(nextStageNum);
+    }
+
+    // Stage 1 Subtopics
+    function switchSubtopic(subKey) {
+      state.activeSubtopic = subKey;
+      const views = [
+        { key: 1, id: 'subtopic-1' },
+        { key: '1-detail', id: 'subtopic-1-detail' },
+        { key: 2, id: 'subtopic-2' },
+        { key: 3, id: 'subtopic-3' },
+        { key: 4, id: 'subtopic-4' },
+        { key: 5, id: 'subtopic-5' }
+      ];
+      views.forEach(v => {
+        const el = document.getElementById(v.id);
+        if (el) el.classList.toggle('hidden', v.key !== subKey);
+      });
+      lucide.createIcons();
+    }
+
+    function inspectPipelineNode(nodeKey) {
+      const info = PIPELINE_NODES[nodeKey];
+      const textEl = document.getElementById('pipeline-inspector-text');
+      if (info && textEl) {
+        textEl.innerHTML = `<strong>${info.title}:</strong> ${info.desc}`;
+      }
+    }
+
+    function renderObjectivesGrid() {
+      const grid = document.getElementById('objectives-grid');
+      if (!grid) return;
+      grid.innerHTML = LEARNING_OBJECTIVES.map(obj => {
+        const arg = typeof obj.targetSubtopic === 'string' ? `'${obj.targetSubtopic}'` : obj.targetSubtopic;
+        return `
+          <button onclick="switchSubtopic(${arg})" class="inner-tile p-4 sm:p-5 rounded-2xl border text-left hover:border-purple-500 transition flex flex-col justify-between gap-3 group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase bg-purple-500/12 text-purple-600">${obj.badge}</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-purple-600 opacity-70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </div>
+              <h3 class="text-sm sm:text-base font-extrabold leading-snug">${obj.title}</h3>
+              <p class="text-xs opacity-75 mt-1.5 leading-relaxed">${obj.whatIsIt}</p>
+            </div>
+            <span class="text-[11px] font-extrabold text-purple-600">Open Topic →</span>
+          </button>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    // Topic 02 Tractor Simulator
+    function setTractorMode(withDocs) {
+      state.tractorWithDocs = Boolean(withDocs);
+      const btnWithout = document.getElementById('tractor-btn-without');
+      const btnWith = document.getElementById('tractor-btn-with');
+      const pill = document.getElementById('tractor-status-pill');
+      const grid = document.getElementById('tractor-consequences-grid');
+
+      if (!state.tractorWithDocs) {
+        if (btnWithout) btnWithout.className = 'px-4 py-2 rounded-lg text-xs font-extrabold bg-purple-600 text-white transition';
+        if (btnWith) btnWith.className = 'px-4 py-2 rounded-lg text-xs font-extrabold opacity-75 hover:opacity-100 transition';
+        if (pill) {
+          pill.className = 'px-2.5 py-1 rounded-md text-[11px] font-extrabold uppercase bg-purple-500/12 text-purple-600';
+          pill.textContent = 'WITHOUT MANUAL • OPERATIONAL RISK';
+        }
+        if (grid) {
+          grid.innerHTML = [
+            "1. You don't know how to start it safely.",
+            "2. Maintenance intervals are unknown.",
+            "3. Warning symbols are not understood.",
+            "4. Spare parts cannot be identified."
+          ].map(t => `<div class="inner-tile p-2.5 rounded-xl border text-[11px] font-bold">${t}</div>`).join('');
+        }
+      } else {
+        if (btnWith) btnWith.className = 'px-4 py-2 rounded-lg text-xs font-extrabold bg-purple-600 text-white transition';
+        if (btnWithout) btnWithout.className = 'px-4 py-2 rounded-lg text-xs font-extrabold opacity-75 hover:opacity-100 transition';
+        if (pill) {
+          pill.className = 'px-2.5 py-1 rounded-md text-[11px] font-extrabold uppercase bg-purple-600 text-white';
+          pill.textContent = 'WITH DOCUMENTATION • SAFE & STRUCTURED';
+        }
+        if (grid) {
+          grid.innerHTML = [
+            "1. Step-by-step ignition & startup guide.",
+            "2. Scheduled maintenance intervals clear.",
+            "3. Warning symbols clearly explained.",
+            "4. Spare parts identified via catalogue."
+          ].map(t => `<div class="inner-tile p-2.5 rounded-xl border border-purple-500/30 text-[11px] font-bold text-purple-600">${t}</div>`).join('');
+        }
+      }
+    }
+
+    // Topic 03 10 Industries
+    function renderIndustries() {
+      const grid = document.getElementById('industries-grid');
+      const panel = document.getElementById('industry-detail-panel');
+      if (!grid || !panel) return;
+
+      grid.innerHTML = INDUSTRIES_DATA.map((ind, idx) => {
+        const active = idx === state.selectedIndustryIdx;
+        return `
+          <button onclick="selectIndustry(${idx})" class="p-3.5 rounded-2xl border text-left transition flex flex-col gap-2 ${active ? 'border-purple-600 bg-purple-600 text-white shadow-md' : 'inner-tile hover:border-purple-500'}">
+            <i data-lucide="${ind.icon}" class="w-4 h-4 ${active ? 'text-white' : 'text-purple-600'}"></i>
+            <span class="text-xs font-extrabold leading-tight">${ind.name}</span>
+          </button>
+        `;
+      }).join('');
+
+      const cur = INDUSTRIES_DATA[state.selectedIndustryIdx];
+      panel.innerHTML = `
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-purple-600">Industry 0${state.selectedIndustryIdx + 1} of 10</span>
+          <h3 class="text-lg font-extrabold mt-0.5">${cur.name}</h3>
+          <p class="text-xs opacity-75 mt-1"><strong>Typical Products:</strong> ${cur.examples}</p>
+          <p class="text-xs opacity-80 mt-1"><strong>Key Documentation:</strong> ${cur.docs}</p>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectIndustry(idx) {
+      state.selectedIndustryIdx = idx;
+      renderIndustries();
+    }
+
+    // Topic 04 7 Document Types
+    function renderDocTypes() {
+      const tabs = document.getElementById('doc-types-tabs');
+      const card = document.getElementById('doc-type-detail-card');
+      if (!tabs || !card) return;
+
+      tabs.innerHTML = DOC_TYPES_DATA.map((dt, idx) => {
+        const active = idx === state.selectedDocTypeIdx;
+        return `
+          <button onclick="selectDocType(${idx})" class="px-3.5 py-2 rounded-xl border text-xs font-extrabold transition ${active ? 'border-purple-600 bg-purple-600 text-white shadow-sm' : 'inner-tile hover:border-purple-500'}">
+            ${dt.label}
+          </button>
+        `;
+      }).join('');
+
+      const dt = DOC_TYPES_DATA[state.selectedDocTypeIdx];
+      card.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <h3 class="text-lg font-extrabold text-purple-600">${dt.label}</h3>
+          <span class="px-3 py-1 rounded-lg bg-purple-500/12 text-purple-600 text-xs font-extrabold self-start">
+            Target Audience: ${dt.audience}
+          </span>
+        </div>
+        <p class="text-xs sm:text-sm opacity-80 leading-relaxed mb-4">${dt.summary}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          ${dt.examples.map(ex => `
+            <div class="surface-card-light p-3 rounded-xl text-xs font-bold flex items-center gap-2">
+              <i data-lucide="file-text" class="w-4 h-4 text-purple-600 shrink-0"></i>
+              <span>${ex}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectDocType(idx) {
+      state.selectedDocTypeIdx = idx;
+      renderDocTypes();
+    }
+
+    // Stage 2 Tools
+    function filterTools(cat) {
+      state.toolFilter = cat;
+      document.querySelectorAll('.tool-filter-btn').forEach(btn => {
+        const isSel = btn.getAttribute('data-filter') === cat;
+        btn.className = isSel
+          ? 'tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-purple-600 text-white transition'
+          : 'tool-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold inner-tile border hover:border-purple-500 transition';
+      });
+      renderTools();
+    }
+
+    function renderTools() {
+      const grid = document.getElementById('tools-grid');
+      if (!grid) return;
+      const list = state.toolFilter === 'all'
+        ? TOOLS_DATA
+        : TOOLS_DATA.filter(t => t.category === state.toolFilter);
+
+      grid.innerHTML = list.map(t => `
+        <div class="inner-tile p-4 sm:p-5 rounded-2xl border flex flex-col justify-between gap-3 hover:border-purple-500 transition">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase bg-purple-500/12 text-purple-600">${t.badge}</span>
+            <h3 class="text-sm sm:text-base font-extrabold mt-2">${t.name}</h3>
+            <p class="text-xs opacity-75 mt-1.5 leading-relaxed">${t.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Stage 3 Activities
+    function renderWorkbench() {
+      const stationsBar = document.getElementById('workbench-stations-bar');
+      const activeBay = document.getElementById('workbench-active-bay');
+      const countEl = document.getElementById('workbench-cleared-count');
+      if (!stationsBar || !activeBay) return;
+
+      if (countEl) countEl.textContent = String(state.workbenchCleared.size);
+
+      stationsBar.innerHTML = WORKBENCH_STATIONS.map((st, idx) => {
+        const isActive = idx === state.activeWorkbenchIdx;
+        const isCleared = state.workbenchCleared.has(idx);
+        let cls = 'p-3 rounded-xl border text-left transition flex flex-col justify-between gap-1.5 ';
+        if (isActive) cls += 'border-purple-600 bg-purple-600 text-white shadow-md';
+        else if (isCleared) cls += 'border-purple-500/50 bg-purple-500/[0.08] text-purple-600';
+        else cls += 'inner-tile hover:border-purple-400';
+
+        return `
+          <button onclick="selectWorkbenchStation(${idx})" class="${cls}">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-extrabold uppercase tracking-wider ${isActive ? 'text-purple-200' : 'opacity-65'}">${st.station}</span>
+              ${isCleared ? '<i data-lucide="check" class="w-3.5 h-3.5 text-purple-600"></i>' : `<i data-lucide="${st.icon}" class="w-3.5 h-3.5 opacity-75"></i>`}
+            </div>
+            <p class="text-xs font-extrabold leading-tight">${st.role}</p>
+          </button>
+        `;
+      }).join('');
+
+      const st = WORKBENCH_STATIONS[state.activeWorkbenchIdx];
+      const chosen = state.workbenchSelected[state.activeWorkbenchIdx] || [];
+      const isCleared = state.workbenchCleared.has(state.activeWorkbenchIdx);
+
+      activeBay.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-600">${st.station} • ${st.role}</span>
+            <p class="text-xs sm:text-sm font-bold mt-1">${st.brief}</p>
+          </div>
+          <span class="px-3 py-1 rounded-lg text-[11px] font-extrabold self-start bg-purple-500/12 text-purple-600">
+            ${isCleared ? 'Verified ✓' : `Select 3 (${chosen.length}/3)`}
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 my-4">
+          ${st.choices.map(doc => {
+            const picked = chosen.includes(doc);
+            let btnCls = 'p-3 rounded-xl border text-left text-xs font-bold transition flex items-center justify-between gap-2 ';
+            btnCls += picked ? 'border-purple-600 bg-purple-600 text-white shadow-xs' : 'surface-card-light hover:border-purple-500';
+            return `
+              <button onclick="toggleWorkbenchDoc('${doc.replace(/'/g, "\\'")}')" class="${btnCls}">
+                <span>${doc}</span>
+                <i data-lucide="${picked ? 'check-square' : 'square'}" class="w-4 h-4 shrink-0"></i>
+              </button>
+            `;
+          }).join('')}
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color: var(--border-subtle);">
+          <p id="workbench-feedback" class="text-xs font-semibold opacity-75">
+            ${isCleared ? 'Required deliverables verified for ' + st.role + '.' : 'Select 3 matching documents for this phase, then click Verify.'}
+          </p>
+          <button onclick="verifyWorkbenchStation()" class="btn-brand-primary px-4 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            <span>Verify Phase</span>
+          </button>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectWorkbenchStation(idx) {
+      state.activeWorkbenchIdx = idx;
+      renderWorkbench();
+    }
+
+    function toggleWorkbenchDoc(docName) {
+      const idx = state.activeWorkbenchIdx;
+      const cur = state.workbenchSelected[idx] ? [...state.workbenchSelected[idx]] : [];
+      if (cur.includes(docName)) {
+        state.workbenchSelected[idx] = cur.filter(x => x !== docName);
+      } else {
+        if (cur.length >= 3) cur.shift();
+        cur.push(docName);
+        state.workbenchSelected[idx] = cur;
+      }
+      renderWorkbench();
+    }
+
+    function verifyWorkbenchStation() {
+      const idx = state.activeWorkbenchIdx;
+      const st = WORKBENCH_STATIONS[idx];
+      const chosen = state.workbenchSelected[idx] || [];
+      const fb = document.getElementById('workbench-feedback');
+
+      if (chosen.length !== 3) {
+        if (fb) fb.textContent = `Please select 3 documents (${chosen.length}/3 selected).`;
+        return;
+      }
+
+      const matchesAll = st.required.every(req => chosen.includes(req));
+      if (matchesAll) {
+        const firstTime = !state.workbenchCleared.has(idx);
+        state.workbenchCleared.add(idx);
+        renderWorkbench();
+        if (firstTime) {
+          addPoints(25, `${st.role} deliverables verified! +25 PTS`);
+        } else {
+          showToast(`${st.role} deliverables verified`);
+        }
+      } else if (fb) {
+        fb.textContent = 'One or more selections do not match this lifecycle phase. Adjust and verify again.';
+      }
+    }
+
+    function renderAuditInspector() {
+      const panel = document.getElementById('audit-inspector-panel');
+      const countEl = document.getElementById('audit-cleared-count');
+      if (!panel) return;
+
+      const solvedCount = Object.keys(state.auditResolved).length;
+      if (countEl) countEl.textContent = String(solvedCount);
+
+      AUDIT_HOTSPOTS.forEach((_, i) => {
+        const pin = document.getElementById(`audit-pin-${i}`);
+        if (!pin) return;
+        if (state.auditResolved[i]) pin.setAttribute('fill', '#6D28D9');
+        else if (i === state.activeAuditIdx) pin.setAttribute('fill', '#8B5CF6');
+        else pin.setAttribute('fill', '#64748B');
+      });
+
+      const spot = AUDIT_HOTSPOTS[state.activeAuditIdx];
+      const isSolved = Boolean(state.auditResolved[state.activeAuditIdx]);
+
+      panel.innerHTML = `
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <span class="px-2.5 py-1 rounded-md text-[10px] font-extrabold uppercase bg-purple-600 text-white">CALLOUT ${spot.pin}</span>
+          <span class="text-xs font-extrabold text-purple-600">
+            ${isSolved ? 'Mapped ✓' : 'Pending'}
+          </span>
+        </div>
+        <h3 class="text-base font-extrabold mt-1">${spot.part}</h3>
+        <p class="text-xs opacity-80 mt-1 mb-4 leading-relaxed"><strong>Scenario:</strong> ${spot.issue}</p>
+
+        <p class="text-[11px] font-extrabold uppercase tracking-wider opacity-65 mb-2">Select Matching Manual Deliverable:</p>
+        <div class="space-y-2">
+          ${spot.options.map(opt => {
+            const chosen = state.auditResolved[state.activeAuditIdx] === opt;
+            let cls = 'w-full text-left p-3 rounded-xl border text-xs font-bold transition flex items-center justify-between ';
+            cls += chosen ? 'border-purple-600 bg-purple-600 text-white' : 'surface-card-light hover:border-purple-500';
+            return `
+              <button onclick="resolveAuditHotspot('${opt.replace(/'/g, "\\'")}')" class="${cls}">
+                <span>${opt}</span>
+                <i data-lucide="${chosen ? 'check' : 'arrow-right'}" class="w-4 h-4 shrink-0"></i>
+              </button>
+            `;
+          }).join('')}
+        </div>
+        <p id="audit-feedback" class="text-xs font-semibold mt-3 opacity-75">
+          ${isSolved ? 'Mapped! Select another callout marker (H1–H4) on the drawing.' : 'Choose the corresponding document above.'}
+        </p>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectAuditHotspot(idx) {
+      state.activeAuditIdx = idx;
+      renderAuditInspector();
+    }
+
+    function resolveAuditHotspot(opt) {
+      const idx = state.activeAuditIdx;
+      const spot = AUDIT_HOTSPOTS[idx];
+      const fb = document.getElementById('audit-feedback');
+      if (opt === spot.correct) {
+        const firstTime = !state.auditResolved[idx];
+        state.auditResolved[idx] = opt;
+        renderAuditInspector();
+        if (firstTime) {
+          addPoints(20, `Callout ${spot.pin} mapped! +20 PTS`);
+        }
+      } else if (fb) {
+        fb.textContent = 'Not quite—check which document best addresses this specific field requirement.';
+      }
+    }
+
+    // Stage 4 Timed Auto-Advance Quiz
+    function renderQuizStageView() {
+      const startCard = document.getElementById('quiz-start-card');
+      const activeBox = document.getElementById('quiz-active-container');
+      const resultsBox = document.getElementById('quiz-results-container');
+
+      if (startCard) startCard.classList.toggle('hidden', state.quizPhase !== 'start');
+      if (activeBox) activeBox.classList.toggle('hidden', state.quizPhase !== 'active');
+      if (resultsBox) resultsBox.classList.toggle('hidden', state.quizPhase !== 'results');
+    }
+
+    function updateQuizTimerDisplay() {
+      const clockEl = document.getElementById('quiz-countdown-clock');
+      const pillEl = document.getElementById('quiz-timer-pill');
+      if (clockEl) clockEl.textContent = formatClock(state.quizSecondsLeft);
+
+      if (pillEl) {
+        if (state.quizSecondsLeft <= 30) {
+          pillEl.className = 'px-4 py-2 rounded-xl border border-purple-600 bg-purple-600 text-white flex items-center gap-2 self-start sm:self-center transition-colors';
+        } else {
+          pillEl.className = 'px-4 py-2 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-600 flex items-center gap-2 self-start sm:self-center transition-colors';
+        }
+      }
+    }
+
+    function startKnowledgeTest() {
+      clearInterval(state.quizIntervalId);
+      state.quizPhase = 'active';
+      state.quizCurrentIdx = 0;
+      state.quizAnswers = {};
+      state.quizSecondsLeft = 180;
+      state.quizStartedAt = Date.now();
+
+      renderQuizStageView();
+      updateQuizTimerDisplay();
+      renderQuizQuestion();
+      lucide.createIcons();
+
+      state.quizIntervalId = setInterval(() => {
+        if (state.quizSecondsLeft > 1) {
+          state.quizSecondsLeft -= 1;
+          updateQuizTimerDisplay();
+        } else {
+          state.quizSecondsLeft = 0;
+          updateQuizTimerDisplay();
+          clearInterval(state.quizIntervalId);
+          submitQuiz(true);
+        }
+      }, 1000);
+    }
+
+    function renderQuizQuestion() {
+      const stepHeading = document.getElementById('quiz-q-step-heading');
+      const progressBar = document.getElementById('quiz-progress-bar');
+      const progressLabel = document.getElementById('quiz-progress-label');
+      const counterEl = document.getElementById('quiz-answered-counter');
+      const qBox = document.getElementById('quiz-question-box');
+      const prevBtn = document.getElementById('quiz-prev-btn');
+      if (!qBox) return;
+
+      const answeredCount = Object.keys(state.quizAnswers).length;
+      const pctProgress = Math.round((answeredCount / QUIZ_QUESTIONS.length) * 100);
+
+      if (stepHeading) stepHeading.textContent = `Question ${state.quizCurrentIdx + 1} of ${QUIZ_QUESTIONS.length}`;
+      if (progressBar) progressBar.style.width = `${pctProgress}%`;
+      if (progressLabel) progressLabel.textContent = `Progress: ${pctProgress}%`;
+      if (counterEl) counterEl.textContent = `${answeredCount} / ${QUIZ_QUESTIONS.length} Answered`;
+      if (prevBtn) prevBtn.disabled = state.quizCurrentIdx === 0;
+
+      const qObj = QUIZ_QUESTIONS[state.quizCurrentIdx];
+      const chosenOpt = state.quizAnswers[state.quizCurrentIdx];
+      const letters = ['A', 'B', 'C', 'D'];
+
+      qBox.innerHTML = `
+        <div class="space-y-4">
+          <h3 class="text-base sm:text-lg font-extrabold leading-snug">${qObj.q}</h3>
+          <div class="space-y-2.5 pt-1">
+            ${qObj.options.map((optText, optIdx) => {
+              const selected = chosenOpt === optIdx;
+              let cls = 'w-full text-left p-4 rounded-2xl border transition flex items-center gap-3.5 cursor-pointer ';
+              cls += selected ? 'border-purple-600 bg-purple-600 text-white shadow-md' : 'inner-tile hover:border-purple-500';
+              return `
+                <button onclick="selectQuizOptionAndAdvance(${optIdx})" class="${cls}">
+                  <span class="w-7 h-7 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 ${selected ? 'bg-white text-purple-600' : 'bg-purple-500/12 text-purple-600'}">
+                    ${letters[optIdx]}
+                  </span>
+                  <span class="text-xs sm:text-sm font-bold leading-snug">${optText}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectQuizOptionAndAdvance(optIdx) {
+      if (state.quizPhase !== 'active') return;
+      state.quizAnswers[state.quizCurrentIdx] = optIdx;
+      renderQuizQuestion();
+
+      clearTimeout(window.__quizAdvanceTimer);
+      window.__quizAdvanceTimer = setTimeout(() => {
+        if (state.quizPhase !== 'active') return;
+        if (state.quizCurrentIdx < QUIZ_QUESTIONS.length - 1) {
+          state.quizCurrentIdx += 1;
+          renderQuizQuestion();
+        } else {
+          submitQuiz(false);
+        }
+      }, 220);
+    }
+
+    function prevQuizQuestion() {
+      if (state.quizCurrentIdx > 0) {
+        state.quizCurrentIdx -= 1;
+        renderQuizQuestion();
+      }
+    }
+
+    function submitQuiz(isTimeout = false) {
+      clearInterval(state.quizIntervalId);
+      clearTimeout(window.__quizAdvanceTimer);
+      state.quizPhase = 'results';
+
+      let correctCount = 0;
+      QUIZ_QUESTIONS.forEach((q, idx) => {
+        if (state.quizAnswers[idx] === q.correct) correctCount += 1;
+      });
+
+      const pct = Math.round((correctCount / QUIZ_QUESTIONS.length) * 100);
+      const earnedPts = correctCount * 25;
+
+      const elapsedSec = state.quizStartedAt
+        ? Math.min(180, Math.max(1, Math.round((Date.now() - state.quizStartedAt) / 1000)))
+        : (180 - state.quizSecondsLeft);
+      const eMins = String(Math.floor(elapsedSec / 60)).padStart(2, '0');
+      const eSecs = String(elapsedSec % 60).padStart(2, '0');
+
+      if (!state.completedStages.has(4)) {
+        state.completedStages.add(4);
+        const check4 = document.getElementById('stage-check-4');
+        if (check4) check4.setAttribute('data-lucide', 'check-circle-2');
+        updateStageProgressCard();
+      }
+
+      if (earnedPts > 0) {
+        addPoints(earnedPts, `Quiz complete! +${earnedPts} PTS earned`);
+      } else {
+        showToast('Quiz complete! Review your answers below');
+      }
+
+      const pctEl = document.getElementById('quiz-score-pct');
+      const badgeEl = document.getElementById('quiz-xp-badge');
+      const fracEl = document.getElementById('quiz-score-fraction');
+      const timeEl = document.getElementById('quiz-time-taken-text');
+      const earnedTextEl = document.getElementById('quiz-xp-earned-text');
+
+      if (pctEl) pctEl.textContent = `${pct}%`;
+      if (badgeEl) badgeEl.textContent = `+${earnedPts}`;
+      if (fracEl) fracEl.textContent = `${correctCount}/${QUIZ_QUESTIONS.length}`;
+      if (timeEl) timeEl.textContent = isTimeout ? 'Time limit reached (03:00)' : `Completed in ${eMins}:${eSecs}`;
+      if (earnedTextEl) {
+        earnedTextEl.textContent = `You answered ${correctCount} out of ${QUIZ_QUESTIONS.length} questions accurately and earned +${earnedPts} Points.`;
+      }
+
+      const reviewList = document.getElementById('quiz-review-list');
+      if (reviewList) {
+        reviewList.innerHTML = QUIZ_QUESTIONS.map((q, idx) => {
+          const userAns = state.quizAnswers[idx];
+          const isRight = userAns === q.correct;
+          return `
+            <div class="inner-tile p-4 rounded-2xl border ${isRight ? 'border-purple-500/35' : 'border-slate-300/60'}">
+              <div class="flex items-start justify-between gap-2 mb-1.5">
+                <p class="text-xs sm:text-sm font-extrabold">${idx + 1}. ${q.q}</p>
+                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase shrink-0 ${isRight ? 'bg-purple-600 text-white' : 'bg-slate-500/15 opacity-75'}">
+                  ${isRight ? '+25 PTS' : 'Missed'}
+                </span>
+              </div>
+              <p class="text-xs mt-1">
+                <span class="opacity-70">Your selection:</span>
+                <span class="font-bold text-purple-600">
+                  ${userAns !== undefined ? q.options[userAns] : 'Not answered'}
+                </span>
+              </p>
+              ${!isRight ? `<p class="text-xs mt-0.5 font-bold">Correct answer: ${q.options[q.correct]}</p>` : ''}
+              <p class="text-[11px] opacity-75 mt-2 pt-2 border-t" style="border-color: var(--border-subtle);">${q.explanation}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      renderQuizStageView();
+      lucide.createIcons();
+    }
+
+    function retakeQuiz() {
+      startKnowledgeTest();
+    }
+
+    // Close open header popovers when clicking outside
+    document.addEventListener('click', (e) => {
+      const header = document.getElementById('x2-brand-header');
+      if (header && !header.contains(e.target)) {
+        closeHeaderPopovers();
+      }
+    });
+
+    // Initialize Application
+    document.addEventListener('DOMContentLoaded', () => {
+      applyTheme();
+      updatePointsHeader();
+      updateStageProgressCard();
+      renderObjectivesGrid();
+      setTractorMode(false);
+      renderIndustries();
+      renderDocTypes();
+      renderTools();
+      renderWorkbench();
+      renderAuditInspector();
+      renderPomodoroUI();
+      renderQuizStageView();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

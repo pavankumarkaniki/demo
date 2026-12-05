@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<frontMatterInfo frontMatterInfoType="fmi02">
+   <title>Manufacturer's information:</title>
+   <reducedPara>Greasy Bikes is a well-reputed bike manufacturer famous for its reliable bikes. However, if something goes wrong, don't blame us.</reducedPara>
+   <reducedPara>Any complaint shall be sent to:
+<reducedRandomList>
+         <reducedRandomListItem>
+            <reducedListItemPara>AECME Bikes, Poste Restante, 
+Somewhere City, Utopia</reducedListItemPara>
+         </reducedRandomListItem>
+         <reducedRandomListItem>
+            <reducedListItemPara>Greasy Bikes, Off Road 66, Noway, Atlantis</reducedListItemPara>
+         </reducedRandomListItem>
+      </reducedRandomList>
+   </reducedPara>
+</frontMatterInfo>

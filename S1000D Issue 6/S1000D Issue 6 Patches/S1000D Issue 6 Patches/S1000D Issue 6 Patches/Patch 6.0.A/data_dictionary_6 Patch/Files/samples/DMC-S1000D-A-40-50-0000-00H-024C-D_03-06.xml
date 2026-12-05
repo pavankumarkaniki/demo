@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<thead>
+   <row rowsep="1">
+      <entry>
+         <para>Area</para>
+      </entry>
+      <entry>
+         <para>Maximum blend depth</para>
+      </entry>
+      <entry>
+         <para>Maximum blend length</para>
+      </entry>
+      <entry>
+         <para>Maximum blend width</para>
+      </entry>
+      <entry>
+         <para>Maximum number of blends</para>
+      </entry>
+   </row>
+</thead>

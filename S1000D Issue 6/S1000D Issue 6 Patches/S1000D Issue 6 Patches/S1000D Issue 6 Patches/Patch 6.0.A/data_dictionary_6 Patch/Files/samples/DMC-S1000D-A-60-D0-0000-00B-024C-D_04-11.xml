@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmNode>
+   <title>Specification Table from Technical data</title>
+   <variablePreSet id="A12345">
+...</variablePreSet>
+   <dmRef referredFragment="tab-001">
+      <dmRefIdent>
+         <dmCode modelIdentCode="S1000DBIKE"
+                 systemDiffCode="AAA"
+                 systemCode="DA2"
+                 subSystemCode="2"
+                 subSubSystemCode="0"
+                 assyCode="00"
+                 disassyCode="00"
+                 disassyCodeVariant="AA"
+                 infoCode="030"
+                 infoCodeVariant="A"
+                 itemLocationCode="A"/>
+         <issueInfo issueNumber="002" inWork="00"/>
+      </dmRefIdent>
+      <dmRefAddressItems>
+         <dmTitle>
+            <techName>Handlebar</techName>
+            <infoName>Technical data</infoName>
+         </dmTitle>
+      </dmRefAddressItems>
+   </dmRef>
+</dmNode>

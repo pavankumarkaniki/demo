@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkListItem>
+   <itemNumber>8</itemNumber>
+   <threshold thresholdType="interval" thresholdUnitOfMeasure="th51">
+      <thresholdValue>After</thresholdValue>
+   </threshold>
+</checkListItem>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbIndividualSupportEquip sbMaterialType="sbmt01">
+   <embeddedSupportEquipDescr>
+      <name>Saw tool</name>
+      <identNumber>
+         <manufacturerCode>KZ666</manufacturerCode>
+         <partAndSerialNumber>
+            <partNumber>BSK-TW-100</partNumber>
+         </partAndSerialNumber>
+      </identNumber>
+      <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   </embeddedSupportEquipDescr>
+</sbIndividualSupportEquip>

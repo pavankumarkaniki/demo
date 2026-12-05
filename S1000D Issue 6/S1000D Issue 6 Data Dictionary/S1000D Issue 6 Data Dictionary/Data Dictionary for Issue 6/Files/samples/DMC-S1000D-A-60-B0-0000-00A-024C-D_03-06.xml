@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbPlanningInfo>
+   <sbTopic sbTopicType="sbtt05">
+      <title>Applicability</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt06">
+      <title>Concurrent Requirements</title>
+      <noInfo/>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt07">
+      <title>Reason</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt08">
+      <title>Description</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt09">
+      <title>Compliance</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt10">
+      <title>Approval</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt11">
+      <title>Manpower</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt12">
+      <title>Weight and balance</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt13">
+      <title>Electrical load data</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt14">
+      <title>Software accomplishment summary</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+   <sbTopic sbTopicType="sbtt15">
+      <title>Referenced Documentation</title>
+      <sbTopicContent>
+...
+</sbTopicContent>
+   </sbTopic>
+</sbPlanningInfo>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<descrHarness>
+   <descrHarnessIdent>
+      <fieldName>Loom identification</fieldName>
+      <descr>All looms that are installed in the aircraft are identified by a loom identification (eg, 3001VB).</descr>
+      <refs>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="1B"
+                       systemDiffCode="B"
+                       systemCode="92"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="00"
+                       disassyCode="00"
+                       disassyCodeVariant="A"
+                       infoCode="040"
+                       infoCodeVariant="A"
+                       itemLocationCode="A"/>
+            </dmRefIdent>
+         </dmRef>
+      </refs>
+   </descrHarnessIdent>
+</descrHarness>

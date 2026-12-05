@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbApprovedDm>
+   <refs>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="01"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="933"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"/>
+            <issueInfo issueNumber="001" inWork="00"/>
+         </dmRefIdent>
+      </dmRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="DA0"
+                    subSystemCode="3"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="520"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"/>
+         </dmRefIdent>
+      </dmRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="01"
+                    disassyCode="00"
+                    disassyCodeVariant="AB"
+                    infoCode="720"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"/>
+            <issueInfo issueNumber="001" inWork="00"/>
+         </dmRefIdent>
+      </dmRef>
+...
+</refs>
+</sbApprovedDm>

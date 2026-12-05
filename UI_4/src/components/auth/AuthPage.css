@@ -1,0 +1,2813 @@
+
+/* =========================================================
+   X2-iDoc — ADVANCED TECHNOLOGY LABORATORY
+   AUTHENTICATION PAGE
+   Professional Purple + Blue Engineering Theme
+========================================================= */
+
+/* ---------------------------------------------------------
+   01. ROOT VARIABLES & PAGE FOUNDATION
+--------------------------------------------------------- */
+
+.x2-auth-page {
+  --auth-primary: #7c3aed;
+  --auth-primary-dark: #5b21b6;
+  --auth-primary-light: #a78bfa;
+  --auth-blue: #38bdf8;
+  --auth-blue-dark: #0284c7;
+
+  --auth-text: #202438;
+  --auth-text-secondary: #647084;
+  --auth-text-muted: #929bad;
+
+  --auth-background: #f5f6fa;
+  --auth-surface: #ffffff;
+  --auth-surface-soft: #f8f9fd;
+  --auth-surface-hover: #f1edfb;
+
+  --auth-border: #e2e6ef;
+  --auth-border-strong: #cbd2df;
+
+  --auth-success: #16a36a;
+  --auth-danger: #dc4545;
+
+  --auth-radius-sm: 9px;
+  --auth-radius-md: 14px;
+  --auth-radius-lg: 22px;
+
+  --auth-shadow:
+    0 20px 55px rgba(38, 35, 67, 0.08);
+
+  --auth-shadow-soft:
+    0 8px 28px rgba(38, 35, 67, 0.06);
+
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--auth-background);
+  color: var(--auth-text);
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.x2-auth-page.is-tactical {
+  --auth-primary: #a78bfa;
+  --auth-primary-dark: #8b5cf6;
+  --auth-primary-light: #c4b5fd;
+  --auth-blue: #38bdf8;
+  --auth-blue-dark: #0ea5e9;
+
+  --auth-text: #edf0fa;
+  --auth-text-secondary: #a6afc3;
+  --auth-text-muted: #778198;
+
+  --auth-background: #111827;
+  --auth-surface: #1b2434;
+  --auth-surface-soft: #202b3d;
+  --auth-surface-hover: #29334a;
+
+  --auth-border: #354157;
+  --auth-border-strong: #4a5871;
+
+  --auth-success: #34d399;
+  --auth-danger: #fb7777;
+
+  --auth-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.3);
+
+  --auth-shadow-soft:
+    0 10px 32px rgba(0, 0, 0, 0.2);
+}
+
+.x2-auth-page *,
+.x2-auth-page *::before,
+.x2-auth-page *::after {
+  box-sizing: border-box;
+}
+
+.x2-auth-page button,
+.x2-auth-page input {
+  font: inherit;
+}
+
+.x2-auth-page button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.x2-auth-page button:focus-visible,
+.x2-auth-page input:focus-visible,
+.x2-auth-page a:focus-visible {
+  outline: 3px solid rgba(124, 58, 237, 0.3);
+  outline-offset: 3px;
+}
+
+/* ---------------------------------------------------------
+   02. AMBIENT BACKGROUND
+--------------------------------------------------------- */
+
+.auth-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.auth-background-grid {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(124, 58, 237, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(124, 58, 237, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 48px 48px;
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      rgba(0, 0, 0, 0.65) 65%,
+      transparent 100%
+    );
+}
+
+.is-tactical .auth-background-grid {
+  background-image:
+    linear-gradient(
+      rgba(167, 139, 250, 0.055) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(167, 139, 250, 0.055) 1px,
+      transparent 1px
+    );
+}
+
+.auth-background-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.auth-glow-one {
+  width: 430px;
+  height: 430px;
+  top: 5%;
+  left: 3%;
+  background: rgba(124, 58, 237, 0.1);
+}
+
+.auth-glow-two {
+  width: 390px;
+  height: 390px;
+  right: 3%;
+  bottom: 5%;
+  background: rgba(56, 189, 248, 0.09);
+}
+
+.auth-glow-three {
+  width: 260px;
+  height: 260px;
+  top: 40%;
+  left: 42%;
+  background: rgba(139, 92, 246, 0.055);
+}
+
+.is-tactical .auth-glow-one {
+  background: rgba(124, 58, 237, 0.16);
+}
+
+.is-tactical .auth-glow-two {
+  background: rgba(14, 165, 233, 0.11);
+}
+
+.is-tactical .auth-glow-three {
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.auth-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.auth-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--auth-primary-light);
+  opacity: 0.3;
+  box-shadow: 0 0 12px rgba(124, 58, 237, 0.35);
+}
+
+.particle-1 { top: 12%; left: 12%; }
+.particle-2 { top: 23%; left: 35%; }
+.particle-3 { top: 15%; right: 20%; }
+.particle-4 { top: 45%; left: 7%; }
+.particle-5 { top: 66%; left: 20%; }
+.particle-6 { top: 78%; left: 45%; }
+.particle-7 { top: 31%; right: 8%; }
+.particle-8 { top: 59%; right: 15%; }
+.particle-9 { top: 88%; right: 28%; }
+.particle-10 { top: 8%; right: 43%; }
+.particle-11 { top: 37%; left: 48%; }
+.particle-12 { top: 73%; right: 8%; }
+.particle-13 { top: 18%; left: 65%; }
+.particle-14 { top: 91%; left: 13%; }
+.particle-15 { top: 53%; left: 31%; }
+.particle-16 { top: 29%; right: 35%; }
+.particle-17 { top: 82%; right: 48%; }
+.particle-18 { top: 7%; left: 47%; }
+
+/* ---------------------------------------------------------
+   03. HEADER
+--------------------------------------------------------- */
+
+.x2-auth-header {
+  position: relative;
+  z-index: 10;
+  height: 86px;
+  width:70%;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-shrink: 0;
+}
+
+.x2-auth-header-inner {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.x2-auth-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.x2-auth-logo:hover {
+  transform: translateY(-2px);
+}
+
+.x2-auth-logo img {
+  display: block;
+  width: auto;
+  height: 42px;
+  max-width: 180px;
+  object-fit: contain;
+}
+
+.x2-auth-theme-toggle {
+  width: 43px;
+  height: 43px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--auth-primary);
+  background: var(--auth-surface);
+
+  border: 1px solid var(--auth-border);
+  border-radius: 13px;
+
+  cursor: pointer;
+
+  box-shadow: var(--auth-shadow-soft);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.x2-auth-theme-toggle:hover {
+  color: #ffffff;
+  background: var(--auth-primary);
+  border-color: var(--auth-primary);
+  transform: translateY(-2px);
+}
+
+.x2-auth-theme-toggle:active {
+  transform: scale(0.96);
+}
+
+/* ---------------------------------------------------------
+   04. MAIN LAYOUT
+--------------------------------------------------------- */
+
+.x2-auth-main {
+  position: relative;
+  z-index: 1;
+
+  width: min(84%, 1440px);
+  margin: 0 auto;
+
+  flex: 1;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.12fr)
+    minmax(390px, 0.88fr);
+
+  align-items: center;
+  gap: clamp(45px, 6vw, 100px);
+
+  padding: 30px 0 42px;
+}
+
+/* ---------------------------------------------------------
+   05. LEFT VISUAL SECTION
+--------------------------------------------------------- */
+
+.auth-visual-section {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-visual-heading {
+  max-width: 610px;
+  margin-bottom: 8px;
+}
+
+.auth-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 13px;
+
+  color: var(--auth-primary);
+  background: rgba(124, 58, 237, 0.075);
+
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.is-tactical .auth-eyebrow {
+  background: rgba(167, 139, 250, 0.1);
+  border-color: rgba(167, 139, 250, 0.2);
+}
+
+.auth-eyebrow svg {
+  color: var(--auth-primary);
+}
+
+.auth-visual-heading h1 {
+  margin: 24px 0 14px;
+
+  color: var(--auth-text);
+
+  font-size: clamp(38px, 4.2vw, 61px);
+  font-weight: 850;
+  line-height: 1.06;
+  letter-spacing: -2.7px;
+}
+
+.auth-visual-heading h1 span {
+  color: var(--auth-primary);
+}
+
+.auth-visual-heading p {
+  max-width: 470px;
+  margin: 0;
+
+  color: var(--auth-text-secondary);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ---------------------------------------------------------
+   06. 3D ENGINEERING STAGE
+--------------------------------------------------------- */
+
+.auth-3d-stage {
+  position: relative;
+
+  width: 100%;
+  height: clamp(340px, 34vw, 455px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  perspective: 1100px;
+  isolation: isolate;
+}
+
+.auth-stage-aura {
+  position: absolute;
+
+  width: 65%;
+  height: 62%;
+
+  top: 20%;
+  left: 17%;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(124, 58, 237, 0.14) 0%,
+      rgba(56, 189, 248, 0.07) 42%,
+      transparent 75%
+    );
+
+  filter: blur(20px);
+}
+
+/* Orbit rings */
+
+.auth-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.auth-orbit-outer {
+  width: 370px;
+  height: 190px;
+  transform: translate(-50%, -50%) rotate(-22deg);
+}
+
+.auth-orbit-middle {
+  width: 315px;
+  height: 150px;
+  transform: translate(-50%, -50%) rotate(34deg);
+
+  border-color: rgba(56, 189, 248, 0.28);
+}
+
+.auth-orbit-inner {
+  width: 240px;
+  height: 115px;
+  transform: translate(-50%, -50%) rotate(-48deg);
+
+  border-color: rgba(124, 58, 237, 0.15);
+  border-style: dashed;
+}
+
+.is-tactical .auth-orbit {
+  border-color: rgba(167, 139, 250, 0.25);
+}
+
+.is-tactical .auth-orbit-middle {
+  border-color: rgba(56, 189, 248, 0.25);
+}
+
+.orbit-node {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+  background: var(--auth-primary);
+
+  border: 2px solid var(--auth-background);
+  box-shadow: 0 0 12px rgba(124, 58, 237, 0.4);
+}
+
+.orbit-node-one {
+  top: 13%;
+  left: 16%;
+}
+
+.orbit-node-two {
+  right: 12%;
+  bottom: 15%;
+
+  background: var(--auth-blue);
+}
+
+.orbit-node-three {
+  top: 12%;
+  right: 21%;
+
+  background: var(--auth-blue);
+}
+
+/* ---------------------------------------------------------
+   07. ENGINE CORE
+--------------------------------------------------------- */
+
+.auth-engine-core {
+  position: relative;
+
+  width: 245px;
+  height: 250px;
+
+  transform-style: preserve-3d;
+  transform: rotateX(54deg) rotateZ(-35deg);
+
+  z-index: 2;
+}
+
+.engine-shadow {
+  position: absolute;
+  width: 220px;
+  height: 160px;
+
+  left: 13px;
+  top: 110px;
+
+  border-radius: 50%;
+
+  background: rgba(42, 30, 83, 0.16);
+  filter: blur(20px);
+
+  transform: translateZ(-50px);
+}
+
+.engine-platform {
+  position: absolute;
+  left: 25px;
+
+  width: 195px;
+  height: 155px;
+
+  border-radius: 25px;
+
+  transform: rotateX(60deg);
+
+  background:
+    linear-gradient(
+      145deg,
+      #fdfdff 0%,
+      #dfe4f1 50%,
+      #aeb8ce 100%
+    );
+
+  border: 1px solid rgba(105, 91, 156, 0.35);
+
+  box-shadow:
+    inset 0 2px 5px rgba(255, 255, 255, 0.9),
+    0 10px 18px rgba(52, 47, 91, 0.16);
+}
+
+.engine-platform-bottom {
+  top: 72px;
+  transform: rotateX(60deg) translateZ(-24px);
+  background: linear-gradient(145deg, #b5bfd2, #7d8ba6);
+}
+
+.engine-platform-middle {
+  top: 51px;
+  transform: rotateX(60deg) translateZ(0);
+}
+
+.engine-platform-top {
+  top: 30px;
+  transform: rotateX(60deg) translateZ(23px);
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #e9e8f8 58%,
+      #b8b4d5
+    );
+
+  border-color: rgba(124, 58, 237, 0.35);
+}
+
+.is-tactical .engine-platform {
+  background:
+    linear-gradient(
+      145deg,
+      #66748d,
+      #35435c 55%,
+      #253047
+    );
+
+  border-color: #8793ad;
+}
+
+.is-tactical .engine-platform-bottom {
+  background: linear-gradient(145deg, #45536c, #26334a);
+}
+
+.is-tactical .engine-platform-top {
+  background: linear-gradient(145deg, #71809b, #45516d);
+}
+
+/* Central shaft */
+
+.engine-shaft {
+  position: absolute;
+  width: 37px;
+  height: 112px;
+
+  left: 104px;
+  top: 45px;
+
+  z-index: 5;
+
+  border-radius: 9px;
+
+  transform: translateZ(42px);
+
+  background:
+    linear-gradient(
+      90deg,
+      #818ca4,
+      #f9fbff 35%,
+      #aeb8cc 72%,
+      #64728e
+    );
+
+  border: 1px solid rgba(83, 91, 119, 0.5);
+
+  box-shadow: 0 8px 14px rgba(39, 35, 66, 0.2);
+}
+
+.engine-shaft-inner {
+  position: absolute;
+  inset: 7px 10px;
+
+  border-radius: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #5b21b6,
+    #a78bfa,
+    #6d28d9
+  );
+}
+
+/* Gears */
+
+.engine-gear {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  z-index: 7;
+
+  background:
+    repeating-conic-gradient(
+      from 0deg,
+      #aeb8cd 0deg 10deg,
+      #e8ecf5 10deg 20deg
+    );
+
+  border: 5px solid #818ca5;
+
+  box-shadow:
+    inset 0 0 0 4px rgba(255, 255, 255, 0.6),
+    0 8px 16px rgba(40, 35, 75, 0.25);
+}
+
+.gear-large {
+  width: 108px;
+  height: 108px;
+  top: 52px;
+  left: 70px;
+
+  transform: translateZ(65px);
+}
+
+.gear-small {
+  width: 61px;
+  height: 61px;
+  top: 115px;
+  left: 155px;
+
+  transform: translateZ(68px);
+
+  background:
+    repeating-conic-gradient(
+      #38bdf8 0deg 12deg,
+      #b9e9fa 12deg 24deg
+    );
+
+  border-color: #6b9bb7;
+}
+
+.is-tactical .engine-gear {
+  background:
+    repeating-conic-gradient(
+      #8796b1 0deg 10deg,
+      #d1d8e8 10deg 20deg
+    );
+}
+
+.is-tactical .gear-small {
+  background:
+    repeating-conic-gradient(
+      #2699c7 0deg 12deg,
+      #a6dff5 12deg 24deg
+    );
+}
+
+.gear-center {
+  width: 42%;
+  height: 42%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(145deg, #5b21b6, #8b5cf6);
+  border: 4px solid #e5e7f3;
+
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.gear-center div {
+  width: 34%;
+  height: 34%;
+
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.gear-tooth {
+  position: absolute;
+  width: 15px;
+  height: 12px;
+
+  background: #aeb8cd;
+  border-radius: 3px;
+}
+
+.tooth-1 { top: -9px; left: 42px; }
+.tooth-2 { top: 10px; right: -10px; transform: rotate(45deg); }
+.tooth-3 { right: -10px; bottom: 13px; transform: rotate(90deg); }
+.tooth-4 { bottom: -9px; left: 42px; }
+.tooth-5 { bottom: 13px; left: -10px; transform: rotate(90deg); }
+.tooth-6 { top: 10px; left: -10px; transform: rotate(45deg); }
+.tooth-7 { top: 22px; right: -8px; transform: rotate(65deg); }
+.tooth-8 { bottom: 22px; left: -8px; transform: rotate(65deg); }
+
+/* Engine ring */
+
+.engine-ring {
+  position: absolute;
+  width: 147px;
+  height: 147px;
+
+  left: 49px;
+  top: 30px;
+
+  border-radius: 50%;
+  border: 8px solid rgba(124, 58, 237, 0.48);
+
+  transform: translateZ(48px);
+
+  box-shadow:
+    0 0 0 5px rgba(124, 58, 237, 0.08),
+    inset 0 0 12px rgba(124, 58, 237, 0.14);
+}
+
+.engine-ring-inner {
+  position: absolute;
+  inset: 10px;
+
+  border: 2px dashed rgba(56, 189, 248, 0.85);
+  border-radius: 50%;
+}
+
+.engine-component {
+  position: absolute;
+  z-index: 8;
+
+  border-radius: 7px;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #a9b5cc
+  );
+
+  border: 1px solid #7c8ba7;
+
+  box-shadow: 0 5px 10px rgba(35, 35, 70, 0.2);
+}
+
+.component-left {
+  width: 24px;
+  height: 38px;
+  top: 63px;
+  left: 23px;
+  transform: translateZ(52px);
+}
+
+.component-right {
+  width: 24px;
+  height: 38px;
+  top: 63px;
+  right: 20px;
+  transform: translateZ(52px);
+}
+
+.component-top {
+  width: 45px;
+  height: 20px;
+  top: 13px;
+  left: 100px;
+  transform: translateZ(52px);
+}
+
+.engine-core-light {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+
+  top: 91px;
+  left: 111px;
+
+  z-index: 9;
+
+  border-radius: 50%;
+
+  background: #38bdf8;
+
+  box-shadow:
+    0 0 12px rgba(56, 189, 248, 0.8),
+    0 0 28px rgba(56, 189, 248, 0.35);
+
+  transform: translateZ(100px);
+}
+
+/* ---------------------------------------------------------
+   08. FLOATING INFORMATION CARDS
+--------------------------------------------------------- */
+
+.auth-floating-card {
+  position: absolute;
+  z-index: 10;
+
+  padding: 14px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: 14px;
+
+  box-shadow:
+    0 14px 35px rgba(38, 35, 67, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.is-tactical .auth-floating-card {
+  background: rgba(31, 41, 59, 0.94);
+  border-color: rgba(167, 139, 250, 0.23);
+
+  box-shadow:
+    0 14px 35px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.auth-doc-card {
+  width: 183px;
+  top: 2%;
+  left: 0;
+}
+
+.auth-ar-card {
+  width: 173px;
+  top: 5%;
+  right: 0;
+}
+
+.auth-progress-card {
+  width: 190px;
+  right: 1%;
+  bottom: 4%;
+}
+
+.floating-card-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.floating-card-icon {
+  width: 31px;
+  height: 31px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.floating-card-icon.purple {
+  color: #7040c5;
+  background: rgba(124, 58, 237, 0.12);
+}
+
+.floating-card-icon.pink {
+  color: #0284c7;
+  background: rgba(56, 189, 248, 0.13);
+}
+
+.floating-card-icon.blue {
+  color: #0284c7;
+  background: rgba(56, 189, 248, 0.13);
+}
+
+.floating-card-label {
+  color: var(--auth-text-secondary);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.floating-card-live {
+  width: 7px;
+  height: 7px;
+
+  margin-left: auto;
+
+  border-radius: 50%;
+  background: #16a36a;
+
+  box-shadow: 0 0 8px rgba(22, 163, 106, 0.45);
+}
+
+/* Documentation blueprint */
+
+.doc-blueprint {
+  height: 80px;
+  margin-top: 12px;
+  padding: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(124, 58, 237, 0.06),
+      rgba(56, 189, 248, 0.06)
+    );
+}
+
+.doc-blueprint-shape {
+  position: relative;
+
+  width: 45px;
+  height: 47px;
+
+  border: 1px solid #9270d7;
+  border-radius: 4px;
+
+  transform: skewY(-8deg);
+}
+
+.doc-blueprint-shape span {
+  position: absolute;
+  display: block;
+
+  width: 10px;
+  height: 10px;
+
+  border: 1px solid #38bdf8;
+  border-radius: 2px;
+}
+
+.doc-blueprint-shape span:nth-child(1) {
+  top: 7px;
+  left: 7px;
+}
+
+.doc-blueprint-shape span:nth-child(2) {
+  top: 7px;
+  right: 7px;
+}
+
+.doc-blueprint-shape span:nth-child(3) {
+  bottom: 7px;
+  left: 17px;
+}
+
+.doc-blueprint-lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.doc-blueprint-lines i {
+  height: 4px;
+  border-radius: 5px;
+  background: rgba(124, 58, 237, 0.27);
+}
+
+.doc-blueprint-lines i:nth-child(1) { width: 90%; }
+.doc-blueprint-lines i:nth-child(2) { width: 70%; }
+.doc-blueprint-lines i:nth-child(3) { width: 82%; }
+.doc-blueprint-lines i:nth-child(4) { width: 54%; }
+
+.floating-card-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  margin-top: 10px;
+}
+
+.floating-card-caption strong {
+  color: var(--auth-text);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.floating-card-caption small {
+  color: var(--auth-text-muted);
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.9px;
+}
+
+/* AR scanning visual */
+
+.ar-scan-visual {
+  position: relative;
+
+  height: 83px;
+  margin-top: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(56, 189, 248, 0.09),
+      rgba(124, 58, 237, 0.07)
+    );
+}
+
+.ar-scan-ring {
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px dashed var(--auth-blue);
+  border-radius: 50%;
+}
+
+.ar-scan-object {
+  color: var(--auth-primary);
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: var(--auth-surface);
+  box-shadow: 0 5px 14px rgba(124, 58, 237, 0.15);
+}
+
+.ar-scan-line {
+  position: absolute;
+  width: 80%;
+  height: 1px;
+
+  top: 50%;
+  left: 10%;
+
+  background: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 0 7px rgba(56, 189, 248, 0.6);
+}
+
+/* Learning progress */
+
+.progress-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: var(--auth-text-secondary);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.progress-card-value {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+
+  margin: 13px 0 9px;
+}
+
+.progress-card-value strong {
+  color: var(--auth-primary);
+
+  font-size: 28px;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.progress-card-value span {
+  color: var(--auth-text-muted);
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.progress-track {
+  height: 6px;
+  overflow: hidden;
+
+  border-radius: 20px;
+  background: var(--auth-border);
+}
+
+.progress-track span {
+  display: block;
+
+  width: 66%;
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: linear-gradient(
+    90deg,
+    var(--auth-primary),
+    var(--auth-blue)
+  );
+}
+
+.progress-card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-top: 11px;
+
+  color: var(--auth-success);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------
+   09. FLOATING TOOL ICONS
+--------------------------------------------------------- */
+
+.auth-tool-orb {
+  position: absolute;
+  z-index: 6;
+
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--auth-primary);
+  background: var(--auth-surface);
+
+  border: 1px solid var(--auth-border);
+  border-radius: 13px;
+
+  box-shadow: var(--auth-shadow-soft);
+}
+
+.auth-tool-one {
+  top: 46%;
+  left: 3%;
+}
+
+.auth-tool-two {
+  top: 57%;
+  right: 3%;
+
+  color: var(--auth-blue-dark);
+}
+
+.auth-tool-three {
+  bottom: 1%;
+  left: 20%;
+}
+
+.auth-stage-label {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  transform: translateX(-50%);
+
+  color: var(--auth-text-muted);
+
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+
+  white-space: nowrap;
+}
+
+.stage-label-line {
+  width: 25px;
+  height: 1px;
+  background: var(--auth-primary);
+}
+
+/* ---------------------------------------------------------
+   10. VISUAL FEATURE STRIP
+--------------------------------------------------------- */
+
+.auth-visual-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 14px;
+
+  max-width: 620px;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--auth-border);
+}
+
+.visual-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.visual-feature-icon {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  color: var(--auth-primary);
+
+  background: rgba(124, 58, 237, 0.08);
+  border-radius: 10px;
+}
+
+.visual-feature > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.visual-feature strong {
+  color: var(--auth-text);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.visual-feature small {
+  color: var(--auth-text-muted);
+  font-size: 9px;
+}
+
+.visual-feature-divider {
+  width: 1px;
+  height: 30px;
+  flex-shrink: 0;
+  background: var(--auth-border);
+}
+
+/* ---------------------------------------------------------
+   11. RIGHT AUTHENTICATION SECTION
+--------------------------------------------------------- */
+
+.auth-form-section {
+  position: relative;
+
+  width: 100%;
+  max-width: 500px;
+  justify-self: end;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-form-decoration {
+  position: absolute;
+  z-index: -1;
+
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.auth-form-decoration-one {
+  width: 180px;
+  height: 180px;
+
+  top: -60px;
+  right: -60px;
+
+  background: rgba(124, 58, 237, 0.07);
+  filter: blur(40px);
+}
+
+.auth-form-decoration-two {
+  width: 140px;
+  height: 140px;
+
+  bottom: 5%;
+  left: -60px;
+
+  background: rgba(56, 189, 248, 0.08);
+  filter: blur(40px);
+}
+
+.auth-form-shell {
+  position: relative;
+
+  width: 100%;
+  padding: clamp(26px, 3vw, 38px);
+
+  background: var(--auth-surface);
+
+  border: 1px solid var(--auth-border);
+  border-radius: var(--auth-radius-lg);
+
+  box-shadow: var(--auth-shadow);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ---------------------------------------------------------
+   12. FORM TOP LINE
+--------------------------------------------------------- */
+
+.auth-form-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  padding-bottom: 19px;
+  border-bottom: 1px solid var(--auth-border);
+}
+
+.auth-form-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--auth-text-secondary);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.auth-form-step-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: var(--auth-success);
+
+  box-shadow: 0 0 8px rgba(22, 163, 106, 0.35);
+}
+
+.auth-form-version {
+  color: var(--auth-text-muted);
+
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+}
+
+/* ---------------------------------------------------------
+   13. FORM HEADING
+--------------------------------------------------------- */
+
+.auth-form-heading {
+  margin: 27px 0 23px;
+}
+
+.auth-form-eyebrow {
+  margin-bottom: 11px;
+
+  color: var(--auth-primary);
+
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.7px;
+}
+
+.auth-form-heading h2,
+.auth-success-state h2 {
+  margin: 0;
+
+  color: var(--auth-text);
+
+  font-size: clamp(30px, 3vw, 39px);
+  font-weight: 850;
+  line-height: 1.13;
+  letter-spacing: -1.4px;
+}
+
+.auth-form-heading h2 span,
+.auth-success-state h2 span {
+  color: var(--auth-primary);
+}
+
+.auth-form-heading p,
+.auth-success-state > p {
+  margin: 13px 0 0;
+
+  color: var(--auth-text-secondary);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ---------------------------------------------------------
+   14. LOGIN / SIGNUP SWITCH
+--------------------------------------------------------- */
+
+.auth-mode-switch {
+  position: relative;
+
+  height: 47px;
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  margin-bottom: 22px;
+  padding: 4px;
+
+  background: var(--auth-surface-soft);
+  border: 1px solid var(--auth-border);
+  border-radius: 11px;
+}
+
+.auth-mode-switch button {
+  position: relative;
+  z-index: 2;
+
+  border: none;
+  border-radius: 8px;
+
+  color: var(--auth-text-secondary);
+  background: transparent;
+
+  font-size: 12px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.auth-mode-switch button.active {
+  color: #ffffff;
+}
+
+.auth-mode-indicator {
+  position: absolute;
+  z-index: 1;
+
+  top: 4px;
+  left: 4px;
+
+  width: calc(50% - 4px);
+  height: calc(100% - 8px);
+
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    var(--auth-primary),
+    var(--auth-primary-dark)
+  );
+
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2);
+
+  transition: transform 0.25s ease;
+}
+
+.auth-mode-indicator.indicator-signup {
+  transform: translateX(100%);
+}
+
+/* ---------------------------------------------------------
+   15. FORM MESSAGES
+--------------------------------------------------------- */
+
+.auth-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 12px 13px;
+  margin-bottom: 18px;
+
+  border-radius: 10px;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.auth-error {
+  color: var(--auth-danger);
+
+  background: rgba(220, 69, 69, 0.08);
+  border: 1px solid rgba(220, 69, 69, 0.2);
+}
+
+.auth-error svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ---------------------------------------------------------
+   16. FORM FIELDS
+--------------------------------------------------------- */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-field-label {
+  color: var(--auth-text-secondary);
+
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.1px;
+}
+
+.auth-input-wrap {
+  position: relative;
+
+  width: 100%;
+  min-height: 49px;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 0 14px;
+
+  color: var(--auth-text-muted);
+  background: var(--auth-surface-soft);
+
+  border: 1px solid var(--auth-border);
+  border-radius: 10px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.auth-input-wrap:focus-within {
+  border-color: var(--auth-primary);
+
+  background: var(--auth-surface);
+
+  box-shadow:
+    0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.auth-input-wrap > svg {
+  flex-shrink: 0;
+  color: var(--auth-primary);
+}
+
+.auth-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  height: 47px;
+
+  padding: 0;
+
+  color: var(--auth-text);
+  background: transparent;
+
+  border: none;
+  outline: none;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.auth-input-wrap input::placeholder {
+  color: var(--auth-text-muted);
+  opacity: 0.85;
+}
+
+.auth-input-wrap input:focus-visible {
+  outline: none;
+}
+
+/* Password visibility */
+
+.auth-password-toggle {
+  width: 30px;
+  height: 30px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  color: var(--auth-text-muted);
+  background: transparent;
+
+  border: none;
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.auth-password-toggle:hover {
+  color: var(--auth-primary);
+  background: var(--auth-surface-hover);
+}
+
+/* ---------------------------------------------------------
+   17. SUBMIT BUTTON
+--------------------------------------------------------- */
+
+.auth-submit-button {
+  width: 100%;
+  min-height: 51px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 5px;
+  padding: 13px 18px;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    115deg,
+    #7c3aed 0%,
+    #6529c5 55%,
+    #4f46e5 100%
+  );
+
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 18px rgba(91, 33, 182, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.auth-submit-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 24px rgba(91, 33, 182, 0.3);
+
+  filter: brightness(1.08);
+}
+
+.auth-submit-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.auth-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.auth-submit-button svg {
+  flex-shrink: 0;
+}
+
+.auth-spinner {
+  animation: auth-spin 0.8s linear infinite;
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------------------------------------------------------
+   18. FORM FOOTER
+--------------------------------------------------------- */
+
+.auth-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 21px;
+  padding-top: 18px;
+
+  color: var(--auth-text-muted);
+
+  border-top: 1px solid var(--auth-border);
+
+  font-size: 10px;
+}
+
+.auth-footer-shield {
+  display: flex;
+  align-items: center;
+  color: var(--auth-success);
+}
+
+.auth-form-footer strong {
+  color: var(--auth-text-secondary);
+  font-weight: 750;
+}
+
+/* ---------------------------------------------------------
+   19. SIGN IN / SIGN UP SWITCH COPY
+--------------------------------------------------------- */
+
+.auth-switch-copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+
+  margin-top: 17px;
+
+  color: var(--auth-text-secondary);
+  font-size: 11px;
+}
+
+.auth-switch-copy button {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+
+  padding: 2px;
+
+  color: var(--auth-primary);
+  background: transparent;
+
+  border: none;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.auth-switch-copy button:hover {
+  color: var(--auth-blue-dark);
+}
+
+/* ---------------------------------------------------------
+   20. SUCCESS STATE
+--------------------------------------------------------- */
+
+.auth-success-state {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 20px 0 8px;
+}
+
+.auth-success-icon {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  color: var(--auth-success);
+  background: rgba(22, 163, 106, 0.1);
+
+  border: 1px solid rgba(22, 163, 106, 0.2);
+  border-radius: 18px;
+}
+
+.auth-success-state .auth-form-eyebrow {
+  margin-bottom: 12px;
+}
+
+.auth-success-state h2 {
+  font-size: clamp(29px, 3vw, 37px);
+}
+
+.auth-success-state > p {
+  margin-bottom: 22px;
+}
+
+.auth-setup-link {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 13px 16px;
+  margin-bottom: 12px;
+
+  color: var(--auth-primary);
+
+  background: rgba(124, 58, 237, 0.08);
+
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.auth-setup-link:hover {
+  background: rgba(124, 58, 237, 0.14);
+  border-color: var(--auth-primary);
+}
+
+.auth-success-state .auth-submit-button {
+  margin-top: 8px;
+}
+
+/* ---------------------------------------------------------
+   21. BOTTOM COPYRIGHT
+--------------------------------------------------------- */
+
+.auth-form-bottom {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin-top: 19px;
+
+  color: var(--auth-text-muted);
+
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.auth-bottom-separator {
+  width: 3px;
+  height: 3px;
+
+  border-radius: 50%;
+  background: var(--auth-primary);
+}
+
+/* ---------------------------------------------------------
+   22. TABLET RESPONSIVE
+--------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .x2-auth-header,
+  .x2-auth-main {
+    width: 90%;
+  }
+
+  .x2-auth-main {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(350px, 0.9fr);
+
+    gap: 35px;
+  }
+
+  .auth-visual-heading h1 {
+    font-size: clamp(37px, 4.5vw, 51px);
+  }
+
+  .auth-3d-stage {
+    height: 365px;
+  }
+
+  .auth-orbit-outer {
+    width: 310px;
+  }
+
+  .auth-orbit-middle {
+    width: 275px;
+  }
+
+  .auth-doc-card {
+    width: 165px;
+  }
+
+  .auth-ar-card {
+    width: 155px;
+  }
+
+  .auth-progress-card {
+    width: 170px;
+  }
+
+  .auth-floating-card {
+    padding: 11px;
+  }
+
+  .auth-form-shell {
+    padding: 28px;
+  }
+}
+
+/* ---------------------------------------------------------
+   23. SMALL TABLET
+--------------------------------------------------------- */
+
+@media (max-width: 850px) {
+  .x2-auth-header {
+    width: 90%;
+    height: 76px;
+  }
+
+  .x2-auth-main {
+    width: 90%;
+
+    grid-template-columns: 1fr;
+    gap: 35px;
+
+    padding-top: 20px;
+    padding-bottom: 40px;
+  }
+
+  .auth-visual-section {
+    align-items: center;
+    text-align: center;
+  }
+
+  .auth-visual-heading {
+    max-width: 570px;
+  }
+
+  .auth-visual-heading h1 {
+    font-size: clamp(39px, 7vw, 55px);
+  }
+
+  .auth-visual-heading p {
+    margin: 0 auto;
+  }
+
+  .auth-3d-stage {
+    width: 100%;
+    max-width: 580px;
+    height: 400px;
+  }
+
+  .auth-visual-bottom {
+    width: 100%;
+    max-width: 580px;
+  }
+
+  .auth-form-section {
+    width: 100%;
+    max-width: 520px;
+    justify-self: center;
+  }
+
+  .auth-stage-label {
+    bottom: 0;
+  }
+}
+
+/* ---------------------------------------------------------
+   24. MOBILE RESPONSIVE
+--------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  .x2-auth-header {
+    width: 92%;
+    height: 70px;
+  }
+
+  .x2-auth-logo img {
+    height: 35px;
+    max-width: 150px;
+  }
+
+  .x2-auth-theme-toggle {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+  }
+
+  .x2-auth-main {
+    width: 92%;
+    gap: 27px;
+    padding-top: 17px;
+    padding-bottom: 28px;
+  }
+
+  .auth-visual-heading {
+    margin-bottom: 0;
+  }
+
+  .auth-eyebrow {
+    padding: 8px 11px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .auth-visual-heading h1 {
+    margin-top: 19px;
+
+    font-size: clamp(35px, 10vw, 45px);
+    letter-spacing: -1.7px;
+  }
+
+  .auth-visual-heading p {
+    max-width: 360px;
+    font-size: 12px;
+  }
+
+  .auth-3d-stage {
+    height: 315px;
+    max-width: 420px;
+    transform: scale(0.92);
+    transform-origin: center;
+    margin: -5px 0;
+  }
+
+  .auth-orbit-outer {
+    width: 280px;
+    height: 155px;
+  }
+
+  .auth-orbit-middle {
+    width: 235px;
+    height: 125px;
+  }
+
+  .auth-orbit-inner {
+    width: 195px;
+  }
+
+  .auth-engine-core {
+    transform: scale(0.78) rotateX(54deg) rotateZ(-35deg);
+  }
+
+  .auth-doc-card {
+    width: 143px;
+    top: 1%;
+    left: 0;
+  }
+
+  .auth-ar-card {
+    width: 137px;
+    top: 2%;
+    right: 0;
+  }
+
+  .auth-progress-card {
+    width: 152px;
+    right: 0;
+    bottom: 4%;
+  }
+
+  .auth-floating-card {
+    padding: 9px;
+    border-radius: 11px;
+  }
+
+  .floating-card-label {
+    font-size: 7px;
+  }
+
+  .floating-card-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+  .doc-blueprint {
+    height: 65px;
+    padding: 7px;
+    gap: 8px;
+  }
+
+  .doc-blueprint-shape {
+    width: 35px;
+    height: 40px;
+  }
+
+  .ar-scan-visual {
+    height: 65px;
+  }
+
+  .floating-card-caption strong {
+    font-size: 9px;
+  }
+
+  .floating-card-caption small {
+    font-size: 7px;
+  }
+
+  .progress-card-value strong {
+    font-size: 23px;
+  }
+
+  .auth-tool-orb {
+    width: 34px;
+    height: 34px;
+  }
+
+  .auth-tool-orb svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .auth-tool-one {
+    left: 1%;
+  }
+
+  .auth-tool-two {
+    right: 1%;
+  }
+
+  .auth-stage-label {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+  }
+
+  .auth-visual-bottom {
+    gap: 8px;
+    padding-top: 13px;
+  }
+
+  .visual-feature {
+    gap: 6px;
+  }
+
+  .visual-feature-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
+  .visual-feature-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .visual-feature strong {
+    font-size: 9px;
+  }
+
+  .visual-feature small {
+    font-size: 7px;
+  }
+
+  .visual-feature-divider {
+    height: 25px;
+  }
+
+  .auth-form-section {
+    max-width: 100%;
+  }
+
+  .auth-form-shell {
+    padding: 23px 19px;
+    border-radius: 17px;
+  }
+
+  .auth-form-topline {
+    padding-bottom: 15px;
+  }
+
+  .auth-form-step {
+    font-size: 8px;
+  }
+
+  .auth-form-version {
+    font-size: 8px;
+  }
+
+  .auth-form-heading {
+    margin: 22px 0 19px;
+  }
+
+  .auth-form-heading h2,
+  .auth-success-state h2 {
+    font-size: 32px;
+  }
+
+  .auth-form-heading p,
+  .auth-success-state > p {
+    font-size: 11px;
+  }
+
+  .auth-form {
+    gap: 15px;
+  }
+
+  .auth-input-wrap {
+    min-height: 47px;
+  }
+
+  .auth-input-wrap input {
+    height: 45px;
+    font-size: 11px;
+  }
+
+  .auth-submit-button {
+    min-height: 48px;
+  }
+
+  .auth-form-bottom {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+}
+
+/* ---------------------------------------------------------
+   25. VERY SMALL MOBILE
+--------------------------------------------------------- */
+
+@media (max-width: 380px) {
+  .x2-auth-main,
+  .x2-auth-header {
+    width: 94%;
+  }
+
+  .auth-3d-stage {
+    height: 280px;
+    transform: scale(0.86);
+    margin: -14px 0;
+  }
+
+  .auth-doc-card {
+    width: 128px;
+  }
+
+  .auth-ar-card {
+    width: 123px;
+  }
+
+  .auth-progress-card {
+    width: 140px;
+  }
+
+  .auth-floating-card {
+    padding: 7px;
+  }
+
+  .auth-visual-bottom {
+    gap: 5px;
+  }
+
+  .visual-feature {
+    gap: 4px;
+  }
+
+  .visual-feature-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .visual-feature strong {
+    font-size: 8px;
+  }
+
+  .visual-feature small {
+    font-size: 6px;
+  }
+
+  .auth-form-shell {
+    padding: 20px 15px;
+  }
+
+  .auth-form-heading h2,
+  .auth-success-state h2 {
+    font-size: 29px;
+  }
+}
+
+/* ---------------------------------------------------------
+   26. REDUCED MOTION ACCESSIBILITY
+--------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .x2-auth-page *,
+  .x2-auth-page *::before,
+  .x2-auth-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------------------------------------------------------
+   27. SHORT SCREEN HEIGHT
+--------------------------------------------------------- */
+
+@media (min-width: 851px) and (max-height: 780px) {
+  .x2-auth-header {
+    height: 70px;
+  }
+
+  .x2-auth-main {
+    padding-top: 15px;
+    padding-bottom: 22px;
+  }
+
+  .auth-visual-heading h1 {
+    margin-top: 17px;
+    font-size: clamp(36px, 3.7vw, 49px);
+  }
+
+  .auth-3d-stage {
+    height: 320px;
+  }
+
+  .auth-form-shell {
+    padding: 25px 30px;
+  }
+
+  .auth-form-heading {
+    margin: 20px 0 17px;
+  }
+
+  .auth-form {
+    gap: 13px;
+  }
+}
+
+/* =========================================================
+   X2-iDoc — PROFESSIONAL 3D MOTION SYSTEM
+========================================================= */
+
+/* ---------------------------------------------------------
+   01. CENTRAL 3D ENGINE MOVEMENT
+--------------------------------------------------------- */
+
+.auth-engine-core {
+  transform-origin: center center;
+  animation: engine-perspective 12s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes engine-perspective {
+  0%, 100% {
+    transform: rotateX(54deg) rotateZ(-35deg);
+  }
+
+  50% {
+    transform: rotateX(58deg) rotateZ(-25deg);
+  }
+}
+
+/* ---------------------------------------------------------
+   02. ORBITAL RINGS ROTATION
+--------------------------------------------------------- */
+
+.auth-orbit-outer {
+  animation: orbit-outer-rotation 28s linear infinite;
+  will-change: transform;
+}
+
+.auth-orbit-middle {
+  animation: orbit-middle-rotation 22s linear infinite;
+  will-change: transform;
+}
+
+.auth-orbit-inner {
+  animation: orbit-inner-rotation 18s linear infinite;
+  will-change: transform;
+}
+
+@keyframes orbit-outer-rotation {
+  from {
+    transform: translate(-50%, -50%) rotate(-22deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(338deg);
+  }
+}
+
+@keyframes orbit-middle-rotation {
+  from {
+    transform: translate(-50%, -50%) rotate(34deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(-326deg);
+  }
+}
+
+@keyframes orbit-inner-rotation {
+  from {
+    transform: translate(-50%, -50%) rotate(-48deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(312deg);
+  }
+}
+
+/* ---------------------------------------------------------
+   03. FLOATING TECHNICAL INFORMATION CARDS
+--------------------------------------------------------- */
+
+.auth-floating-card {
+  animation: floating-card-motion 5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.auth-doc-card {
+  animation-delay: 0s;
+}
+
+.auth-ar-card {
+  animation-delay: -1.7s;
+}
+
+.auth-progress-card {
+  animation-delay: -3.2s;
+}
+
+@keyframes floating-card-motion {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+/* ---------------------------------------------------------
+   04. ORBIT NODES ENERGY PULSE
+--------------------------------------------------------- */
+
+.orbit-node {
+  animation: orbit-node-pulse 2.8s ease-in-out infinite;
+}
+
+.orbit-node-two {
+  animation-delay: 0.8s;
+}
+
+.orbit-node-three {
+  animation-delay: 1.5s;
+}
+
+@keyframes orbit-node-pulse {
+  0%, 100% {
+    opacity: 0.7;
+    box-shadow: 0 0 7px rgba(56, 189, 248, 0.25);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow:
+      0 0 12px rgba(56, 189, 248, 0.8),
+      0 0 24px rgba(124, 58, 237, 0.3);
+  }
+}
+
+/* ---------------------------------------------------------
+   05. ENGINE CORE LIGHT
+--------------------------------------------------------- */
+
+.engine-core-light {
+  animation: engine-energy-pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes engine-energy-pulse {
+  0%, 100% {
+    opacity: 0.65;
+    box-shadow:
+      0 0 10px rgba(56, 189, 248, 0.5),
+      0 0 20px rgba(56, 189, 248, 0.2);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow:
+      0 0 18px rgba(56, 189, 248, 1),
+      0 0 38px rgba(56, 189, 248, 0.55),
+      0 0 55px rgba(124, 58, 237, 0.3);
+  }
+}
+
+/* ---------------------------------------------------------
+   06. AR SCANNING LASER
+--------------------------------------------------------- */
+
+.ar-scan-line {
+  animation: ar-laser-scan 3s ease-in-out infinite;
+}
+
+@keyframes ar-laser-scan {
+  0%, 100% {
+    top: 18%;
+    opacity: 0.25;
+  }
+
+  50% {
+    top: 82%;
+    opacity: 1;
+  }
+}
+
+.ar-scan-ring {
+  animation: ar-ring-pulse 4s ease-in-out infinite;
+}
+
+@keyframes ar-ring-pulse {
+  0%, 100% {
+    transform: scale(0.94);
+    border-color: rgba(56, 189, 248, 0.5);
+  }
+
+  50% {
+    transform: scale(1.06);
+    border-color: rgba(56, 189, 248, 1);
+  }
+}
+
+/* ---------------------------------------------------------
+   07. FLOATING ENGINEERING TOOL ICONS
+--------------------------------------------------------- */
+
+.auth-tool-orb {
+  animation: tool-orb-float 4s ease-in-out infinite;
+}
+
+.auth-tool-one {
+  animation-delay: 0s;
+}
+
+.auth-tool-two {
+  animation-delay: -1.3s;
+}
+
+.auth-tool-three {
+  animation-delay: -2.6s;
+}
+
+@keyframes tool-orb-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(4deg);
+  }
+}
+
+/* ---------------------------------------------------------
+   08. BACKGROUND AURA
+--------------------------------------------------------- */
+
+.auth-stage-aura {
+  animation: stage-aura-pulse 6s ease-in-out infinite;
+}
+
+@keyframes stage-aura-pulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+/* ---------------------------------------------------------
+   09. PARTICLE MOTION
+--------------------------------------------------------- */
+
+.auth-particle {
+  animation: particle-float 7s ease-in-out infinite;
+}
+
+.auth-particle:nth-child(3n) {
+  animation-delay: -2s;
+}
+
+.auth-particle:nth-child(3n + 1) {
+  animation-delay: -4s;
+}
+
+@keyframes particle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: translate3d(0, -13px, 0);
+    opacity: 0.65;
+  }
+}
+
+/* ---------------------------------------------------------
+   10. MOBILE ENGINE RESPONSIVE ANIMATION
+--------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  .auth-engine-core {
+    animation: mobile-engine-perspective 12s ease-in-out infinite;
+  }
+
+  @keyframes mobile-engine-perspective {
+    0%, 100% {
+      transform: scale(0.78) rotateX(54deg) rotateZ(-35deg);
+    }
+
+    50% {
+      transform: scale(0.78) rotateX(58deg) rotateZ(-25deg);
+    }
+  }
+}
+
+@media (max-width: 380px) {
+  .auth-engine-core {
+    animation: small-engine-perspective 12s ease-in-out infinite;
+  }
+
+  @keyframes small-engine-perspective {
+    0%, 100% {
+      transform: scale(0.7) rotateX(54deg) rotateZ(-35deg);
+    }
+
+    50% {
+      transform: scale(0.7) rotateX(58deg) rotateZ(-25deg);
+    }
+  }
+}
+
+/* ---------------------------------------------------------
+   11. ACCESSIBILITY
+--------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-engine-core,
+  .auth-orbit,
+  .auth-floating-card,
+  .orbit-node,
+  .engine-core-light,
+  .ar-scan-line,
+  .ar-scan-ring,
+  .auth-tool-orb,
+  .auth-stage-aura,
+  .auth-particle {
+    animation: none !important;
+  }
+} 
+.x2-auth-logo {
+  width: 360px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  overflow: visible;
+}
+
+.x2-auth-logo .x2-logo {
+  width: 280px;
+  height: 100px;
+  max-width: none;
+  object-fit: contain;
+  object-position: left center;
+  transform: translateY(-4px);
+}

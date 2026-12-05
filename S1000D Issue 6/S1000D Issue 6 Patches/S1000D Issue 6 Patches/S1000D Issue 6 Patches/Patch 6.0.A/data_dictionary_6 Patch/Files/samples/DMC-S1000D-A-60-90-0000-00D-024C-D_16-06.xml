@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <harnessGroup>
+      <harnessAlts>
+         <harness applicRefId="app-0001">
+            <harnessIdent>Lamp1</harnessIdent>
+            <harnessInfo>
+               <partNumber>Front light_501</partNumber>
+               <harnessVariantIdent>501</harnessVariantIdent>
+               <harnessVariantIssue>A</harnessVariantIssue>
+               <harnessName>Front light harness</harnessName>
+               <emcCode>LS3</emcCode>
+               <temperature>
+                  <minTemperature unitOfMeasure="degC">-10</minTemperature>
+               </temperature>
+               <sleeveGroup>
+                  <sleeve>
+                     <partNumber>SPN1234</partNumber>
+                  </sleeve>
+                  <sleeve>
+                     <partNumber>SPN4321</partNumber>
+                  </sleeve>
+               </sleeveGroup>
+            </harnessInfo>
+            <routing>...</routing>
+            <responsiblePartnerCompany enterpriseCode="U8025"/>
+         </harness>
+         <harness applicRefId="app-0002">
+            <harnessIdent>Lamp2</harnessIdent>
+            <harnessInfo>
+               <partNumber>Rear light_503</partNumber>
+               <harnessVariantIdent>503</harnessVariantIdent>
+               <harnessVariantIssue>A</harnessVariantIssue>
+               <harnessName>Rear light harness</harnessName>
+               <emcCode>LS3</emcCode>
+               <harnessEnvironment hydraulicFlag="1"/>
+            </harnessInfo>
+            <responsiblePartnerCompany enterpriseCode="U8025"/>
+         </harness>
+      </harnessAlts>
+   </harnessGroup>
+</wiringData>

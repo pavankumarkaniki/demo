@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<detectedFault id="flt-0002" faultCode="NYCJD00">
+   <faultDescr>
+      <descr>The rear wheel does not operate correctly</descr>
+   </faultDescr>
+   <detectionInfo detectionType="Major">
+      <detectedLruItem>
+         <lru>
+            <name>Tire</name>
+            <identNumber>
+               <manufacturerCode>KT666</manufacturerCode>
+               <partAndSerialNumber>
+                  <partNumber>TIRES-010101</partNumber>
+               </partAndSerialNumber>
+            </identNumber>
+         </lru>
+      </detectedLruItem>
+   </detectionInfo>
+   <isolateDetectedFault>
+      <lruItem>
+         <lru>
+            <name>Rear wheel</name>
+            <identNumber>
+               <manufacturerCode>KZ333</manufacturerCode>
+               <partAndSerialNumber>
+                  <partNumber>WH-001</partNumber>
+               </partAndSerialNumber>
+            </identNumber>
+         </lru>
+      </lruItem>
+   </isolateDetectedFault>
+   <remarks>
+      <simplePara>Prepare the rear wheel for the removal of the tire</simplePara>
+   </remarks>
+</detectedFault>

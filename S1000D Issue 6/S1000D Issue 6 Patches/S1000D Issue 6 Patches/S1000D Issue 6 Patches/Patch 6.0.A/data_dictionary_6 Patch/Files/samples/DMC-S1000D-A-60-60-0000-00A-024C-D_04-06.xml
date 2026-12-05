@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<subCrewDrill>
+   <title>Callipers</title>
+   <crewDrillStep>
+      <challengeAndResponse>
+         <challenge>
+            <para>Link Wire</para>
+         </challenge>
+         <response>
+            <para>Firmly attached</para>
+         </response>
+      </challengeAndResponse>
+   </crewDrillStep>
+</subCrewDrill>

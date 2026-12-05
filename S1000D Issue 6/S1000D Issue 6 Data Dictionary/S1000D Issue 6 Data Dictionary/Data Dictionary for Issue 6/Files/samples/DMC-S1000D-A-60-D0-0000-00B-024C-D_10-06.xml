@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<variablePreSet>
+   <assertion>
+      <variableRef variableName="tourMistakes"/>
+      <expression>
+         <integerValue>0</integerValue>
+      </expression>
+   </assertion>
+</variablePreSet>

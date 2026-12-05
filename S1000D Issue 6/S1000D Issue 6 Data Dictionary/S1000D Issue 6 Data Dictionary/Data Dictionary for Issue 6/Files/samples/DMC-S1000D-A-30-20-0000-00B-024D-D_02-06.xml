@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecision brDecisionIdentNumber="K0378-00124" brexRuleFlag="1">
+   <brDecisionText>
+      <para>(Prohibited inclusion of the element &lt;note&gt; within the element &lt;commonInfo&gt;. Content must be authored using the element &lt;commonInfoDescrPara&gt;.) The element &lt;commonInfo&gt; has one branch that contains &lt;note&gt;, &lt;para&gt;, and &lt;commonInfoDescrPara&gt; and one branch that contains only &lt;commonInfoDescrPara&gt;. The branch containing &lt;note&gt;, &lt;para&gt;, and &lt;commonInfoDescrPara&gt; shall not be used in all except BREX DM. There it is allowed.</para>
+   </brDecisionText>
+   <brDecisionExplanation>
+      <para>Occassionally, it is necessary to include a figure (optionally with a primary title). For this reason, the titles and figures are allowed under commonInfo. </para>
+      <para>The path "//commonInfo/para" must be prohibited to prevent a &lt;para&gt; and a &lt;commonInfoDescrPara&gt; from appearing at the same level.</para>
+   </brDecisionExplanation>
+</brDecision>

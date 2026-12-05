@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqCondGroup>
+    <reqCondExternalPub>
+        <reqCond>Safely discard the horn that you removed</reqCond>
+        <externalPubRef extEntityIdent="EXT-Local_Disposal_Procedures">
+            <externalPubRefIdent>
+                <externalPubTitle>Local Disposal Procedures</externalPubTitle>
+            </externalPubRefIdent>
+        </externalPubRef>
+    </reqCondExternalPub>
+</reqCondGroup>

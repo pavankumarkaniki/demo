@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringPossibleCause id="pc3">
+   <wiringPossibleCauseFrom>
+      <functionalItemRef functionalItemNumber="4926VC"/>
+      <contactIdentification contactIdent="3"/>
+   </wiringPossibleCauseFrom>
+   <wiringPossibleCauseTo>
+      <name>ground point</name>
+   </wiringPossibleCauseTo>
+</wiringPossibleCause>

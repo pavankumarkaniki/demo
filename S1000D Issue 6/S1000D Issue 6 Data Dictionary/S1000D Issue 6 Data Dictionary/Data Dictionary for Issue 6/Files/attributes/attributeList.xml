@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataDictionary>
+   <content>
+    
+    
+      <attribute name="accessPointNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="accessPointRefType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="accessPointTypeValue" type="accessPointTypeValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="accessPointTypeValueAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="acronymType" type="acronymTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="acronymTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="actionIdentType" type="actionIdentTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="actionIdentTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="actionResponsibility" type="actionResponsibilityAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="aliasFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="align" type="alignAttType" XSD="attributes.xsd"/>
+      <attribute name="alignCaption" type="alignCaptionAttType" XSD="attributes.xsd"/>
+      <attribute name="alignCaptionEntry" type="alignCaptionEntryAttType" XSD="attributes.xsd"/>
+      <attribute name="allowedNotationFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="allowedObjectFlag" type="allowedObjectFlagAttType" XSD="attributes.xsd"/>
+      <attribute name="altCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="altCodeType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="altNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="altsName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="andOr" type="andOrAttType" XSD="attributes.xsd"/>
+      <attribute name="answerToEntry" type="answerToEntryAttType" XSD="attributes.xsd"/>
+      <attribute name="application" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="applicationStructureIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="applicationStructureName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="applicConfiguration" type="applicConfigurationAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="appliccrossreftableXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="applicDisplayClass" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="applicIdentValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="applicMapRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="applicPropertyIdent" type="xs:NCName" XSD="attributes.xsd"/>
+      <attribute name="applicPropertyType" type="applicPropertyTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="applicPropertyValue" type="applicPropertyValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="applicPropertyValues" type="applicPropertyValuesGenericAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="applicRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="applicRefIds" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="approval" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="associationType" type="associationTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="assyCode" type="assyCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="attachmentNumber" type="attachmentNumberAttType" XSD="attributes.xsd"/>
+      <attribute name="attachStoreShipPartCode" type="attachStoreShipPartCodeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="attemptMatch" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="attempts" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="authorizationIdent" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="authorizationStatusDate" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="autoPlay" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="barCodeSymbology" type="barCodeSymbologyAttType" XSD="attributes.xsd"/>
+      <attribute name="barCodeSymbologyAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="barCodeValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="booleanAction" type="booleanActionAttType" XSD="attributes.xsd"/>
+      <attribute name="booleanOperation" type="booleanOperationAttType" XSD="attributes.xsd"/>
+      <attribute name="brActionCompleted" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="brActionOwner" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="brCategoryNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="brDecisionIdentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="brDecisionPointPriority" type="brDecisionPointPriorityAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="brDecisionPointPriorityAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="brDecisionPointRefUniqueIdent"
+                 type="brDecisionPointRefUniqueIdentAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="brDecisionPointUniqueIdent" type="brDecisionPointUniqueIdentAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="brDecisionValueAllowed" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="brDecisionValueRegistered" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="brDecisionValueSelection" type="brDecisionValueSelectionAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="brdocXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="brexRuleFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="brexXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="brSeverityLevel" type="brSeverityLevelAttType" XSD="attributes.xsd"/>
+      <attribute name="brSeverityLevelAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="brStatus" type="brStatusAttType" XSD="attributes.xsd"/>
+      <attribute name="brStatusAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="cancelCaption" type="cancelCaptionAttType" XSD="attributes.xsd"/>
+      <attribute name="cancelCaptionAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="captionHeight" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="captionType" type="captionTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="captionWidth" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="cautionIdentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="cautionRefs" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="cautionType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="caveat" type="caveatAttType" XSD="attributes.xsd"/>
+      <attribute name="caveatAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="changeInfo" type="changeInfoAttType" XSD="attributes.xsd"/>
+      <attribute name="changeMark" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="changeType" type="changeTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="char" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="charoff" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="checkListCategory" type="checkListCategoryAttType" XSD="attributes.xsd"/>
+      <attribute name="checkListCategoryAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="checkListType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="checklistXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="checkSum" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="choiceSelection" type="choiceSelectionAttType" XSD="attributes.xsd"/>
+      <attribute name="choiceType" type="choiceTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerAction" type="circuitBreakerActionAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerRefType" type="circuitBreakerRefTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerRefTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerType" type="circuitBreakerTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="circuitBreakerTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="closeupDuration" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="collaredCircuitBreakerFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="colname" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="colnum" type="xs:positiveInteger" XSD="attributes.xsd"/>
+      <attribute name="color" type="colorAttType" XSD="attributes.xsd"/>
+      <attribute name="colorAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="cols" type="xs:positiveInteger" XSD="attributes.xsd"/>
+      <attribute name="colsep" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="colwidth" type="colwidthAttType" XSD="attributes.xsd"/>
+      <attribute name="commentPriorityCode" type="commentPriorityCodeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="commentPriorityCodeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="commentType" type="commentTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="commentXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="commercialClassification" type="commercialClassificationAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="commercialClassificationAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="complianceCategoryValue" type="complianceCategoryValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="comrepXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="condcrossreftableXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="condIssueNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="conditionType" type="conditionTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="condNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="condRefGroupType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="condRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="condTypeName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="condTypeRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="condValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="connectedFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="connectionType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="contactFunction" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="contactIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="contactPartNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="contactRole" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="contactType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="containerXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="contextIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="controlAuthorityRefs" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="controlAuthoritySource" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="controlAuthorityType" type="controlAuthorityTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="controlAuthorityTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="controlAuthorityValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="controlIndicatorNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="countryIsoCode" type="countryIsoCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="crewMemberType" type="crewMemberTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="crewMemberTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="crewStepCondition" type="crewStepConditionAttType" XSD="attributes.xsd"/>
+      <attribute name="crewStepConditionAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="crewXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="dataEntryFieldLength" type="xs:integer" XSD="attributes.xsd"/>
+      <attribute name="day" type="dayAttType" XSD="attributes.xsd"/>
+      <attribute name="ddnXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="defaultBrSeverityLevel" type="brSeverityLevelAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="defaultBrSeverityLevelAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="deliveredSpecificationFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="dependencyTest" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="derivativeClassificationRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="descriptXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="detectionType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="dialogSeparator" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="disassyCode" type="disassyCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="disassyCodeVariant" type="disassyCodeVariantAttType" XSD="attributes.xsd"/>
+      <attribute name="dmlEntryType" type="dmlEntryTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="dmlType" type="dmlTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="dmlXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="drillType" type="drillTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="drillTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="emphasisType" type="emphasisTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="emphasisTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="enterpriseCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="enterpriseRefType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="enterpriseType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="enumerationLabel" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="equipState" type="equipStateAttType" XSD="attributes.xsd"/>
+      <attribute name="errorMessage" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="etopsFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="exportRegulationCodeType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="exportRegulationType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="exportRole" type="exportRoleAttType" XSD="attributes.xsd"/>
+      <attribute name="extensionCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="extensionProducer" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="extEntityIdent" type="xs:ENTITY" XSD="attributes.xsd"/>
+      <attribute name="faultCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="faultPartCategory" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="faultProbability" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="faultType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="faultXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="feedbackStatus" type="feedbackStatusAttType" XSD="attributes.xsd"/>
+      <attribute name="figureNumber" type="figureNumberAttType" XSD="attributes.xsd"/>
+      <attribute name="figureNumberVariant" type="figureNumberVariantAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="fileExtension" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="fileIdent" type="fileIdentAttType" XSD="attributes.xsd"/>
+      <attribute name="fitmentCodeValue" type="fitmentCodeValueAttType" XSD="attributes.xsd"/>
+      <attribute name="footnoteMark" type="footnoteMarkAttType" XSD="attributes.xsd"/>
+      <attribute name="forCondValues" type="applicPropertyValuesGenericAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="frame" type="frameAttType" XSD="attributes.xsd"/>
+      <attribute name="from" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="frontMatterInfoType" type="frontMatterInfoTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="frontMatterInfoTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="frontMatterType" type="frontMatterTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="frontMatterTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="frontmatterXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="fullScreen" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="function" type="functionAttType" XSD="attributes.xsd"/>
+      <attribute name="functionalItemNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="functionalItemRefType" type="functionalItemRefTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="functionalItemRefTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="functionalItemType" type="functionalItemTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="functionalItemTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="functionAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="genericPartDataName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="genericPropertyFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="genericPropertyType" type="genericPropertyTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="genericPropertyTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="governmentAuthority" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="hazardousClassValue" type="hazardousClassValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="hazardousClassValueAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="hazardIdentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="hazardRefs" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="highVibrationFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="hingedFastenerFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="holeIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="hotspotTitle" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="hotspotType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="humanReadableForm" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="hydraulicFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="icnInfoItemType" type="icnInfoItemTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="icnInfoItemTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="icnmetadataXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="icnObjectIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="icnObjectName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="icnObjectTitle" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="icnObjectType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="icnResourceFileType" type="icnResourceFileTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="icnResourceFileTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="icnSourceFileType" type="icnSourceFileTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="icnSourceFileTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="id" type="xs:ID" XSD="attributes.xsd"/>
+      <attribute name="imfIdentIcn" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="incorporationStatus" type="incorporationStatusAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="indenture" type="indentureAttType" XSD="attributes.xsd"/>
+      <attribute name="independentCheck" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="indexLevelFour" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="indexLevelOne" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="indexLevelThree" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="indexLevelTwo" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="infoCode" type="infoCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="infoCodeVariant" type="infoCodeVariantAttType" XSD="attributes.xsd"/>
+      <attribute name="infoEntityIdent" type="xs:ENTITY" XSD="attributes.xsd"/>
+      <attribute name="infoEntityRefIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="initialProvisioningProjectNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="initialProvisioningProjectNumberSubject" type="xs:string"
+                 XSD="attributes.xsd"/>
+      <attribute name="initialStateFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="insertionOrder" type="insertionOrderAttType" XSD="attributes.xsd"/>
+      <attribute name="inspectionTypeCategory" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="installationIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="installationLocationType" type="installationLocationTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="installationLocationTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="internalRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="internalRefTargetType" type="internalRefTargetTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="internalRefTargetTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="inWork" type="inWorkAttType" XSD="attributes.xsd"/>
+      <attribute name="ipdXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="issueNumber" type="issueNumberAttType" XSD="attributes.xsd"/>
+      <attribute name="issueType" type="issueTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="item" type="itemAttType" XSD="attributes.xsd"/>
+      <attribute name="itemCharacteristic" type="itemCharacteristicAttType" XSD="attributes.xsd"/>
+      <attribute name="itemCharacteristicAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="itemLocationCode" type="itemLocationCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="itemOriginator" type="itemOriginatorAttType" XSD="attributes.xsd"/>
+      <attribute name="itemOriginatorAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="itemSeqNumberValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="itemVariant" type="itemVariantAttType" XSD="attributes.xsd"/>
+      <attribute name="keepWithNext" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="label" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="languageCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="languageIsoCode" type="languageIsoCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="lcName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="lcValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="learnCode" type="learnCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="learnEventCode" type="learnEventCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="learningXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="legacyOrigin" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="limitCond" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="limitTypeValue" type="limitTypeValueAttType" XSD="attributes.xsd"/>
+      <attribute name="limitUnitType" type="limitUnitTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="limitUnitTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="linkActuate" type="linkActuateAttType" XSD="attributes.xsd"/>
+      <attribute name="linkShow" type="linkShowAttType" XSD="attributes.xsd"/>
+      <attribute name="listDirection" type="listDirectionAttType" XSD="attributes.xsd"/>
+      <attribute name="listItemPrefix" type="listItemPrefixAttType" XSD="attributes.xsd"/>
+      <attribute name="listItemPrefixAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="locallySuppliedFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="lowestLevel" type="lowestLevelAttType" XSD="attributes.xsd"/>
+      <attribute name="lowestLevelAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="lsarData" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="maintLevelCode" type="maintLevelCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="maintLevelCodeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="maintPlanningType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="man" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="mandatory" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="manufacturedFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="manufacturerCodeValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="markerType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="materialCategory" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="materialSetIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="materialSetIssue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="materialUsage" type="materialUsageAttType" XSD="attributes.xsd"/>
+      <attribute name="materialUsageAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="mediaLocation" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="memorizeStepsFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="menuChoiceDefaultFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="menuChoiceFlow" type="menuChoiceFlowAttType" XSD="attributes.xsd"/>
+      <attribute name="modelIdentCode" type="modelIdentCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="modelVersionValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="modificationType" type="modificationTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="monitoredFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="month" type="monthAttType" XSD="attributes.xsd"/>
+      <attribute name="morerows" type="xs:nonNegativeInteger" XSD="attributes.xsd"/>
+      <attribute name="mountColumn" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="mountPosition" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="mountRow" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="multimediaObjectHeight" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="multimediaObjectWidth" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="multimediaType" type="multimediaTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="nameend" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="namest" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="natoCodificationBureau" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="natoItemIdentNumberCore" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="natoSupplyClass" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="nextActionRefId" type="xs:IDREF" XSD="attributes.xsd"/>
+      <attribute name="normativeComponentFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="noteType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="numberAction" type="numberActionAttType" XSD="attributes.xsd"/>
+      <attribute name="numberOperation" type="numberOperationAttType" XSD="attributes.xsd"/>
+      <attribute name="numRequired" type="xs:integer" XSD="attributes.xsd"/>
+      <attribute name="objectCoordinates" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="objectDescr" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="objectIdentCode" type="objectIdentCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="obsoleteFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="occurrenceTrigger" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="operationType" type="operationTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="operationTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="orderedStepsFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="orient" type="orientAttType" XSD="attributes.xsd"/>
+      <attribute name="parameterIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="parameterName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="parameterValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="partCharacteristic" type="partCharacteristicAttType" XSD="attributes.xsd"/>
+      <attribute name="partCharacteristicAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="partNumberUnavailableFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="partNumberValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="partStatus" type="partStatusAttType" XSD="attributes.xsd"/>
+      <attribute name="partStatusAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="partUsageCode" type="partUsageCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="partUsageCodeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="personCategoryCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="personPrefix" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="pgwide" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="pmEntryType" type="pmEntryTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="pmEntryTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="pmIssuer" type="pmIssuerAttType" XSD="attributes.xsd"/>
+      <attribute name="pmNumber" type="pmNumberAttType" XSD="attributes.xsd"/>
+      <attribute name="pmType" type="pmTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="pmTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="pmVolume" type="pmVolumeAttType" XSD="attributes.xsd"/>
+      <attribute name="pmXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="prdcrossreftableXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="procedureDuration" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="procedXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="processXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="productCategory" type="productCategoryAttType" XSD="attributes.xsd"/>
+      <attribute name="productCategoryAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="productConfigurationFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="productIdentifier" type="productIdentifierAttType" XSD="attributes.xsd"/>
+      <attribute name="productItemName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="productItemType" type="productItemTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="productItemTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="provisionedFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="pubCodingScheme" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="pubMediaCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="pubMediaType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="qualifiedSiteFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="quantityGroupType" type="quantityGroupTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="quantityToleranceType" type="quantityToleranceTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="quantityType" type="quantityTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="quantityTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="quantityTypeSpecifics" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="quantityUnitOfMeasure" type="quantityUnitOfMeasureAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="quantityUnitOfMeasureAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="reasonForSelectionValue" type="reasonForSelectionValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="reasonForUpdateRefIds" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="receiverIdent" type="receiverIdentAttType" XSD="attributes.xsd"/>
+      <attribute name="reducedMaint" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="referenceUsage" type="referenceUsageAttType" XSD="attributes.xsd"/>
+      <attribute name="referenceUsageAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="referredFragment" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="refType" type="refTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="refTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="relatedTaskDescr" type="relatedTaskDescrAttType" XSD="attributes.xsd"/>
+      <attribute name="releaseEvent" type="releaseEventAttType" XSD="attributes.xsd"/>
+      <attribute name="replacementCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="reproductionHeight" type="reproductionSizeAttType" XSD="attributes.xsd"/>
+      <attribute name="reproductionScale" type="xs:positiveInteger" XSD="attributes.xsd"/>
+      <attribute name="reproductionWidth" type="reproductionSizeAttType" XSD="attributes.xsd"/>
+      <attribute name="reqCondCategory" type="reqCondCategoryAttType" XSD="attributes.xsd"/>
+      <attribute name="reqCondCategoryAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="reqTechInfoCategory" type="reqTechInfoCategoryAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="reqTechInfoCategoryAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="resetCaption" type="resetCaptionAttType" XSD="attributes.xsd"/>
+      <attribute name="resetCaptionAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="responseType" type="responseTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="responseTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="responsiblePartnerCompanyCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="rotate" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="rowsep" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="rulesContext" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="runTimeDuration" type="xs:integer" XSD="attributes.xsd"/>
+      <attribute name="safeFlight" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="safetyCategoryValue" type="safetyCategoryValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="safetyLabel" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="samplingRatio" type="xs:decimal" XSD="attributes.xsd"/>
+      <attribute name="samplingUnit" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="samplingValue" type="xs:positiveInteger" XSD="attributes.xsd"/>
+      <attribute name="sbAggregationLevelFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbApprovalIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sbComplianceCategory" type="sbComplianceCategoryAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sbComplianceCategoryAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sbConcurrentStatus" type="sbConcurrentStatusAttType" XSD="attributes.xsd"/>
+      <attribute name="sbImpactType" type="sbImpactTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="sbImpactTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbItem" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sbMaterialIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sbMaterialIssue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sbMaterialType" type="sbMaterialTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="sbMaterialTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbModificationClassification" type="sbModificationClassificationAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sbModificationIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sbProcurableFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbReplacementType" type="sbReplacementTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="sbSupplierValue" type="sbSupplierValueAttType" XSD="attributes.xsd"/>
+      <attribute name="sbTaskCategory" type="sbTaskCategoryAttType" XSD="attributes.xsd"/>
+      <attribute name="sbTaskCategoryAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbTimeComplianceType" type="sbTimeComplianceTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sbTimeComplianceTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sbTopicType" type="sbTopicTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="sbTopicTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sbXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="schedulXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="scocontentXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="scoEntryType" type="scoEntryTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="scoEntryTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="scormContentPackageIssuer" type="scormContentPackageIssuerAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="scormContentPackageMediaCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="scormContentPackageMediaType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="scormContentPackageNumber" type="scormContentPackageNumberAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="scormContentPackageVolume" type="scormContentPackageVolumeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="scormcontentpackageXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="screenLevel" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="screenStyle" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="screenType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sealedFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="securityClassification" type="securityClassificationAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="securityClassificationAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="selectOrManufactureValue" type="selectOrManufactureValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="senderIdent" type="senderIdentAttType" XSD="attributes.xsd"/>
+      <attribute name="separatorStyle" type="separatorStyleAttType" XSD="attributes.xsd"/>
+      <attribute name="seqNumber" type="seqNumberAttType" XSD="attributes.xsd"/>
+      <attribute name="serialNumberForm" type="serialNumberFormAttType" XSD="attributes.xsd"/>
+      <attribute name="serialNumberValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="setAction" type="setActionAttType" XSD="attributes.xsd"/>
+      <attribute name="setOperation" type="setOperationAttType" XSD="attributes.xsd"/>
+      <attribute name="showPluginControls" type="showPluginControlsAttType" XSD="attributes.xsd"/>
+      <attribute name="shuffle" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="significantParaDataType" type="significantParaDataTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="significantParaDataTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="skillLevelCode" type="skillLevelCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="skillLevelCodeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="skillType" type="skillTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="skillTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sleeveMaterial" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="softwareClassificationValue" type="softwareClassificationValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="softwareClassificationValueAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="softwareCustomizationStatusValue"
+                 type="softwareCustomizationStatusValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="softwareCustomizationStatusValueAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="sourceCriticality" type="sourceCriticalityAttType" XSD="attributes.xsd"/>
+      <attribute name="sourceCriticalityAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sourceOfRqmt" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="sourceTypeCode" type="sourceTypeCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="sourceTypeCodeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="sourcingTypeValue" type="sourcingTypeValueAttType" XSD="attributes.xsd"/>
+      <attribute name="sourcingTypeValueAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="spanname" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="sparePartClassCode" type="sparePartClassCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="specDocumentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="specDocumentType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="specialLabelFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="specific" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="startupDuration" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="stepLabel" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="stringAction" type="stringActionAttType" XSD="attributes.xsd"/>
+      <attribute name="stringOperation" type="stringOperationAttType" XSD="attributes.xsd"/>
+      <attribute name="subCategory" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="submitCaption" type="submitCaptionAttType" XSD="attributes.xsd"/>
+      <attribute name="submitCaptionAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="subSubSystemCode" type="subSubSystemCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="subSystemCode" type="subSystemCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="supervisorLevelCode" type="supervisorLevelCodeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="supervisorLevelCodeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="supplementalSafetyCategory" type="supplementalSafetyCategoryAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="supplementalSafetyCategoryAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="supplyCategory" type="supplyCategoryAttType" XSD="attributes.xsd"/>
+      <attribute name="supplyCategoryAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="supplyNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="supplyNumberType" type="supplyNumberTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="supplyNumberTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="supplyRqmtNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="supplyRqmtStatusValue" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="supplyRqmtType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="systemCode" type="systemCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="systemDiffCode" type="systemDiffCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="systemIdentCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="tableOfContentType" type="tableOfContentTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="tabstyle" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="targetPath" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="targetTitle" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="taskCategoryCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="taskCode" type="taskCodeAttType" XSD="attributes.xsd"/>
+      <attribute name="taskCodeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="taskIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="taskName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="taskSeqNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="terminologyIdentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="termType" type="termTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="termTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="testCode" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="testType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="textDisplayPosition" type="textDisplayPositionAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="tgstyle" type="xs:NMTOKEN" XSD="attributes.xsd"/>
+      <attribute name="thresholdType" type="thresholdTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="thresholdUnitOfMeasure" type="thresholdUnitOfMeasureAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="thresholdUnitOfMeasureAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="thresholdFrequencyStartType" type="thresholdFrequencyStartTypeAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="thresholdFrequencyStartTypeAttRelation" type="yesOrNoAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="timeLimitCategoryValue" type="timeLimitCategoryValueAttType"
+                 XSD="attributes.xsd"/>
+      <attribute name="timeLimitIdent" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="to" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="tocentry" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="toleranceType" type="toleranceTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="toleranceValue" type="xs:decimal" XSD="attributes.xsd"/>
+      <attribute name="toolAltFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="toolNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="toolRefType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="twistingType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="unitOfMeasure" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="updateHighlight" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="updateReasonType" type="updateReasonTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="updateReasonTypeAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="updateXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="valign" type="valignAttType" XSD="attributes.xsd"/>
+      <attribute name="valueAllowed" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="valueDataType" type="valueDataTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="valueForm" type="valueFormAttType" XSD="attributes.xsd"/>
+      <attribute name="valuePattern" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="valuePrecision" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="valueTailoring" type="valueTailoringAttType" XSD="attributes.xsd"/>
+      <attribute name="valueType" type="valueTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="variableDescr" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="variableName" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="variableScope" type="variableScopeAttType" XSD="attributes.xsd"/>
+      <attribute name="vendorFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="verbatimStyle" type="verbatimStyleAttType" XSD="attributes.xsd"/>
+      <attribute name="verbatimStyleAttRelation" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="verificationType" type="verificationTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="visibility" type="visibilityAttType" XSD="attributes.xsd"/>
+      <attribute name="vitalWarningFlag" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="volumeNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="warningIdentNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="warningRefs" type="xs:IDREFS" XSD="attributes.xsd"/>
+      <attribute name="warningType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="weightingFactor" type="xs:int" XSD="attributes.xsd"/>
+      <attribute name="wireGaugeType" type="wireGaugeTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="wireInstallationDirection" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="wireLengthType" type="wireLengthTypeAttType" XSD="attributes.xsd"/>
+      <attribute name="wireState" type="wireStateAttType" XSD="attributes.xsd"/>
+      <attribute name="worthinessLimit" type="worthinessLimitAttType" XSD="attributes.xsd"/>
+      <attribute name="wrngdataXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="wrngfldsXsd" type="yesOrNoAttType" XSD="attributes.xsd"/>
+      <attribute name="year" type="yearAttType" XSD="attributes.xsd"/>
+      <attribute name="yearOfDataIssue" type="yearOfDataIssueAttType" XSD="attributes.xsd"/>
+      <attribute name="zoneNumber" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="zoneRefType" type="xs:string" XSD="attributes.xsd"/>
+      <attribute name="zoneSideValue" type="zoneSideValueAttType" XSD="attributes.xsd"/>
+      <attribute name="zoneType" type="zoneTypeAttType" XSD="attributes.xsd"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+   </content>
+</dataDictionary>

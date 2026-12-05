@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genericPropertyGroup>
+   <genericProperty genericPropertyType="gpt01" genericPropertyFlag="1"/>
+   <genericProperty genericPropertyType="gpt04" genericPropertyFlag="1"/>
+   <genericProperty genericPropertyType="gpt06" genericPropertyFlag="1"/>
+</genericPropertyGroup>

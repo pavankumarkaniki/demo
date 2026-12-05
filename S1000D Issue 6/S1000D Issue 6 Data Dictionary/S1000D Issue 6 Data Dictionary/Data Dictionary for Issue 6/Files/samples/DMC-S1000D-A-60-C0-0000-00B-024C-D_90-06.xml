@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcFileSizeLimitations>
+   <description>
+      <para>This courseware keeps it file size to the bare minimum. It tries to keep all files below 100k. If some files are larger than the 100k, a pre-loader is attached.</para>
+   </description>
+</lcFileSizeLimitations>

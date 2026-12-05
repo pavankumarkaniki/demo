@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<circuitBreakerDescr>
+   <circuitBreakerRef circuitBreakerType="cbt02" circuitBreakerNumber="44RT"/>
+   <name>MMR-2 (ILS+GPS)</name>
+   <internalRef internalRefTargetType="irtt13" internalRefId="accpnl-0042"/>
+   <circuitBreakerLocation>0867</circuitBreakerLocation>
+</circuitBreakerDescr>

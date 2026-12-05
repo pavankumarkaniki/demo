@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<circuitBreakerDescr>
+   <circuitBreakerRef circuitBreakerNumber="800RT" circuitBreakerType="cbt02">
+</circuitBreakerRef>
+   <name>GLIDE ANT2 SWGT RELAY</name>
+   <circuitBreakerLocation>SSPC</circuitBreakerLocation>
+   <footnoteRemarks>
+      <footnoteRef internalRefId="ftn-001"/>
+   </footnoteRemarks>
+</circuitBreakerDescr>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmNodeAlts>
+   <dmNode applicRefId="wrongAnswer">
+      <proceduralStep>
+         <title>Wrong answer!</title>
+         <para>You will be given the introduction once again.</para>
+         <para>Number of mistakes: <variableRef variableName="tourMistakes"/>
+         </para>
+      </proceduralStep>
+   </dmNode>
+   <dmNode applicRefId="rightAnswer">
+      <proceduralStep>
+         <title>Correct!</title>
+         <para>You can now continue with the practical part of this manual.</para>
+      </proceduralStep>
+   </dmNode>
+</dmNodeAlts>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<descrWireColor>
+   <fieldName>Wire color</fieldName>
+   <descr>Wire color provides information on the color of the wire sheathing. For multi-core cables, the colors of the single wire sheathings are shown, separated by slashes (eg, red/blue/yellow).</descr>
+</descrWireColor>

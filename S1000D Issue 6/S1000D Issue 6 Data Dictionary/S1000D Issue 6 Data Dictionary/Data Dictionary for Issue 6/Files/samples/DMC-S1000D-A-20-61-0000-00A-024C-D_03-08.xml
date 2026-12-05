@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applic>
+   <evaluate andOr="and">
+      <assert applicPropertyIdent="model"
+              applicPropertyType="prodattr"
+              applicPropertyValues="Brook trekker"/>
+      <assert applicPropertyIdent="version"
+              applicPropertyType="prodattr"
+              applicPropertyValues="Mk9"/>
+   </evaluate>
+</applic>

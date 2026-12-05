@@ -1,0 +1,6 @@
+{
+  "name": "X2-iDoc — Module 1: Introduction to Technical Documentation",
+  "description": "Interactive Module 1 learning workspace for X2-iDoc covering Content Showcase, Tools, Interactive Harvester Activity Lab, and Timed Knowledge Quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

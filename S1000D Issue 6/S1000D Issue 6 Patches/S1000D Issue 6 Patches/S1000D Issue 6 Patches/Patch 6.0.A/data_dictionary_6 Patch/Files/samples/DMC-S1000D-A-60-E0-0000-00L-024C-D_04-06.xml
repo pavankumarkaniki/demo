@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<controlIndicatorFunction>
+   <inlineSignificantData significantParaDataType="psd10">ON</inlineSignificantData>
+   <inlineSignificantData significantParaDataType="psd10">OFF</inlineSignificantData>
+</controlIndicatorFunction>

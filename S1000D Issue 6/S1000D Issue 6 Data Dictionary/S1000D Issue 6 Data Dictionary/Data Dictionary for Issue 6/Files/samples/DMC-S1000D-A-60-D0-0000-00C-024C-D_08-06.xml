@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<validate errorMessage="Age must be within 4 to 100">
+   <expression>
+      <expression>
+         <expression>
+            <variableRef variableName="age"/>
+         </expression>
+         <numberOperator numberOperation="greaterThanOrEqual"/>
+         <expression>
+            <integerValue>4</integerValue>
+         </expression>
+      </expression>
+      <booleanOperator booleanOperation="and"/>
+      <expression>
+         <expression>
+            <variableRef variableName="age"/>
+         </expression>
+         <numberOperator numberOperation="lessThanOrEqual"/>
+         <expression>
+            <integerValue>100</integerValue>
+         </expression>
+      </expression>
+   </expression>
+</validate>

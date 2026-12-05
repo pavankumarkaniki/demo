@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbProductModificationList>
+   <sbProductModification applicRefId="app-0002"
+                          sbModificationIdent="A2001"
+                          sbModificationClassification="major">Installation of telescopic fork with 140mm clearance</sbProductModification>
+   <sbProductModification applicRefId="app-0003"
+                          sbModificationIdent="A2002"
+                          sbModificationClassification="major">Installation of telescopic fork with 100mm clearance</sbProductModification>
+</sbProductModificationList>

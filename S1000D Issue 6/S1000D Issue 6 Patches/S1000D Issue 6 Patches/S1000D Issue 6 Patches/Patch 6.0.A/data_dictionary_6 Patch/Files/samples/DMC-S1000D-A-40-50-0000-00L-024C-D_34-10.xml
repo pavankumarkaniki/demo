@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqSupplies>
+   <supplyDescrGroup>
+      <supplyDescr materialUsage="mu05" id="sup-0010">
+         <name>Consumable set</name>
+         <materialSetRef materialSetIdent="578015CML01" materialSetIssue="01"/>
+         <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+         <remarks>
+            <simplePara>Issue 1</simplePara>
+         </remarks>
+         <embeddedSupplyDescr id="sup-0054">
+            <name>Oil, Engine, Gas turbine</name>
+            <identNumber>
+               <manufacturerCode>K0378</manufacturerCode>
+               <partAndSerialNumber>
+                  <partNumber>OIL-HHGA</partNumber>
+               </partAndSerialNumber>
+            </identNumber>
+            <reqQuantity unitOfMeasure="L">2,0</reqQuantity>
+         </embeddedSupplyDescr>
+         <embeddedSupplyDescr id="sup-0302">
+            <name>Grease, Lubricating</name>
+            <identNumber>
+               <manufacturerCode>K0378</manufacturerCode>
+               <partAndSerialNumber>
+                  <partNumber>GRL-6726</partNumber>
+               </partAndSerialNumber>
+            </identNumber>
+            <reqQuantity unitOfMeasure="L">0,5</reqQuantity>
+         </embeddedSupplyDescr>
+      </supplyDescr>
+   </supplyDescrGroup>
+</reqSupplies>

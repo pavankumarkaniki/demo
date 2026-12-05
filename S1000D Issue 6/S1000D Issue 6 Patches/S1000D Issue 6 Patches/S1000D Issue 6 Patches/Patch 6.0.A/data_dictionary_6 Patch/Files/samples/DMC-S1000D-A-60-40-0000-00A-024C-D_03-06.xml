@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isolatedFault id="flt-0003" faultCode="NYCJD03">
+   <faultDescr>
+      <detailedFaultDescr>
+         <systemName>Engine</systemName>
+         <faultMessageBody>Engine will not start.</faultMessageBody>
+      </detailedFaultDescr>
+   </faultDescr>
+   <locateAndRepair>
+      <locateAndRepairLruItem>
+         <lru>
+</lru>
+      </locateAndRepairLruItem>
+   </locateAndRepair>
+</isolatedFault>

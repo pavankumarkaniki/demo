@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcAssessmentStrategy>
+   <title>Assessment strategy</title>
+   <description>
+      <para>The following information outlines the assessment strategies for the Basic bike awareness course.</para>
+   </description>
+   <lcAssessmentComponent>
+      <title>Computer-based assessment component</title>
+      <description>
+         <para>The following information outlines the assessment strategy for the computer-based portion of the training.</para>
+      </description>
+      <lcMasteryScoreCriteria>
+         <description>
+            <para>80% mastery of all lesson tests</para>
+         </description>
+      </lcMasteryScoreCriteria>
+      <lcPerformanceRubric>
+         <description>
+            <para>QUESTION: Which part of the steering system supplies the sideways swiveling action that allows the rider to steer the bike?</para>
+            <para>ANSWER: Headset</para>
+         </description>
+      </lcPerformanceRubric>
+      <lcScoringMethod>
+         <description>
+            <para>The lesson tests are scored using computer programming built into the training.</para>
+         </description>
+      </lcScoringMethod>
+      <lcMinimumPassThreshold>
+         <description>
+            <para>The minimum passing score for the assessment is 80%.</para>
+         </description>
+      </lcMinimumPassThreshold>
+   </lcAssessmentComponent>
+</lcAssessmentStrategy>

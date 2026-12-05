@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="attributeDefinitions">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="attribute"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="attribute">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="name"/>
+        <xs:element ref="definition"/>
+        <xs:element ref="application"/>
+        <xs:element ref="chapter"/>
+        <xs:element ref="para"/>
+        <xs:element ref="title"/>
+        <xs:element ref="DMC"/>
+      </xs:sequence>
+      <xs:attribute name="context" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="relatedCPFs" type="xs:NMTOKEN"/>
+      <xs:attribute name="validationStatus" use="required"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="name" type="xs:NCName"/>
+  <xs:element name="definition">
+    <xs:complexType mixed="true">
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element ref="br"/>
+        <xs:element ref="dot"/>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="br">
+    <xs:complexType/>
+  </xs:element>
+  <xs:element name="dot">
+    <xs:complexType/>
+  </xs:element>
+  <xs:element name="application" type="xs:integer"/>
+  <xs:element name="chapter" type="xs:string"/>
+  <xs:element name="para" type="xs:string"/>
+  <xs:element name="title" type="xs:string"/>
+  <xs:element name="DMC" type="xs:string"/>
+</xs:schema>

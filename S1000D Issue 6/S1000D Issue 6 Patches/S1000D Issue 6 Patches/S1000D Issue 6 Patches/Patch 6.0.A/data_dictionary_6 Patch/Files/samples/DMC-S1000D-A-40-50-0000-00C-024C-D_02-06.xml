@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<proceduralStep>
+   <para>Use the 
+<internalRef internalRefId="seq-0001" internalRefTargetType="irtt05">wrench</internalRef> 
+to tighten the bolts to 
+<changeInline changeType="add" reasonForUpdateRefIds="rfu-0007" changeMark="1">16 lb/in<superScript>2</superScript>
+      </changeInline>.</para>
+</proceduralStep>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicCrossRefTableCatalog>
+   <applicCrossRefTableRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="00W"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+         </dmRefIdent>
+      </dmRef>
+   </applicCrossRefTableRef>
+   <applicCrossRefTableRef>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="BRAKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="00W"
+                    infoCodeVariant="A"
+                    itemLocationCode="D"/>
+         </dmRefIdent>
+      </dmRef>
+   </applicCrossRefTableRef>
+   <productDefinitionRelationship>
+...
+</productDefinitionRelationship>
+</applicCrossRefTableCatalog>

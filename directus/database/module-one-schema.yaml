@@ -1,0 +1,3738 @@
+version: 1
+directus: 12.1.1
+vendor: postgres
+collections:
+  - collection: engineering_assets
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: engineering_assets
+      color: null
+      display_template: '{{asset_code}} - {{title}}'
+      group: module_1_content
+      hidden: false
+      icon: precision_manufacturing
+      item_duplication_fields: null
+      note: Controlled 3D models, drawings, BOMs, reports and procedures.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: engineering_assets
+  - collection: hotspots
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: hotspots
+      color: null
+      display_template: '{{hotspot_code}} - {{label}}'
+      group: module_1_content
+      hidden: false
+      icon: location_searching
+      item_duplication_fields: null
+      note: 2D, 3D and AR hotspot configuration.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: hotspots
+  - collection: inspection_requirements
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: inspection_requirements
+      color: null
+      display_template: '{{requirement_code}} - {{title}}'
+      group: module_1_content
+      hidden: false
+      icon: fact_check
+      item_duplication_fields: null
+      note: Controlled requirements needed to support an inspection decision.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: inspection_requirements
+  - collection: interaction_options
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: interaction_options
+      color: null
+      display_template: '{{option_text}}'
+      group: module_1_content
+      hidden: false
+      icon: rule
+      item_duplication_fields: null
+      note: Choices and feedback for decision-based stage blocks.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: interaction_options
+  - collection: learning_modules
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: learning_modules
+      color: null
+      display_template: '{{code}} - {{title}}'
+      group: module_1_content
+      hidden: false
+      icon: view_module
+      item_duplication_fields: null
+      note: Learning-module metadata and publishing state.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: learning_modules
+  - collection: learning_objectives
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: learning_objectives
+      color: null
+      display_template: '{{objective}}'
+      group: module_1_content
+      hidden: false
+      icon: checklist
+      item_duplication_fields: null
+      note: Ordered learning objectives for each module.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: learning_objectives
+  - collection: module_1_content
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: module_1_content
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: school
+      item_duplication_fields: null
+      note: Module 1 learning-experience content model.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+  - collection: module_stages
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: module_stages
+      color: null
+      display_template: '{{code}} - {{title}}'
+      group: module_1_content
+      hidden: false
+      icon: route
+      item_duplication_fields: null
+      note: Ordered interactive stages within a learning module.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: module_stages
+  - collection: stage_blocks
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      autosave_revision_interval: null
+      collapse: open
+      collection: stage_blocks
+      color: null
+      display_template: '{{block_type}} - {{title}}'
+      group: module_1_content
+      hidden: false
+      icon: widgets
+      item_duplication_fields: null
+      note: Reusable narrative, concept, decision, media and interaction blocks.
+      preview_url: null
+      singleton: false
+      sort: null
+      sort_field: null
+      status: active
+      translations: null
+      unarchive_value: null
+      versioning: false
+    schema:
+      name: stage_blocks
+fields:
+  - collection: engineering_assets
+    field: id
+    type: integer
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: engineering_assets
+      data_type: integer
+      default_value: nextval('engineering_assets_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: stage
+    type: integer
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: related-values
+      display_options: null
+      field: stage
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage
+      table: engineering_assets
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: module_stages
+      foreign_key_column: id
+  - collection: engineering_assets
+    field: asset_code
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: asset_code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: asset_code
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: title
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: asset_type
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: asset_type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: Image
+            value: image
+          - text: PDF
+            value: pdf
+          - text: CSV
+            value: csv
+          - text: GLB
+            value: glb
+          - text: Drawing
+            value: drawing
+          - text: BOM
+            value: bom
+          - text: Test Report
+            value: test-report
+          - text: Procedure
+            value: procedure
+          - text: AR Asset
+            value: ar-asset
+      readonly: false
+      required: true
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: asset_type
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: file
+    type: uuid
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: related-values
+      display_options: null
+      field: file
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: file
+      table: engineering_assets
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: engineering_assets
+    field: source_url
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: source_url
+      group: null
+      hidden: false
+      interface: input
+      note: >-
+        Temporary local or remote URL used until the asset is uploaded to
+        Directus.
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: source_url
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: revision
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: revision
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: revision
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: part_number
+    type: string
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: part_number
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: part_number
+      table: engineering_assets
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: is_simulated
+    type: boolean
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: is_simulated
+      group: null
+      hidden: false
+      interface: boolean
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: is_simulated
+      table: engineering_assets
+      data_type: boolean
+      default_value: false
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: description
+    type: text
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: description
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 11
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: description
+      table: engineering_assets
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: engineering_assets
+    field: sort_order
+    type: integer
+    meta:
+      collection: engineering_assets
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 12
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: engineering_assets
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: id
+    type: integer
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: hotspots
+      data_type: integer
+      default_value: nextval('hotspots_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: stage_block
+    type: integer
+    meta:
+      collection: hotspots
+      conditions: null
+      display: related-values
+      display_options: null
+      field: stage_block
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage_block
+      table: hotspots
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: stage_blocks
+      foreign_key_column: id
+  - collection: hotspots
+    field: hotspot_code
+    type: string
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: hotspot_code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: hotspot_code
+      table: hotspots
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: label
+    type: string
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: label
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: label
+      table: hotspots
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: component_id
+    type: string
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: component_id
+      group: null
+      hidden: false
+      interface: input
+      note: Stable BOM/GLB/AR component identifier.
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: component_id
+      table: hotspots
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: position_x
+    type: float
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: position_x
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: position_x
+      table: hotspots
+      data_type: real
+      default_value: null
+      max_length: null
+      numeric_precision: 24
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: position_y
+    type: float
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: position_y
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: position_y
+      table: hotspots
+      data_type: real
+      default_value: null
+      max_length: null
+      numeric_precision: 24
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: position_z
+    type: float
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: position_z
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: position_z
+      table: hotspots
+      data_type: real
+      default_value: null
+      max_length: null
+      numeric_precision: 24
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: action_type
+    type: string
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: action_type
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: action_type
+      table: hotspots
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: instruction
+    type: text
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: instruction
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: instruction
+      table: hotspots
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: success_feedback
+    type: text
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: success_feedback
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 11
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: success_feedback
+      table: hotspots
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: hotspots
+    field: related_asset
+    type: integer
+    meta:
+      collection: hotspots
+      conditions: null
+      display: related-values
+      display_options: null
+      field: related_asset
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 12
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: related_asset
+      table: hotspots
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: engineering_assets
+      foreign_key_column: id
+  - collection: hotspots
+    field: sort_order
+    type: integer
+    meta:
+      collection: hotspots
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 13
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: hotspots
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: inspection_requirements
+    field: id
+    type: integer
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: inspection_requirements
+      data_type: integer
+      default_value: nextval('inspection_requirements_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: inspection_requirements
+    field: stage
+    type: integer
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: related-values
+      display_options: null
+      field: stage
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage
+      table: inspection_requirements
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: module_stages
+      foreign_key_column: id
+  - collection: inspection_requirements
+    field: requirement_code
+    type: string
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: null
+      display_options: null
+      field: requirement_code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: requirement_code
+      table: inspection_requirements
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: inspection_requirements
+    field: title
+    type: string
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: inspection_requirements
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: inspection_requirements
+    field: details
+    type: text
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: null
+      display_options: null
+      field: details
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: details
+      table: inspection_requirements
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: inspection_requirements
+    field: sort_order
+    type: integer
+    meta:
+      collection: inspection_requirements
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: inspection_requirements
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: id
+    type: integer
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: interaction_options
+      data_type: integer
+      default_value: nextval('interaction_options_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: stage_block
+    type: integer
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: related-values
+      display_options: null
+      field: stage_block
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage_block
+      table: interaction_options
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: stage_blocks
+      foreign_key_column: id
+  - collection: interaction_options
+    field: option_code
+    type: string
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: option_code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: option_code
+      table: interaction_options
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: option_text
+    type: string
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: option_text
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: option_text
+      table: interaction_options
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: option_value
+    type: string
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: option_value
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: option_value
+      table: interaction_options
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: is_correct
+    type: boolean
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: is_correct
+      group: null
+      hidden: false
+      interface: boolean
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: is_correct
+      table: interaction_options
+      data_type: boolean
+      default_value: false
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: correct_feedback
+    type: text
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: correct_feedback
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: correct_feedback
+      table: interaction_options
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: incorrect_feedback
+    type: text
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: incorrect_feedback
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: incorrect_feedback
+      table: interaction_options
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: interaction_options
+    field: sort_order
+    type: integer
+    meta:
+      collection: interaction_options
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: interaction_options
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: id
+    type: integer
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: learning_modules
+      data_type: integer
+      default_value: nextval('learning_modules_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: code
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: code
+      table: learning_modules
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: slug
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: slug
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: slug
+      table: learning_modules
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: title
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: learning_modules
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: summary
+    type: text
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: summary
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: summary
+      table: learning_modules
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: audience
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: audience
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: audience
+      table: learning_modules
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: estimated_minutes
+    type: integer
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: estimated_minutes
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: estimated_minutes
+      table: learning_modules
+      data_type: integer
+      default_value: 35
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: version
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: version
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: version
+      table: learning_modules
+      data_type: character varying
+      default_value: '0.1'
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: status
+    type: string
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - color: '#F59E0B'
+            text: Draft
+            value: draft
+          - color: '#8B5CF6'
+            text: Review
+            value: review
+          - color: '#10B981'
+            text: Published
+            value: published
+      readonly: false
+      required: true
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: status
+      table: learning_modules
+      data_type: character varying
+      default_value: draft
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: sort_order
+    type: integer
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: learning_modules
+      data_type: integer
+      default_value: 1
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_modules
+    field: thumbnail
+    type: uuid
+    meta:
+      collection: learning_modules
+      conditions: null
+      display: related-values
+      display_options: null
+      field: thumbnail
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 11
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: thumbnail
+      table: learning_modules
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: learning_objectives
+    field: id
+    type: integer
+    meta:
+      collection: learning_objectives
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: learning_objectives
+      data_type: integer
+      default_value: nextval('learning_objectives_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_objectives
+    field: module
+    type: integer
+    meta:
+      collection: learning_objectives
+      conditions: null
+      display: related-values
+      display_options: null
+      field: module
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: module
+      table: learning_objectives
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: learning_modules
+      foreign_key_column: id
+  - collection: learning_objectives
+    field: objective
+    type: text
+    meta:
+      collection: learning_objectives
+      conditions: null
+      display: null
+      display_options: null
+      field: objective
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: objective
+      table: learning_objectives
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: learning_objectives
+    field: sort_order
+    type: integer
+    meta:
+      collection: learning_objectives
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: learning_objectives
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: id
+    type: integer
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: module_stages
+      data_type: integer
+      default_value: nextval('module_stages_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: module
+    type: integer
+    meta:
+      collection: module_stages
+      conditions: null
+      display: related-values
+      display_options: null
+      field: module
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: module
+      table: module_stages
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: learning_modules
+      foreign_key_column: id
+  - collection: module_stages
+    field: stage_number
+    type: integer
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: stage_number
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage_number
+      table: module_stages
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: code
+    type: string
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: code
+      table: module_stages
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: title
+    type: string
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: module_stages
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: eyebrow
+    type: string
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: eyebrow
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: eyebrow
+      table: module_stages
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: introduction
+    type: text
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: introduction
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: introduction
+      table: module_stages
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: experience_type
+    type: string
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: experience_type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: Story
+            value: story
+          - text: Matching
+            value: matching
+          - text: Evidence Investigation
+            value: evidence-investigation
+          - text: 3D / AR Inspection
+            value: 3d-inspection
+          - text: Sequence
+            value: sequence
+          - text: Career Discovery
+            value: career-discovery
+          - text: Final Challenge
+            value: final-challenge
+      readonly: false
+      required: true
+      searchable: true
+      sort: 8
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: experience_type
+      table: module_stages
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: estimated_minutes
+    type: integer
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: estimated_minutes
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: estimated_minutes
+      table: module_stages
+      data_type: integer
+      default_value: 5
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: completion_rule
+    type: json
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: completion_rule
+      group: null
+      hidden: false
+      interface: input-code
+      note: null
+      options:
+        language: json
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special:
+        - cast-json
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: completion_rule
+      table: module_stages
+      data_type: json
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: sort_order
+    type: integer
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 11
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: module_stages
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: module_stages
+    field: status
+    type: string
+    meta:
+      collection: module_stages
+      conditions: null
+      display: null
+      display_options: null
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - color: '#F59E0B'
+            text: Draft
+            value: draft
+          - color: '#8B5CF6'
+            text: Review
+            value: review
+          - color: '#10B981'
+            text: Published
+            value: published
+      readonly: false
+      required: true
+      searchable: true
+      sort: 12
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: status
+      table: module_stages
+      data_type: character varying
+      default_value: draft
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: id
+    type: integer
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: numeric
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: stage_blocks
+      data_type: integer
+      default_value: nextval('stage_blocks_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: stage
+    type: integer
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: related-values
+      display_options: null
+      field: stage
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: stage
+      table: stage_blocks
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: module_stages
+      foreign_key_column: id
+  - collection: stage_blocks
+    field: block_code
+    type: string
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: block_code
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: block_code
+      table: stage_blocks
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: block_type
+    type: string
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: block_type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: Story Scene
+            value: story-scene
+          - text: Concept Reveal
+            value: concept-reveal
+          - text: Information Card
+            value: information-card
+          - text: Decision
+            value: decision
+          - text: Hotspot Activity
+            value: hotspot-activity
+          - text: Evidence Viewer
+            value: evidence-viewer
+          - text: Matching Activity
+            value: matching-activity
+          - text: Reflection
+            value: reflection
+          - text: Transition
+            value: transition
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: block_type
+      table: stage_blocks
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: title
+    type: string
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: stage_blocks
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: body
+    type: text
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: body
+      group: null
+      hidden: false
+      interface: input-rich-text-html
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: body
+      table: stage_blocks
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: instruction
+    type: text
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: instruction
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: instruction
+      table: stage_blocks
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: media
+    type: uuid
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: related-values
+      display_options: null
+      field: media
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: media
+      table: stage_blocks
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: stage_blocks
+    field: sort_order
+    type: integer
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: sort_order
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 9
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sort_order
+      table: stage_blocks
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: configuration
+    type: json
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: configuration
+      group: null
+      hidden: false
+      interface: input-code
+      note: null
+      options:
+        language: json
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special:
+        - cast-json
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: configuration
+      table: stage_blocks
+      data_type: json
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: stage_blocks
+    field: status
+    type: string
+    meta:
+      collection: stage_blocks
+      conditions: null
+      display: null
+      display_options: null
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - color: '#F59E0B'
+            text: Draft
+            value: draft
+          - color: '#8B5CF6'
+            text: Review
+            value: review
+          - color: '#10B981'
+            text: Published
+            value: published
+      readonly: false
+      required: true
+      searchable: true
+      sort: 11
+      special: []
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: status
+      table: stage_blocks
+      data_type: character varying
+      default_value: draft
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+systemFields:
+  - collection: directus_activity
+    field: timestamp
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_clients
+    field: date_created
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_codes
+    field: expires_at
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_codes
+    field: used_at
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_consents
+    field: client
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_tokens
+    field: code_hash
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_tokens
+    field: expires_at
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_tokens
+    field: previous_session
+    schema:
+      is_indexed: true
+  - collection: directus_oauth_tokens
+    field: session
+    schema:
+      is_indexed: true
+  - collection: directus_revisions
+    field: activity
+    schema:
+      is_indexed: true
+  - collection: directus_revisions
+    field: parent
+    schema:
+      is_indexed: true
+  - collection: directus_sessions
+    field: oauth_client
+    schema:
+      is_indexed: true
+relations:
+  - collection: engineering_assets
+    field: stage
+    related_collection: module_stages
+    meta:
+      junction_field: null
+      many_collection: engineering_assets
+      many_field: stage
+      one_allowed_collections: null
+      one_collection: module_stages
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: engineering_assets
+      column: stage
+      foreign_key_table: module_stages
+      foreign_key_column: id
+      constraint_name: engineering_assets_stage_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: engineering_assets
+    field: file
+    related_collection: directus_files
+    meta:
+      junction_field: null
+      many_collection: engineering_assets
+      many_field: file
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: engineering_assets
+      column: file
+      foreign_key_table: directus_files
+      foreign_key_column: id
+      constraint_name: engineering_assets_file_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL
+  - collection: hotspots
+    field: stage_block
+    related_collection: stage_blocks
+    meta:
+      junction_field: null
+      many_collection: hotspots
+      many_field: stage_block
+      one_allowed_collections: null
+      one_collection: stage_blocks
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: hotspots
+      column: stage_block
+      foreign_key_table: stage_blocks
+      foreign_key_column: id
+      constraint_name: hotspots_stage_block_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: hotspots
+    field: related_asset
+    related_collection: engineering_assets
+    meta:
+      junction_field: null
+      many_collection: hotspots
+      many_field: related_asset
+      one_allowed_collections: null
+      one_collection: engineering_assets
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: hotspots
+      column: related_asset
+      foreign_key_table: engineering_assets
+      foreign_key_column: id
+      constraint_name: hotspots_related_asset_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL
+  - collection: inspection_requirements
+    field: stage
+    related_collection: module_stages
+    meta:
+      junction_field: null
+      many_collection: inspection_requirements
+      many_field: stage
+      one_allowed_collections: null
+      one_collection: module_stages
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: inspection_requirements
+      column: stage
+      foreign_key_table: module_stages
+      foreign_key_column: id
+      constraint_name: inspection_requirements_stage_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: interaction_options
+    field: stage_block
+    related_collection: stage_blocks
+    meta:
+      junction_field: null
+      many_collection: interaction_options
+      many_field: stage_block
+      one_allowed_collections: null
+      one_collection: stage_blocks
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: interaction_options
+      column: stage_block
+      foreign_key_table: stage_blocks
+      foreign_key_column: id
+      constraint_name: interaction_options_stage_block_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: learning_modules
+    field: thumbnail
+    related_collection: directus_files
+    meta:
+      junction_field: null
+      many_collection: learning_modules
+      many_field: thumbnail
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: learning_modules
+      column: thumbnail
+      foreign_key_table: directus_files
+      foreign_key_column: id
+      constraint_name: learning_modules_thumbnail_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL
+  - collection: learning_objectives
+    field: module
+    related_collection: learning_modules
+    meta:
+      junction_field: null
+      many_collection: learning_objectives
+      many_field: module
+      one_allowed_collections: null
+      one_collection: learning_modules
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: learning_objectives
+      column: module
+      foreign_key_table: learning_modules
+      foreign_key_column: id
+      constraint_name: learning_objectives_module_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: module_stages
+    field: module
+    related_collection: learning_modules
+    meta:
+      junction_field: null
+      many_collection: module_stages
+      many_field: module
+      one_allowed_collections: null
+      one_collection: learning_modules
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: module_stages
+      column: module
+      foreign_key_table: learning_modules
+      foreign_key_column: id
+      constraint_name: module_stages_module_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: stage_blocks
+    field: stage
+    related_collection: module_stages
+    meta:
+      junction_field: null
+      many_collection: stage_blocks
+      many_field: stage
+      one_allowed_collections: null
+      one_collection: module_stages
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: null
+      sort_field: null
+    schema:
+      table: stage_blocks
+      column: stage
+      foreign_key_table: module_stages
+      foreign_key_column: id
+      constraint_name: stage_blocks_stage_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: stage_blocks
+    field: media
+    related_collection: directus_files
+    meta:
+      junction_field: null
+      many_collection: stage_blocks
+      many_field: media
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: stage_blocks
+      column: media
+      foreign_key_table: directus_files
+      foreign_key_column: id
+      constraint_name: stage_blocks_media_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL

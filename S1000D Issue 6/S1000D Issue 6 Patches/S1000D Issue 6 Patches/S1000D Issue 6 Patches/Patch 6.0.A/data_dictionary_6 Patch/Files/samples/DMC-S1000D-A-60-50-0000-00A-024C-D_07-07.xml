@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taskDefinition taskIdent="56-40-250"
+                taskCode="taskcd08"
+                reducedMaint="Application of surface protection is not required under crisis/war conditions">
+   <task>
+...
+</task>
+   <relatedTask taskIdent="23-050-02" relatedTaskDescr="after"/>
+</taskDefinition>

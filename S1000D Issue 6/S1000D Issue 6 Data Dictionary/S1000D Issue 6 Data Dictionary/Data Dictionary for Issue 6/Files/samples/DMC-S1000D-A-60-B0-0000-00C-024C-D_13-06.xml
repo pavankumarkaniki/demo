@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbIndividualSpare id="mat-0004"
+                   sbMaterialType="sbmt01"
+                   sbMaterialIdent="FK-TEL1002"
+                   sbMaterialIssue="001"
+                   sbProcurableFlag="1"
+                   sbSupplierValue="manufacturer">
+   <embeddedSpareDescr>
+      <name>Fork</name>
+      <identNumber>
+         <manufacturerCode>KZ666</manufacturerCode>
+         <partAndSerialNumber>
+            <partNumber>FK-TEL1002</partNumber>
+         </partAndSerialNumber>
+      </identNumber>
+      <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   </embeddedSpareDescr>
+   <sbProcurementInfo>
+      <sbPriceInfo>
+         <quantity quantityType="qty02" quantityTypeSpecifics="USD">100</quantity>
+      </sbPriceInfo>
+      <sbAvailability>
+         <quantity>
+            <quantityGroup>
+               <quantityValue quantityUnitOfMeasure="d">3</quantityValue>
+            </quantityGroup>
+         </quantity>
+         <footnoteRemarks>
+            <simplePara>After purchase order reception</simplePara>
+         </footnoteRemarks>
+      </sbAvailability>
+      <sbProcurementAddress>
+         <enterpriseRef manufacturerCodeValue="KZ666">
+            <name>World-Bike</name>
+            <businessUnit>
+               <businessUnitName>Customer support</businessUnitName>
+               <businessUnitAddress>
+                  <street>100, Bike Street</street>
+                  <city>London</city>
+                  <country>UK</country>
+               </businessUnitAddress>
+            </businessUnit>
+         </enterpriseRef>
+      </sbProcurementAddress>
+   </sbProcurementInfo>
+</sbIndividualSpare>

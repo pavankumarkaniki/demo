@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbIndustrySupport>
+   <para>Technical support can be requested at:</para>
+   <enterpriseRef manufacturerCodeValue="KZ666">
+      <name>World-Bike</name>
+      <businessUnit>
+         <businessUnitName>Customer support</businessUnitName>
+         <businessUnitAddress>
+            <street>100, </street>
+            <city/>
+            <country/>
+         </businessUnitAddress>
+      </businessUnit>
+   </enterpriseRef>
+</sbIndustrySupport>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repositorySourceDmIdent>
+   <dmCode modelIdentCode="S1000DBIKE"
+           systemDiffCode="AAA"
+           systemCode="00"
+           subSystemCode="0"
+           subSubSystemCode="0"
+           assyCode="00"
+           disassyCode="00"
+           disassyCodeVariant="AA"
+           infoCode="00E"
+           infoCodeVariant="A"
+           itemLocationCode="A"/>
+   <language languageIsoCode="sx" countryIsoCode="US"/>
+   <issueInfo inWork="00" issueNumber="004"/>
+</repositorySourceDmIdent>

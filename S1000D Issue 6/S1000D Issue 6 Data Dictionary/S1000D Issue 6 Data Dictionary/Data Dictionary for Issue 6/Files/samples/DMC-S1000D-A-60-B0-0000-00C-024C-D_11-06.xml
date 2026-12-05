@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbIndividualSupply id="mat-0002"
+                    sbMaterialType="sbmt02"
+                    sbProcurableFlag="1"
+                    sbSupplierValue="any">
+   <embeddedSupplyDescr>
+      <name>General grease</name>
+      <identNumber>
+         <manufacturerCode>KZ222</manufacturerCode>
+         <partAndSerialNumber>
+            <partNumber>LL-005</partNumber>
+         </partAndSerialNumber>
+      </identNumber>
+      <reqQuantity>As required</reqQuantity>
+   </embeddedSupplyDescr>
+</sbIndividualSupply>

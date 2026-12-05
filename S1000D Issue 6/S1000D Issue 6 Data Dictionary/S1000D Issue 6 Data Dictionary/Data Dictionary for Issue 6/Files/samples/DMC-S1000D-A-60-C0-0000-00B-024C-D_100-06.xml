@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcSummativeEvaluation>
+   <title>Summative evaluation</title>
+   <description>
+      <para>The summative evaluation will be conducted at two time frames: first, immediately after the training takes place, and second, 6 months after the training was conducted.</para>
+   </description>
+   <lcImmediatePerformanceCompetence>
+      <description>
+         <para>The immediate performance change will be evaluated during the hands-on assessment conducted at the end of the training. This assessment will determine if the training had the desired immediate effect.</para>
+      </description>
+   </lcImmediatePerformanceCompetence>
+   <lcJobTransfer>
+      <description>
+         <para>At a time of 6 months after the course is provided to the couriers, a survey will be taken to determine if the training allowed the couriers to conduct their own repairs and reduce the number of breakdown pickups by the company.</para>
+      </description>
+   </lcJobTransfer>
+   <lcOrganizationalImpact>
+      <description>
+         <para>At a time of 6 months after the start of the training program, Speedy Couriers will evaluate the data in order to determine if breakdown service has decreased and on-time delivery has increased.</para>
+      </description>
+   </lcOrganizationalImpact>
+</lcSummativeEvaluation>

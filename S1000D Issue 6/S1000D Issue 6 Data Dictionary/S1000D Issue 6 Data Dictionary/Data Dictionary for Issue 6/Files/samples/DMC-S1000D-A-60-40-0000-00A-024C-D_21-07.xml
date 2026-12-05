@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<observedFault faultCode="NYCJD02" id="flt-0001">
+   <faultDescr>
+      <descr>The lights are set to the dim position.</descr>
+   </faultDescr>
+   <contextAndIsolationInfo>
+      <isolationInfo>
+         <lruItem>
+            <lru/>
+         </lruItem>
+      </isolationInfo>
+   </contextAndIsolationInfo>
+</observedFault>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecisionExplanation>
+   <para>Occassionally, it is necessary to include a figure (optionally with a primary title). For this reason, the path "//commonInfo/title" and the path "//commonInfo/figure" are not prohibited.</para>
+   <para>The path "//commonInfo/para" must be prohibited to prevent a &lt;para&gt; and a &lt;commonInfoDescrPara&gt; from appearing at the same level.</para>
+</brDecisionExplanation>

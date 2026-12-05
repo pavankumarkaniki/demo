@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<possibleCauseGroup>
+   <lru id="pc1">
+      <name>ACTUATOR-AIR INTAKE FLAP</name>
+      <functionalItemRef functionalItemNumber="516KB"/>
+   </lru>
+   <wiringPossibleCause id="pc2">
+      <wiringPossibleCauseFrom>
+         <functionalItemRef functionalItemNumber="4926VC"/>
+         <contactIdentification contactIdent="3"/>
+      </wiringPossibleCauseFrom>
+      <wiringPossibleCauseTo>
+         <name>ground point</name>
+      </wiringPossibleCauseTo>
+   </wiringPossibleCause>
+   <otherPossibleCause id="pc3">Lubrication of the NLG</otherPossibleCause>
+   <sru id="pc4">
+      <identNumber>
+         <manufacturerCode>KT666</manufacturerCode>
+         <partAndSerialNumber>
+            <partNumber>TIRES-010101</partNumber>
+         </partAndSerialNumber>
+      </identNumber>
+   </sru>
+</possibleCauseGroup>

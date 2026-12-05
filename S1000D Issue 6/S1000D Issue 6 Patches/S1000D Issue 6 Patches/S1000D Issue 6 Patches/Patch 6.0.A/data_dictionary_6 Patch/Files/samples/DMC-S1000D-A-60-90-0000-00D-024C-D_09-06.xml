@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<temperature>
+   <minTemperature unitOfMeasure="degC">-10</minTemperature>
+   <maxTemperature unitOfMeasure="degC">60</maxTemperature>
+</temperature>

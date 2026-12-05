@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqSafety>
+   <safetyRqmts>
+      <warning>
+         <warningAndCautionPara>Sellinium-X is corrosive. Do not get it on your skin.
+Do not drink it. Use it in a well ventilated area.</warningAndCautionPara>
+      </warning>
+      <warning>
+         <warningAndCautionPara>Make sure you read the standard reqSafety conditions
+that are given in <dmRef>
+               <dmRefIdent>
+                  <dmCode assyCode="00"
+                          disassyCode="00"
+                          disassyCodeVariant="A"
+                          infoCode="012"
+                          infoCodeVariant="A"
+                          itemLocationCode="D"
+                          modelIdentCode="AE"
+                          subSubSystemCode="0"
+                          subSystemCode="0"
+                          systemCode="00"
+                          systemDiffCode="A"/>
+               </dmRefIdent>
+            </dmRef>.</warningAndCautionPara>
+      </warning>
+   </safetyRqmts>
+</reqSafety>

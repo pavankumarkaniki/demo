@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqCondNoRef>
+   <reqCond>Turn power off.</reqCond>
+   <variablePostSet>
+      <assertion>
+         <variableRef variableName="powerApplied"/>
+         <expression>
+            <booleanValue>
+               <falseValue/>
+            </booleanValue>
+         </expression>
+      </assertion>
+   </variablePostSet>
+</reqCondNoRef>

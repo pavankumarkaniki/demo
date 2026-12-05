@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbSupportEquipSet id="mat-0001"
+                   sbMaterialType="sbmt01"
+                   sbMaterialIdent="BSK-TLST-200"
+                   sbMaterialIssue="001"
+                   sbProcurableFlag="1"
+                   sbSupplierValue="manufacturer">
+   <name>Saw tool set</name>
+   <sbProcurementInfo>
+...
+</sbProcurementInfo>
+   <sbIndustrySupport>
+...
+</sbIndustrySupport>
+   <sbIndividualSupportEquip sbMaterialType="sbmt01">
+...
+</sbIndividualSupportEquip>
+   <sbIndividualSupportEquip sbMaterialType="sbmt01">
+...
+</sbIndividualSupportEquip>
+</sbSupportEquipSet>

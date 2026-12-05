@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqCondPm>
+   <reqCond>Gather the following publication.</reqCond>
+   <pmRef>
+      <pmRefIdent>
+         <pmCode modelIdentCode="FRIGATE124ALFA"
+                 pmIssuer="01233"
+                 pmNumber="01234"
+                 pmVolume="01"/>
+      </pmRefIdent>
+   </pmRef>
+</reqCondPm>

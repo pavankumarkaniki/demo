@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isolationStepAlts id="stpc-0001">
+   <isolationStep id="stp-0001">
+      <action>To do a check of the tire for damage</action>
+      <isolationStepQuestion>Is there damage to the tire?</isolationStepQuestion>
+      <isolationStepAnswer>
+         <yesNoAnswer>
+            <yesAnswer nextActionRefId="stp-0003"/>
+            <noAnswer nextActionRefId="stp-0004"/>
+         </yesNoAnswer>
+      </isolationStepAnswer>
+   </isolationStep>
+   <isolationStep id="stp-0002">
+      <action>To do a check of the wheel for damage</action>
+      <isolationStepQuestion>Is there damage to the wheel?</isolationStepQuestion>
+      <isolationStepAnswer>
+         <yesNoAnswer>
+            <yesAnswer nextActionRefId="stp-0005"/>
+            <noAnswer nextActionRefId="stp-0006"/>
+         </yesNoAnswer>
+      </isolationStepAnswer>
+   </isolationStep>
+</isolationStepAlts>

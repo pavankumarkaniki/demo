@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productAttribute id="serialNumber">
+   <name>Serial number</name>
+   <displayName>SN</displayName>
+   <descr>Serial number etched on the bicycle frame</descr>
+   <prompt>
+      <paraBasic>Serial Number (locate under the bottom bracket where the two pedal cranks meet)</paraBasic>
+   </prompt>
+</productAttribute>

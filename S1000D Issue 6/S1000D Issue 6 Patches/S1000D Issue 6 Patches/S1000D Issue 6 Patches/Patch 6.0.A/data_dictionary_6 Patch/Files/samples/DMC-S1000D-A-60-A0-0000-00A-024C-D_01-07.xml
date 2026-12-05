@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkListIntervals>
+   <checkListInterval id="cl01">500 h</checkListInterval>
+   <checkListInterval id="cl02">1000 h</checkListInterval>
+</checkListIntervals>

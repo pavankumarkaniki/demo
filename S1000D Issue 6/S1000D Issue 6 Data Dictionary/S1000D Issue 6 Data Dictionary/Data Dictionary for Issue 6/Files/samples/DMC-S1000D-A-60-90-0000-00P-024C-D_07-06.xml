@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<descrElectricalEquip>
+   <descrFunctionalItemRef>
+      <fieldName>Functional item</fieldName>
+      <descr>Each item of equipment within a system / circuit is identified by its circuit code with a sequential number before it (eg, 1AG). If items of equipment are used by more than one system, they are identified by the use of a systems letter V. The systems letter V will have an equipment sequential number before it. The second letter after the V identifies the type of equipment used, and is identified within the system V. Connectors are identified by an additional letter. The letter will come after the equipment ident (eg, 1AGA).</descr>
+      <refs>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="1B"
+                       systemDiffCode="B"
+                       systemCode="91"
+                       subSystemCode="0"
+                       subSubSystemCode="0"
+                       assyCode="12"
+                       disassyCode="02"
+                       disassyCodeVariant="A"
+                       infoCode="018"
+                       infoCodeVariant="A"
+                       itemLocationCode="A"/>
+            </dmRefIdent>
+         </dmRef>
+      </refs>
+   </descrFunctionalItemRef>
+</descrElectricalEquip>

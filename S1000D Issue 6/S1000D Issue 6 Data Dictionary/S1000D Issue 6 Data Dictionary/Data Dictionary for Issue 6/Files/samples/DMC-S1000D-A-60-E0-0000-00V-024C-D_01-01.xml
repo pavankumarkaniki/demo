@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+    <commonRepository>
+        <hazardRepository>
+            <hazardSpec id="hz-explosive-0001">
+                <hazardIdent hazardIdentNumber="hzd-explosive-1"/>
+                <symbol infoEntityIdent="ICN-UNECE-GHS01-001-01"/>
+                <hazardousClass hazardousClassValue="hz01"/>
+                <safetyInformation supplementalSafetyCategory="ssc01">Heating
+                    may cause an explosion.</safetyInformation>
+            </hazardSpec>
+            <hazardSpec id="hz-exclamation-0001">
+                <hazardIdent hazardIdentNumber="hzd-exclamation-1"/>
+                <symbol infoEntityIdent="ICN-UNECE-GHS07-001-01"/>
+                <hazardousClass hazardousClassValue="hz07"/>
+                <safetyInformation supplementalSafetyCategory="ssc01">Harmful if
+                    swallowed.</safetyInformation>
+            </hazardSpec>
+        </hazardRepository>
+    </commonRepository>
+</content>

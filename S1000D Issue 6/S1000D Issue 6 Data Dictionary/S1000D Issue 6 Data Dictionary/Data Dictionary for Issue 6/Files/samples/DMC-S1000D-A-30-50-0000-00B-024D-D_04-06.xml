@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<address>
+   <street>Heaven street</street>
+   <postalZipCode>99999</postalZipCode>
+   <city>Saint Vitus</city>
+   <country>UTOPIA</country>
+   <phoneNumber>111 222 333 444</phoneNumber>
+   <faxNumber>111 222 333 445</faxNumber>
+   <email>customers_services@utopia.com</email>
+   <email>info@utopia.com</email>
+   <internet>www.utopia.customers.services.online.com</internet>
+   <internet>www.utopia.online.com</internet>
+</address>

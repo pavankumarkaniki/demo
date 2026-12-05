@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wireInstallationCode>
+   <preparationInfo>
+      <instructionIdent>PRE609</instructionIdent>
+      <refs>
+         <dmRef>
+            <dmRefIdent>
+               <dmCode modelIdentCode="1B"
+                       systemDiffCode="B"
+                       systemCode="20"
+                       subSystemCode="9"
+                       subSubSystemCode="0"
+                       assyCode="16"
+                       disassyCode="09"
+                       disassyCodeVariant="A"
+                       infoCode="010"
+                       infoCodeVariant="A"
+                       itemLocationCode="D"/>
+            </dmRefIdent>
+         </dmRef>
+      </refs>
+   </preparationInfo>
+</wireInstallationCode>

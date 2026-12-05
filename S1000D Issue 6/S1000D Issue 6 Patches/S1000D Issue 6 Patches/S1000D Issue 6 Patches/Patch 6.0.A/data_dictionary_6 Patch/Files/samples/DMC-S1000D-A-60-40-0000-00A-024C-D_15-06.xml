@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isolateDetectedFault>
+   <lruItem>
+      <lru>
+         <name>Rear wheel</name>
+         <identNumber>
+            <manufacturerCode>KZ333</manufacturerCode>
+            <partAndSerialNumber>
+               <partNumber>WH-001</partNumber>
+            </partAndSerialNumber>
+         </identNumber>
+      </lru>
+   </lruItem>
+</isolateDetectedFault>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<contactDescrGroup>
+   <contactDescr>
+      <contact contactIdent="1"/>
+   </contactDescr>
+   <contactDescr>
+      <contact contactIdent="2"/>
+   </contactDescr>
+</contactDescrGroup>

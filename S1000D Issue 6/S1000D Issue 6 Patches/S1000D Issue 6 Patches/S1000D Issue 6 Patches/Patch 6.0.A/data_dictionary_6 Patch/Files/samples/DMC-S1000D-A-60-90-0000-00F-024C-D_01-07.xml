@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <standardPartGroup>
+      <connectorGroup>
+         <connector>
+            <partNumber>JN1003S-12</partNumber>
+         </connector>
+         <connector>
+            <partNumber>JN1018QC020</partNumber>
+         </connector>
+      </connectorGroup>
+   </standardPartGroup>
+</wiringData>

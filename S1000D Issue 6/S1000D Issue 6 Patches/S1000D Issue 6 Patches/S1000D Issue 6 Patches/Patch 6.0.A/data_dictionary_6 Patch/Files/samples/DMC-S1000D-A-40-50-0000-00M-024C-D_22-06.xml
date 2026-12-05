@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reasonForUpdate>
+   <simpleRefPara id="rfu-001">Updated to include requirements of <externalPubRef>
+         <externalPubRefIdent>
+            <externalPubCode>JSP-ORT-1ON</externalPubCode>
+            <externalPubTitle>Modification of handlebar mountings to give extra strength in downhill racing.</externalPubTitle>
+         </externalPubRefIdent>
+      </externalPubRef>.
+</simpleRefPara>
+   <simpleRefPara id="rfu-002">Updated to incorporate the scope of data module <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="ME"
+                    systemDiffCode="B"
+                    systemCode="34"
+                    subSystemCode="1"
+                    subSubSystemCode="1"
+                    assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="A"
+                    infoCode="251"
+                    infoCodeVariant="A"
+                    itemLocationCode="C"/>
+         </dmRefIdent>
+      </dmRef>.
+</simpleRefPara>
+</reasonForUpdate>

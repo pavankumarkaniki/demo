@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringPossibleCause id="pc2">
+   <wiringPossibleCauseFrom>
+      <functionalItemRef functionalItemNumber="59KD">
+         <name>ECB-APU ELECTRONIC CONTROL BOX</name>
+      </functionalItemRef>
+      <contactIdentification contactIdent="AC/3"/>
+   </wiringPossibleCauseFrom>
+   <wiringPossibleCauseTo>
+      <functionalItemRef functionalItemNumber="4926VC"/>
+      <contactIdentification contactIdent="1"/>
+   </wiringPossibleCauseTo>
+</wiringPossibleCause>

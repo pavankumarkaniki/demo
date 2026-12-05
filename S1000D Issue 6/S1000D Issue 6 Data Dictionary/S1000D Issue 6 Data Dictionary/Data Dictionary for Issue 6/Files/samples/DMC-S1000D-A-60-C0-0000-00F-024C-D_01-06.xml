@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcInteraction shuffle="1" weightingFactor="25" attempts="2">
+   <lcTrueFalse>
+      <title/>
+      <lcQuestion>
+         <description>
+            <para>Select your answer, and then click NEXT.</para>
+            <para>All bike tires require an inner tube?</para>
+         </description>
+      </lcQuestion>
+      <lcAnswerOptionGroup>
+         <lcAnswerOption>
+            <lcAnswerOptionContent>
+               <description>
+                  <para>True</para>
+               </description>
+            </lcAnswerOptionContent>
+         </lcAnswerOption>
+         <lcAnswerOption>
+            <lcAnswerOptionContent>
+               <description>
+                  <para>False</para>
+               </description>
+            </lcAnswerOptionContent>
+            <lcCorrectResponse lcName="lcCorrectResponse"/>
+         </lcAnswerOption>
+      </lcAnswerOptionGroup>
+      <lcFeedbackItemGroup>...</lcFeedbackItemGroup>
+   </lcTrueFalse>
+</lcInteraction>

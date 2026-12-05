@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taskDefinitionAlts>
+   <taskDefinition taskIdent="31-010-01" taskCode="taskcd01">
+      <task>
+...
+</task>
+      <relatedTask taskIdent="23-050-02" relatedTaskDescr="after"/>
+   </taskDefinition>
+   <taskDefinition taskIdent="31-010-02" taskCode="taskcd02">
+      <task>
+...
+</task>
+      <relatedTask taskIdent="23-060-02" relatedTaskDescr="before"/>
+   </taskDefinition>
+</taskDefinitionAlts>

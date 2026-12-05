@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reqSpares>
+   <spareDescrGroup>
+      <spareDescr id="spa-0987">
+         <name>Blade, LP Compressor</name>
+         <natoStockNumber natoSupplyClass="2840"
+                          natoCodificationBureau="99"
+                          natoItemIdentNumberCore="1234524"/>
+         <catalogSeqNumberRef modelIdentCode="E2"
+                              systemDiffCode="A"
+                              systemCode="72"
+                              subSystemCode="3"
+                              subSubSystemCode="2"
+                              assyCode="10"
+                              figureNumber="01"
+                              figureNumberVariant="A"
+                              item="010"
+                              itemVariant="A"
+                              itemLocationCode="D"
+                              itemSeqNumberValue="00A"/>
+         <reqQuantity unitOfMeasure="EA">23</reqQuantity>
+         <footnoteRemarks>
+            <footnoteRef internalRefId="ftn-0001"/>
+         </footnoteRemarks>
+      </spareDescr>
+      <spareDescr id="spa-0752">
+         <name>Retainer, Blade, LP Compressor</name>
+         <natoStockNumber natoSupplyClass="2840"
+                          natoCodificationBureau="99"
+                          natoItemIdentNumberCore="1234584"/>
+         <catalogSeqNumberRef modelIdentCode="E2"
+                              systemDiffCode="A"
+                              systemCode="72"
+                              subSystemCode="3"
+                              subSubSystemCode="2"
+                              assyCode="10"
+                              figureNumber="01"
+                              figureNumberVariant="A"
+                              item="040"
+                              itemVariant="A"
+                              itemLocationCode="D"
+                              itemSeqNumberValue="00A"/>
+         <reqQuantity unitOfMeasure="EA">23</reqQuantity>
+         <footnoteRemarks>
+            <footnoteRef internalRefId="ftn-0001"/>
+         </footnoteRemarks>
+      </spareDescr>
+      <footnote id="ftn-0001">
+         <para>Make sure that the blade is the good one</para>
+      </footnote>
+   </spareDescrGroup>
+</reqSpares>

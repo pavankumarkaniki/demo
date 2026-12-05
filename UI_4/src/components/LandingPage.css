@@ -1,0 +1,379 @@
+
+/* =========================================
+   TECHNICAL PUBLICATIONS
+   ANIMATED GRADIENT TEXT
+========================================= */
+
+.technical-publications {
+  display: inline-block;
+  position: relative;
+
+  color: transparent;
+
+  background: linear-gradient(
+    110deg,
+    #7c3aed 0%,
+    #a855f7 20%,
+    #c084fc 40%,
+    #6366f1 60%,
+    #a855f7 80%,
+    #7c3aed 100%
+  );
+
+  background-size: 300% auto;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  animation:
+    techGradient 6s ease-in-out infinite,
+    techGlow 3s ease-in-out infinite;
+}
+
+/* LIGHT SCANNING EFFECT */
+
+.technical-publications::after {
+  content: attr(data-text);
+
+  position: absolute;
+  inset: 0;
+
+  color: transparent;
+  pointer-events: none;
+
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.85) 48%,
+    transparent 60%
+  );
+
+  background-size: 250% 100%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  animation: techScan 4s ease-in-out infinite;
+}
+
+/* GRADIENT MOTION */
+
+@keyframes techGradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  50% {
+    background-position: 100% center;
+  }
+
+  100% {
+    background-position: 0% center;
+  }
+}
+
+/* TEXT GLOW */
+
+@keyframes techGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 0 rgba(139, 92, 246, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 8px rgba(139, 92, 246, 0.3));
+  }
+}
+
+/* LIGHT SCAN */
+
+@keyframes techScan {
+  0%, 100% {
+    background-position: -150% center;
+  }
+
+  50% {
+    background-position: 150% center;
+  }
+}
+
+/* CAD THEME */
+
+.cad-grid-light .technical-publications {
+  background-image: linear-gradient(
+    110deg,
+    #6d28d9,
+    #9333ea,
+    #6366f1,
+    #a855f7,
+    #6d28d9
+  );
+
+  background-size: 300% auto;
+}
+
+/* =========================================
+   EXPERIENCE CARDS
+========================================= */
+
+.experience-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 24px;
+
+  border: 1px solid;
+  border-radius: 16px;
+
+  min-height: 205px;
+
+  transition:
+    transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.4s ease,
+    border-color 0.4s ease,
+    background-color 0.4s ease;
+
+  animation: cardEntrance 0.7s ease both;
+}
+
+/* STAGGERED CARD ENTRANCE */
+
+.experience-card:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.experience-card:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.experience-card:nth-child(3) {
+  animation-delay: 0.19s;
+}
+
+.experience-card:nth-child(4) {
+  animation-delay: 0.26s;
+}
+
+.experience-card:nth-child(5) {
+  animation-delay: 0.33s;
+}
+
+.experience-card:nth-child(6) {
+  animation-delay: 0.40s;
+}
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CARD CONTENT */
+
+.experience-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* ANIMATED LIGHT SWEEP */
+
+.experience-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(168, 85, 247, 0.06) 40%,
+    rgba(192, 132, 252, 0.20) 50%,
+    rgba(168, 85, 247, 0.06) 60%,
+    transparent 80%
+  );
+
+  transform: translateX(-120%);
+
+  transition: transform 0.8s ease;
+}
+
+/* AMBIENT PURPLE GLOW */
+
+.experience-card::after {
+  content: "";
+
+  position: absolute;
+
+  top: -85px;
+  right: -85px;
+
+  width: 190px;
+  height: 190px;
+
+  border-radius: 50%;
+
+  background: rgba(139, 92, 246, 0.16);
+
+  filter: blur(55px);
+
+  opacity: 0;
+
+  z-index: 0;
+
+  pointer-events: none;
+
+  transition: opacity 0.5s ease;
+}
+
+/* HOVER EFFECT */
+
+.experience-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(168, 85, 247, 0.7);
+
+  box-shadow:
+    0 15px 35px rgba(109, 40, 217, 0.14),
+    0 0 25px rgba(139, 92, 246, 0.10);
+}
+
+.experience-card:hover::before {
+  transform: translateX(120%);
+}
+
+.experience-card:hover::after {
+  opacity: 1;
+}
+
+/* =========================================
+   EXPERIENCE CARD ICONS
+========================================= */
+
+.experience-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  margin-bottom: 16px;
+
+  position: relative;
+
+  transition:
+    transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.4s ease;
+}
+
+.experience-card:hover .experience-icon {
+  transform: scale(1.13) rotate(-8deg);
+
+  box-shadow:
+    0 6px 18px rgba(139, 92, 246, 0.2);
+}
+
+/* CARD TITLE */
+
+.experience-card h3 {
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.experience-card:hover h3 {
+  color: #a78bfa;
+  transform: translateX(3px);
+}
+
+/* CARD DESCRIPTION */
+
+.experience-card p {
+  transition: color 0.3s ease;
+}
+
+/* =========================================
+   CAD PAPER THEME
+========================================= */
+
+.cad-grid-light .experience-card {
+  background-color: #ffffff;
+}
+
+.cad-grid-light .experience-card:hover {
+  background-color: #fdfbff;
+
+  box-shadow:
+    0 15px 35px rgba(109, 40, 217, 0.10),
+    0 0 0 1px rgba(168, 85, 247, 0.12);
+}
+
+.cad-grid-light .experience-card:hover h3 {
+  color: #7c3aed;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+.experience-card:not(.bg-white):hover {
+  background-color: #151725;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .experience-card {
+    min-height: auto;
+  }
+
+  .experience-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (max-width: 480px) {
+  .technical-publications {
+    white-space: normal;
+  }
+
+  .experience-card {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .technical-publications,
+  .technical-publications::after,
+  .experience-card,
+  .experience-card::before,
+  .experience-card::after,
+  .experience-icon,
+  .experience-card h3,
+  .experience-card p {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .experience-card {
+    opacity: 1;
+    transform: none;
+  }
+}

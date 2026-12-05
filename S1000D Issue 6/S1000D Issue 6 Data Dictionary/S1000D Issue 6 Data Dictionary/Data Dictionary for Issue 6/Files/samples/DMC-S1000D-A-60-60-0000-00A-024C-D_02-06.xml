@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<elseIf>
+   <caseCond>Clamp loose</caseCond>
+   <crewDrillStep>
+      <crewProcedureName>
+         <para>Tighten clamp</para>
+      </crewProcedureName>
+   </crewDrillStep>
+</elseIf>

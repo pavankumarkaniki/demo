@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbLimit applicRefId="app-0001">
+   <sbInstructionRef>
+      <refs>...
+</refs>
+   </sbInstructionRef>
+   <sbTimeCompliance sbTimeComplianceType="sbtct01">
+      <limit limitTypeValue="po">
+         <threshold thresholdUnitOfMeasure="th02">
+            <thresholdValue>1000</thresholdValue>
+         </threshold>
+      </limit>
+   </sbTimeCompliance>
+   <sbTimeCompliance sbTimeComplianceType="sbtct02">
+      <limit limitTypeValue="po">
+         <threshold thresholdUnitOfMeasure="th03">
+            <thresholdValue>3</thresholdValue>
+         </threshold>
+         <remarks>
+            <simplePara>After issuance of the Service bulletin</simplePara>
+         </remarks>
+      </limit>
+   </sbTimeCompliance>
+</sbLimit>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<s1000dSchemas containerXsd="1"
+               descriptXsd="1"
+               dmlXsd="1"
+               ddnXsd="1"
+               brexXsd="1"
+               frontmatterXsd="1"
+               procedXsd="1"
+               crewXsd="1"
+               sbXsd="1"
+               comrepXsd="1"
+               pmXsd="1"
+               updateXsd="1"/>

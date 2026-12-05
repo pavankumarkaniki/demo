@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<enterpriseSpec>
+   <enterpriseIdent manufacturerCodeValue="00000"/>
+   <enterpriseName>Greasy Bikes Co. Plc
+</enterpriseName>
+   <businessUnit>
+      <businessUnitName>Heavy bikes</businessUnitName>
+      <businessUnitAddress>
+         <street>Off Road 66</street>
+         <postalZipCode>12587</postalZipCode>
+         <city>Noway</city>
+         <country>Atlantis</country>
+      </businessUnitAddress>
+   </businessUnit>
+</enterpriseSpec>

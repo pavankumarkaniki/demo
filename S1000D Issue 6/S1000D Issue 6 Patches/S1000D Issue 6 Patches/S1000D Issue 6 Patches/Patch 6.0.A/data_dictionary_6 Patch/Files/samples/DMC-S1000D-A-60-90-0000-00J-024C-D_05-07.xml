@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sleeveDiameter>
+   <minDiameter unitOfMeasure="mm">2,04</minDiameter>
+   <maxDiameter unitOfMeasure="mm">5,08</maxDiameter>
+</sleeveDiameter>

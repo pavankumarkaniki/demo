@@ -1,0 +1,37 @@
+:root {
+/* 4.1 */
+/*
+--frontpageMainBG: #298cefff; 
+--GenericMainBG: #298cef88;
+ */
+
+/* 4.2 */
+/*
+--frontpageMainBG: #990099ff; 
+--GenericMainBG: #df7ddf88; 
+*/
+
+/*5.0 */
+/*
+--frontpageMainBG: #cc5533ff; 
+--GenericMainBG: #f7987c;
+*/
+
+/*6.0 */    
+ 
+--frontpageMainBG: #8e95b1ff; 
+--GenericMainBG: #bfcde0ff; 
+ 
+ 
+--black: #000505ff;
+/* highlighted selection */
+--space-cadet: #F28735;
+/* S1000D lila */
+--ultra-violet: #5d5d81ff;
+/* link not selected */
+--link-blue: #E05E2F;
+--white: #fefcfdff;
+--detail-border: #DDDDDD;
+--light-gray: #B8B8B8;
+--dark-gray: #949494;
+}

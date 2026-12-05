@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcNonTrainingInterventions>
+   <title>Non-training interventions</title>
+   <description>
+      <para>The following information identifies various non-training interventions intended to reduce the performance gaps of couriers working at Speedy Courier, Inc. Final design requirements and criteria of each non-training component shall be defined at a later time.</para>
+   </description>
+   <lcPerformanceSupport>
+      <description>
+         <para>Bike couriers shall be provided a Quick fix guide that outlines the five most common bike breakdowns. This guide contains the processes to address each of the five breakdown types.</para>
+      </description>
+   </lcPerformanceSupport>
+   <lcJobDesign>
+      <description>
+         <para>Two changes will be made to the courier job to better align incentives with the company's goals. First, couriers will not receive the commission for a delivery if the breakdown service is used for a repair that could have been made "in the field." Second, couriers will be placed under a tiered bonus program that rewards calling in the breakdown service for repairs listed in their Quick fix guide.</para>
+      </description>
+   </lcJobDesign>
+   <lcPersonalDevelopment>
+      <description>
+         <para>Bike couriers that are failing to meet the defined time limit for any repair task listed in their manual will be required to practice those tasks twice per week. They will be assigned a mentor while performing the tasks. When they demonstrate that they can perform the repairs within the time limit, they will no longer be required to perform these task rehearsals.</para>
+      </description>
+   </lcPersonalDevelopment>
+   <lcHumanResourceDevelopment>
+      <description>
+         <para>New hiring criteria and assessments shall be instituted to evaluate courier applicants' existing skills in basic bike repair and maintenance.</para>
+      </description>
+   </lcHumanResourceDevelopment>
+   <lcOrganizationalCommunication>
+      <description>
+         <para>A designated delegate in the third tier of bike couriers will report courier maintenance statistics directly to the Courier Manager on the last Friday of each month. The statistics will be entered directly into the Courier Manager's Maintenance Awareness (CMMA) tool.</para>
+      </description>
+   </lcOrganizationalCommunication>
+   <lcOrganizationalDesign>
+      <description>
+         <para>Couriers will be structured into three tiers. The base tier will be new hires with no experience. The second tier will be couriers with 1-3 years of experience. The third tier will be couriers with 4+ years of experience, and will include supervisory-level couriers.</para>
+      </description>
+   </lcOrganizationalDesign>
+</lcNonTrainingInterventions>

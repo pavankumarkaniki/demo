@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbReplacementSb>
+   <refs>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode modelIdentCode="S1000DBIKE"
+                    systemDiffCode="AAA"
+                    systemCode="D00"
+                    subSystemCode="0"
+                    subSubSystemCode="0"
+                    assyCode="02"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="930"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"/>
+         </dmRefIdent>
+      </dmRef>
+   </refs>
+</sbReplacementSb>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pushButton>
+   <prompt>
+      <paraBasic>View video</paraBasic>
+   </prompt>
+   <externalApplication application="videoApp">
+      <paraBasic>S1000D and Me</paraBasic>
+   </externalApplication>
+</pushButton>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<supportEquipDescr id="seq-0001">
+   <name>Specialist toolset</name>
+   <identNumber>
+      <manufacturerCode>KZ666</manufacturerCode>
+      <partAndSerialNumber>
+         <partNumber>BSK-TLST-001</partNumber>
+      </partAndSerialNumber>
+   </identNumber>
+   <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+</supportEquipDescr>

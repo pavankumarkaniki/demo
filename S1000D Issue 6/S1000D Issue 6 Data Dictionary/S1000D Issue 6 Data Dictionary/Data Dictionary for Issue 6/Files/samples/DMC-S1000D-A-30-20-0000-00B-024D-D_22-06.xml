@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brAudit>
+   <brDecisionRef brDecisionIdentNumber="K0378-00125"/>
+   <brAction brActionOwner="K0378-PSmith" brActionCompleted="1">
+      <para>Clarify whether all partners in the project agree to use common info. Clarify the pro and con reasons and communicate the result to the project management at all partners sides.</para>
+   </brAction>
+   <brCurrentStatus brStatus="brst01">
+      <brStatusDate year="2015" month="05" day="25"/>
+   </brCurrentStatus>
+</brAudit>

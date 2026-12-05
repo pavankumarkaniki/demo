@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<circuitBreakerDescr>
+   <circuitBreakerRef circuitBreakerType="cbt02" circuitBreakerNumber="800RT"/>
+   <name>GLIDE ANT2 SWGT RELAY</name>
+   <accessPointRef accessPointNumber="2502VU" accessPointTypeValue="accpnl02"/>
+   <circuitBreakerLocation>SSPC</circuitBreakerLocation>
+</circuitBreakerDescr>

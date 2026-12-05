@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<contactInfo>
+   <contact contactIdent="GND"/>
+   <wireConnectionCode>
+      <electricalPotential>
+         <contactOrderValue>1</contactOrderValue>
+      </electricalPotential>
+   </wireConnectionCode>
+   <networkAnalysisCode>01</networkAnalysisCode>
+   <groupCode>G1-</groupCode>
+</contactInfo>

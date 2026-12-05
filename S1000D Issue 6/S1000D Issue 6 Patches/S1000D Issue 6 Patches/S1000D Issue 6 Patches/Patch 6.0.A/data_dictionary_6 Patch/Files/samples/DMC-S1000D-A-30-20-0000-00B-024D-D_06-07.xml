@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecisionValueGroup>
+   <brDecisionValue brDecisionValueRegistered="SF815">
+      <para>SIOM</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="U8025">
+      <para>UK MoD</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="1L6T4">
+      <para>LOGSA</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="07GB6">
+      <para>BTAS COE</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="0DVT5">
+      <para>EMC Corporation</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="06RT9">
+</brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="FAPE3">
+      <para>Airbus</para>
+   </brDecisionValue>
+   <brDecisionValue brDecisionValueRegistered="C3002">
+      <para>ESG</para>
+   </brDecisionValue>
+</brDecisionValueGroup>

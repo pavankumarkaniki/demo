@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmStatus>
+   <security securityClassification="01"/>
+   <responsiblePartnerCompany enterpriseCode="B6865">
+      <enterpriseName>ASD</enterpriseName>
+   </responsiblePartnerCompany>
+   <applic>
+      <displayText>
+         <simplePara>ALL</simplePara>
+      </displayText>
+   </applic>
+   <brexDmRef>...</brexDmRef>
+   <qualityAssurance>
+      <unverified/>
+   </qualityAssurance>
+</pmStatus>

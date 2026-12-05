@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmRef>
+   <pmRefIdent>
+      <pmCode modelIdentCode="S1000DBIKE"
+              pmIssuer="SF518"
+              pmNumber="00003"
+              pmVolume="00"/>
+   </pmRefIdent>
+   <pmRefAddressItems>
+      <pmTitle>Bike manuals</pmTitle>
+      <issueDate year="2007" month="02" day="28"/>
+   </pmRefAddressItems>
+</pmRef>

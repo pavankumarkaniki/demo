@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<para>
+   <footnote id="ftn-1234" footnoteMark="num">
+      <para>A footnote is used to further define information and it is printed at the bottom of the page</para>
+   </footnote>
+</para>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmSegmentRef targetPath="//mainProcedure">
+   <dmRefIdent>
+      <dmCode modelIdentCode="S1000DBIKE"
+              systemDiffCode="AAA"
+              systemCode="DA2"
+              subSystemCode="2"
+              subSubSystemCode="0"
+              assyCode="00"
+              disassyCode="00"
+              disassyCodeVariant="AA"
+              infoCode="520"
+              infoCodeVariant="A"
+              itemLocationCode="A"/>
+      <issueInfo issueNumber="007" inWork="00"/>
+   </dmRefIdent>
+   <dmRefAddressItems>
+      <dmTitle>
+         <techName>Handlebar</techName>
+         <infoName>Remove procedures</infoName>
+      </dmTitle>
+   </dmRefAddressItems>
+</dmSegmentRef>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecisionPointContent>
+   <title>Use of the optional element &lt;commonInfo&gt;</title>
+   <brDecisionPointText>Decide whether to use the element &lt;commonInfo&gt;, when to use the element, and give guidance and rules that will make sure it is consistently used.&#xD;</brDecisionPointText>
+   <brDecisionPointValueGroup brDecisionValueSelection="single"/>
+   <brDecisionPointExplanation>
+      <para>The &lt;commonInfo&gt; structure allows for multiple methods of authoring. In order for a publication to maintain consistent authoring (benefiting style sheets and user-legibility), authoring methods should be kept to a minimum.</para>
+   </brDecisionPointExplanation>
+</brDecisionPointContent>

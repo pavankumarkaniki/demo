@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routing>
+   <clippingPoint>271-11</clippingPoint>
+   <clippingPoint>271-12</clippingPoint>
+   <feedThru>
+      <functionalItemRef functionalItemNumber="42XU4T"/>
+   </feedThru>
+</routing>

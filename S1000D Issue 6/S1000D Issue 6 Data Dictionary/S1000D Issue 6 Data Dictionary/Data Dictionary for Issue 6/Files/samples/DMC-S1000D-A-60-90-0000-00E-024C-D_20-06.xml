@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiringData>
+   <electricalEquipGroup>
+      <electricalEquipAlts>
+         <electricalEquip equipState="active" applicRefId="app-0001">
+            <functionalItemRef functionalItemNumber="AC1650"/>
+         </electricalEquip>
+         <electricalEquip equipState="notactiv" applicRefId="app-0002">
+            <functionalItemRef functionalItemNumber="AC1651"/>
+         </electricalEquip>
+      </electricalEquipAlts>
+   </electricalEquipGroup>
+</wiringData>

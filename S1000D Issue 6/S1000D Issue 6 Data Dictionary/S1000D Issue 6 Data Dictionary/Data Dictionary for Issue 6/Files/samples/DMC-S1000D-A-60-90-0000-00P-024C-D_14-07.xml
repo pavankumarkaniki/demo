@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<descrWallThickness>
+   <fieldName>Wall thickness</fieldName>
+   <descr>Wall thickness provides the wall thickness information of the conduit in millimeter.</descr>
+</descrWallThickness>

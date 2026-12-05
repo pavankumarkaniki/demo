@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>S1000D Data Dictionary - known issues</title>
+		<link rel="STYLESHEET" type="text/css" href="../css/styles.css" />
+		<script language="javascript" src="../js/functions.js"></script>
+	</head>
+	<body>
+		<div class="popup head">
+			<span>S1000D </span>
+			<span id="popupTitle"></span>
+		</div>
+		<div class="popup issue">
+			<span>Issue</span>
+			<span id="issue"></span>
+			<span id="dash"></span>
+			<span id="inwork"></span>
+		</div>
+		<div class="popup date">
+			<span id="date"></span>
+		</div>
+		<div class="popup">
+			<img class="logo" SRC="../img/s1000d.svg" alt="S1000D logo" />
+		</div>
+		<div class="popup about">
+			<!--<div class="title">
+				<span>Data Dictionary</span>
+				<span id="t_issue"></span>
+				<span id="t_dash"></span>
+				<span id="t_inwork"></span>
+			</div>-->
+			<div class="popuptitle">Errata</div>
+			<div>
+				<ul>
+					<li>Some element may appear twice on the same page.</li>
+					<li>The parents of attributes that are defined as an attribute group are not listed.</li>
+					<li>An extra comma appears at the end of lists.</li>
+					<li>Schema diagrams are generic.</li>
+					<li>At present, there is a bug in the Firefox rendition which causes a ‘null’ error to appear on the screen. The workaround is to click ‘history back’ and reselect the element to display.</li>
+				</ul>
+			</div>
+			<div>These will be rectified in a future release.</div>
+			<div class="popuptitle">Browser Support</div>
+			<div>
+				<ul>
+					<li>Approved browsers:</li>
+					<li>
+						<ul>
+							<li>Firefox</li>
+							<li>Microsoft Edge</li>
+							<li>Google Chrome</li>
+						</ul>
+					</li>
+					<li>Browsers with issues:</li>
+					<li>
+						<ul>
+							<li>n/a</li>
+						</ul>
+					</li>
+					<li>Non-functional browsers:</li>
+					<li>
+						<ul>
+							<li>Microsoft Internet Explorer</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div class="popuptitle">note:</div>
+			<div class="popuptitle">Loading a local file</div>
+			<div> Local files from the same directory and subdirectories were historically treated
+				as being from the same origin. This meant that a file and all its resources could be
+				loaded from a local directory or subdirectory during testing, without triggering a
+				CORS error.</div>
+			<div> Unfortunately this had security implication. Many browsers, including Firefox and
+				Chrome, now treat all local files as having opaque origins (by default). As a
+				result, loading a local file with included local resources will now result in CORS
+				errors. </div>
+			<div><strong>Users who want to use the Data Dictionary locally now need to set up a local
+				server.</strong> As all files are served from the same scheme and domain (localhost) they all
+				have the same origin, and do not trigger cross-origin errors.</div>
+			<div>You can find a <a href="https://gist.github.com/jgravois/5e73b56fa7756fd00b89">a
+					simple guide for getting a local web server set up</a> on GitHub or by asking
+				your preferred Web Search Engine.</div>
+			<div>On Windows systems you may <a
+					href="https://learn.microsoft.com/en-us/previous-versions/ms181052(v=vs.80)"
+					>enable Internet Information Services</a></div>
+		</div>
+		<script>
+    		console.log("starting knownissues");
+    		getSpecIssue();
+		</script>
+	</body>
+</html>

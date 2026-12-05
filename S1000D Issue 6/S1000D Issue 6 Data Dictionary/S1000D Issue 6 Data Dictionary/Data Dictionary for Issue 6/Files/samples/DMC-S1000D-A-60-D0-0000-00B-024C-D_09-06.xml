@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<messageAlts>
+   <message>
+      <prompt>
+         <paraBasic>Age out of range</paraBasic>
+      </prompt>
+   </message>
+</messageAlts>

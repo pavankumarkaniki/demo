@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<electricalEquip equipState="active">
+   <functionalItemRef functionalItemNumber="AC1650"/>
+   <maxMountingPositions>6</maxMountingPositions>
+</electricalEquip>

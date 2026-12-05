@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmSeq>
+   <dmNode>
+      <proceduralStep>
+         <title>Introduction</title>
+         <para>Because you are an inexperienced user, you will be presented a brief introduction on how to operate a bicycle</para>
+      </proceduralStep>
+   </dmNode>
+   <dmNode>
+      <dmRef>
+         <dmRefIdent>
+            <dmCode assyCode="00"
+                    disassyCode="00"
+                    disassyCodeVariant="AA"
+                    infoCode="043"
+                    infoCodeVariant="A"
+                    itemLocationCode="A"
+                    modelIdentCode="S1000DBIKE"
+                    subSubSystemCode="0"
+                    subSystemCode="0"
+                    systemCode="D00"
+                    systemDiffCode="AAA"/>
+         </dmRefIdent>
+      </dmRef>
+   </dmNode>
+</dmSeq>

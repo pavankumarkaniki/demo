@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcObjectiveItem>
+   <title>Enabling objective for SCO 2</title>
+   <description>
+      <para>Describe the steps for installing and removing a bike's steering system.</para>
+   </description>
+   <lcContentIdentifierName>
+      <description>
+         <para>SCO 2 – Steering system installation and removal</para>
+      </description>
+   </lcContentIdentifierName>
+   <dmRef>
+      <dmRefIdent>
+         <dmCode modelIdentCode="S1000DBIKE"
+                 systemDiffCode="AAA"
+                 systemCode="D00"
+                 subSystemCode="0"
+                 subSubSystemCode="0"
+                 assyCode="00"
+                 disassyCode="00"
+                 disassyCodeVariant="AA"
+                 infoCode="100"
+                 infoCodeVariant="A"
+                 itemLocationCode="T"
+                 learnCode="T2G"
+                 learnEventCode="C"/>
+         <issueInfo issueNumber="001" inWork="01"/>
+         <language countryIsoCode="US" languageIsoCode="en"/>
+      </dmRefIdent>
+   </dmRef>
+</lcObjectiveItem>

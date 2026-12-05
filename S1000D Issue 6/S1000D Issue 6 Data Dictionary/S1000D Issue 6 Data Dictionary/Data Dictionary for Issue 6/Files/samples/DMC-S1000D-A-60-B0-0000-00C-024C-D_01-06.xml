@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbMaterialSet>
+   <sbMaterialDescr>
+      <sbMaterialSetRef>
+         <internalRef internalRefId="mat-0001" internalRefTargetType="irtt15"/>
+      </sbMaterialSetRef>
+      <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   </sbMaterialDescr>
+   <sbMaterialDescr>
+      <sbMaterialSetRef>
+         <internalRef internalRefId="mat-0002" internalRefTargetType="irtt15">Supply</internalRef>
+      </sbMaterialSetRef>
+   </sbMaterialDescr>
+   <sbMaterialDescr>
+      <sbMaterialSetRef>
+         <internalRef internalRefId="mat-0003" internalRefTargetType="irtt15"/>
+      </sbMaterialSetRef>
+      <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+   </sbMaterialDescr>
+   <sbMaterialDescr>
+      <sbMaterialSetRef>
+         <internalRef internalRefId="mat-0005" internalRefTargetType="irtt15">Removed spare set</internalRef>
+      </sbMaterialSetRef>
+   </sbMaterialDescr>
+   <sbMaterialDescr>
+      <sbMaterialSetRef>
+         <internalRef internalRefId="mat-0007" internalRefTargetType="irtt15">Modified spare</internalRef>
+      </sbMaterialSetRef>
+   </sbMaterialDescr>
+</sbMaterialSet>

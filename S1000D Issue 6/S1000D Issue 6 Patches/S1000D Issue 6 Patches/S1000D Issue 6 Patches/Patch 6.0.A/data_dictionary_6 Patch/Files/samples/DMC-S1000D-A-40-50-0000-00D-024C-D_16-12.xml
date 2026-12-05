@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<refs>
+   <dmRef>
+      <dmRefIdent>
+         <dmCode modelIdentCode="S1000DBIKE"
+                 systemDiffCode="AAA"
+                 systemCode="DA2"
+                 subSystemCode="2"
+                 subSubSystemCode="0"
+                 assyCode="00"
+                 disassyCode="00"
+                 disassyCodeVariant="AA"
+                 infoCode="520"
+                 infoCodeVariant="A"
+                 itemLocationCode="A"/>
+         <issueInfo issueNumber="002" inWork="00"/>
+      </dmRefIdent>
+      <dmRefAddressItems>
+         <dmTitle>
+            <techName>Handlebar</techName>
+            <infoName>Remove procedures</infoName>
+         </dmTitle>
+      </dmRefAddressItems>
+   </dmRef>
+   <pmRef>
+      <pmRefIdent>
+         <pmCode modelIdentCode="S1000DBIKE"
+                 pmIssuer="SF518"
+                 pmNumber="00003"
+                 pmVolume="00"/>
+      </pmRefIdent>
+      <pmRefAddressItems>
+         <pmTitle>Bike manuals</pmTitle>
+         <issueDate year="2007" month="02" day="28"/>
+      </pmRefAddressItems>
+   </pmRef>
+   <externalPubRef>
+      <externalPubRefIdent>
+         <externalPubTitle>Local Disposal Procedures</externalPubTitle>
+      </externalPubRefIdent>
+   </externalPubRef>
+   <externalPubRef>
+      <externalPubRefIdent>
+         <externalPubCode pubCodingScheme="ISBN">9999999999
+</externalPubCode>
+         <externalPubTitle>Effective Cycling</externalPubTitle>
+      </externalPubRefIdent>
+   </externalPubRef>
+</refs>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbMaterialDescr>
+   <sbMaterialSetRef>
+      <internalRef internalRefId="mat-0003" internalRefTargetType="irtt15"/>
+   </sbMaterialSetRef>
+   <reqQuantity unitOfMeasure="EA">1</reqQuantity>
+</sbMaterialDescr>

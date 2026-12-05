@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbSpareSet id="mat-0003"
+            sbMaterialType="sbmt01"
+            sbMaterialIdent="SPA-1000-1"
+            sbMaterialIssue="001"
+            sbProcurableFlag="1"
+            sbSupplierValue="manufacturer">
+   <name>Fork set</name>
+   <sbProcurementInfo>
+...
+</sbProcurementInfo>
+   <sbIndividualSpare sbMaterialType="sbmt02">
+...
+</sbIndividualSpare>
+   <sbIndividualSpare sbMaterialType="sbmt02">
+...
+</sbIndividualSpare>
+</sbSpareSet>

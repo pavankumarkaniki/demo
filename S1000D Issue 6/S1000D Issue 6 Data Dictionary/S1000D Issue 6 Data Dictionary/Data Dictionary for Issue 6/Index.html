@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+Copyright (C) 2014, 2017, 2018, 2019, 2023, 2024 by AeroSpace, Security and Defence Industries Associations of Europe - ASD
+
+Limitations of Liability:
+
+1.  This material is provided "As Is" and neither ASD nor any person who has contributed to the creation, 
+    revision or maintenance of the material makes any representations or warranties, express or implied, 
+    including but not limited to, warranties of merchantability or fitness for any particular purpose.
+
+2.  Neither ASD nor any person who has contributed to the creation, revision or maintenance of this material 
+    shall be liable for any direct, indirect, special or consequential damages or any other liability from any use of this material.
+
+3.  Revisions to this document may occur after its issuance.  The user is responsible for determining if 
+    revisions to the material contained in this document have occurred and are applicable.
+
+-->
+	<head>
+		<meta charset="utf-8">
+		<title>S1000D - Data dictionary</title>
+		<link rel="STYLESHEET" type="text/css" href="./files/css/styles.css"/>
+		<link rel="icon" type="image/png" sizes="32x32" href="./Files/img/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="./Files/img/favicon-16x16.png">
+		<link rel="icon" type="image/png" sizes="48x48" href="./Files/img/favicon-48x48.png">
+		<link rel="icon" type="image/png" sizes="192x192" href="./Files/img/favicon-192x192.png">
+		<!-- For iPad -->
+		<link rel="apple-touch-icon" type="image/png" sizes="167x167" href="./Files/img/favicon-167x167.png">
+		<!-- For iPhone -->
+		<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="./Files/img/favicon-180x180.png">
+		<!--<script>
+			fetch("./Files/js/datadictionary.json")
+				 .then(function (response) {
+				    return response.json();
+				  })
+				  .then(function (data) {
+				    console.log(data);
+					console.log(data.title);  
+					console.log(data.issue);
+					//sessionStorage geht nicht
+					localStorage.setItem("title", data.title);
+					localStorage.setItem("issue", data.issue);
+					localStorage.setItem("inwork", data.inwork);
+					localStorage.setItem("date", data.date);
+					localStorage.setItem("copyrightYear", data.copyrightYear);
+				  })
+		</script>-->
+	</head>
+
+	<frameset rows="70,*" frameborder="YES" border="0" framespacing="0">
+		<frame name="search"  src="./Files/frame/header.xml" scrolling="NO" marginheight="0" />
+		<frameset name="Viewer" cols="25%,*" frameborder="YES" resize="NO" border="1" framespacing="2">
+			<frame name="toc" src="./Files/frame/toc.html" scrolling="AUTO" />
+			<frame name="content" src="./Files/frame/frontpage.html" border="2" scrolling="AUTO" />
+		</frameset>
+	</frameset>
+</html>

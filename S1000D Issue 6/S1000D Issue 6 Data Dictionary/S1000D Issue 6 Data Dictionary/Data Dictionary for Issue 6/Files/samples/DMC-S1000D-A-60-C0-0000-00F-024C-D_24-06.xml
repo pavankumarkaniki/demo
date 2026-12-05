@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcCompletion>
+   <lcQuestion>
+      <description>
+         <para>Type the answer that best completes the statement in the text box, and then click CHECK.</para>
+         <para>The stem attaches the______________ to the handlebar.</para>
+      </description>
+   </lcQuestion>
+   <lcAnswerOptionGroup>
+      <lcAnswerOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>headset</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcCorrectResponse/>
+      </lcAnswerOption>
+   </lcAnswerOptionGroup>
+</lcCompletion>

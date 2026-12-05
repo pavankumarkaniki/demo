@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applic>
+   <evaluate andOr="or">
+      <evaluate andOr="and">
+         <assert applicPropertyIdent="model"
+                 applicPropertyType="prodattr"
+                 applicPropertyValues="Mountain storm"/>
+         <assert applicPropertyIdent="version"
+                 applicPropertyType="prodattr"
+                 applicPropertyValues="Mk1"/>
+      </evaluate>
+      <evaluate andOr="and">
+         <assert applicPropertyIdent="model"
+                 applicPropertyType="prodattr"
+                 applicPropertyValues="Brook trekker"/>
+         <assert applicPropertyIdent="version"
+                 applicPropertyType="prodattr"
+                 applicPropertyValues="Mk9"/>
+      </evaluate>
+   </evaluate>
+</applic>

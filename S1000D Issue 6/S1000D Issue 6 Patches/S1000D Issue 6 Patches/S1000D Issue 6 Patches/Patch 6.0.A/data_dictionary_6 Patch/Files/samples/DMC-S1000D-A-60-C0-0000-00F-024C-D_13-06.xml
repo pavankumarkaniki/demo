@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcSequencing>
+   <title/>
+   <lcQuestion id="ques-001">
+      <description>
+         <para>Place the steps for finding and repairing a puncture in the correct order. First, select a step. Then use the up and down arrows to move the step to the correct position. Repeat for each step, and then click NEXT.</para>
+      </description>
+   </lcQuestion>
+   <lcSequenceOptionGroup>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Remove the wheel.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="1"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Unseat the tire.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="2"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Examine tube for leak.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="3"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Mark puncture.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="4"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Sand patch application area.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="5"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>
+Apply the glue.
+</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="6"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Reinstall the tube.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="7"/>
+      </lcSequenceOption>
+      <lcSequenceOption>
+         <lcAnswerOptionContent>
+            <description>
+               <para>Reinstall the tire.</para>
+            </description>
+         </lcAnswerOptionContent>
+         <lcSequence lcName="lcSequence" lcValue="8"/>
+      </lcSequenceOption>
+   </lcSequenceOptionGroup>
+</lcSequencing>

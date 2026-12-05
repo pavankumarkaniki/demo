@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<brDecisionText>
+   <para>(Prohibited the use of the element &lt;note&gt; within the element &lt;commonInfo&gt;. Content must be authored using the element &lt;commonInfoDescrPara&gt;.) The element &lt;commonInfo&gt; has one branch that contains &lt;note&gt;, &lt;para&gt;, and &lt;commonInfoDescrPara&gt; and one branch that contains only &lt;commonInfoDescrPara&gt;. The branch containing &lt;note&gt;, &lt;para&gt;, and &lt;commonInfoDescrPara&gt; shall not be used in all except BREX DM. There it is allowed.</para>
+</brDecisionText>

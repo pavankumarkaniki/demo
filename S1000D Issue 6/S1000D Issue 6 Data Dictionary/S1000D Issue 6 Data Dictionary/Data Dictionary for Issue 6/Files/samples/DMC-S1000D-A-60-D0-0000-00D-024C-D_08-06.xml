@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<externalApplication application="MMS">
+   <paraBasic>Receive test results</paraBasic>
+   <receiveByName>
+      <returnedValueName>testresult</returnedValueName>
+      <variableRef variableName="Result Test 5"/>
+   </receiveByName>
+</externalApplication>

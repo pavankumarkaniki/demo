@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<derivativeClassification>
+   <classificationActionGroup id="dcg-001">
+      <classificationAction year="2012" month="03" day="15" actionIdentType="ai01">
+         <businessUnit>
+            <businessUnitName>ASD Couriers</businessUnitName>
+            <contactPerson>
+               <lastName>Clifford</lastName>
+            </contactPerson>
+         </businessUnit>
+         <derivativeSource>Bike security guidance book 1</derivativeSource>
+      </classificationAction>
+      <classificationAction year="2012" month="11" day="02" actionIdentType="ai09">
+         <valueAfterAction year="2013" month="03" day="15" actionIdentType="ai02"/>
+         <businessUnit>
+            <businessUnitName>ASD Couriers</businessUnitName>
+            <contactPerson>
+               <lastName>Wink</lastName>
+            </contactPerson>
+         </businessUnit>
+         <derivativeSource>Bike security guidance book 2 </derivativeSource>
+      </classificationAction>
+   </classificationActionGroup>
+</derivativeClassification>

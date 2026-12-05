@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lcSequenceOption>
+   <lcAnswerOptionContent>
+      <description>
+         <para>Reinstall the tube.</para>
+      </description>
+   </lcAnswerOptionContent>
+   <lcSequence lcName="lcSequence" lcValue="1"/>
+</lcSequenceOption>
